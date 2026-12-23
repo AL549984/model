@@ -22761,21 +22761,21 @@
     "name": "Mistral Large 4",
     "slug": "mistral-large-4",
     "vendorId": "mistral",
-    "vendor": "Mistral",
+    "vendor": "Mistral AI",
     "publishability": "Hold",
     "caseStatus": "暂无自动 gate 通过的 A 类案例",
     "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
-    "headline": "Mistral Large 4：原生多模态开放权重旗舰模型。",
-    "summary": "Mistral 官方发布文披露 Mistral Large 4 的 1 万亿总参数、520 亿 active parameters 与原生多模态定位。",
+    "headline": "原生多模态开放权重旗舰模型",
+    "summary": "Mistral官方发布文披露1万亿总参数、520亿active parameters和原生多模态定位；模型目录将其标为Open Weight License。",
     "releaseDate": "2026-10-06",
     "modelId": "mistral-large-4",
-    "context": "本轮未取得对应证据",
-    "output": "本轮未取得对应证据",
-    "modality": "原生多模态",
-    "reasoning": "本轮未取得对应证据",
-    "price": "本轮发布文未取得对应证据",
+    "context": "本轮卡片未取得对应官方上下文证据",
+    "output": "本轮卡片未取得对应官方最大输出证据",
+    "modality": "原生多模态输入→文本",
+    "reasoning": "支持编码、智能体工作流与多模态理解；具体推理档位官方未单列",
+    "price": "本轮卡片未取得对应官方价格证据",
     "platforms": [
-      "Mistral Studio preview API；开放权重计划"
+      "Mistral Studio预览API；权重发布时间以官方发布状态为准"
     ],
     "officialLink": "https://mistral.ai/news/mistral-large-4/",
     "score": null,
@@ -22783,7 +22783,7 @@
     "vendorOrder": null,
     "artificialAnalysisId": null,
     "baseModelReleaseDate": "Artificial Analysis 未披露",
-    "notes": "Wiki 已由用户身份创建并安全写入回读验证。",
+    "notes": "2026-11-03安全写回：补入许可证官方模型目录口径；Wiki卡已回读验证。",
     "sourceKind": "feishu",
     "capabilities": {
       "codingAgent": "待核验",
@@ -22793,10 +22793,10 @@
       "lifecycleRisk": "中"
     },
     "fit": [
-      "多模态理解；编码；智能体工作流；开放权重评估"
+      "需要原生多模态、编码和智能体工作流能力的研究与企业团队"
     ],
     "avoid": [
-      "许可证与权重尚未按本轮完整材料核验前的自托管生产部署"
+      "在权重、许可证完整条款和部署要求未完全核对前直接作为自托管生产依据"
     ],
     "aCaseCount": 0,
     "sourceCoverage": "supplemented",
@@ -22806,9 +22806,9 @@
       "完整补齐为 5 条。"
     ],
     "sources": [
-      "https://ycn3zdw6f1p7.feishu.cn/wiki/C1XqwHaAXi0JJVkMYErcX9M8nuh",
       "https://mistral.ai/news/mistral-large-4/",
-      "https://docs.mistral.ai/models"
+      "https://docs.mistral.ai/models",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/C1XqwHaAXi0JJVkMYErcX9M8nuh"
     ],
     "sourceFile": "Feishu Bitable"
   },
@@ -24266,6 +24266,1457 @@
       "https://ycn3zdw6f1p7.feishu.cn/wiki/PDptw1hwWiUHQQkjeGMc3l8VnMf",
       "https://developers.openai.com/api/docs/models",
       "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "gemini-4-carbon",
+    "name": "Gemini 4 Carbon",
+    "slug": "gemini-4-carbon",
+    "vendorId": "google",
+    "vendor": "Google",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "Gemini 4 Carbon：面向网络安全、编码与长时程智能体任务的 Gemini 4 前沿模型。",
+    "summary": "Google DeepMind 于 2026-10-28 发布 Gemini 4 Carbon；官方发布页给出网络安全 benchmark 与 API 价格，部分规格保留待核验。",
+    "releaseDate": "2026-10-28",
+    "modelId": "gemini-4-carbon",
+    "context": "1,000,000 tokens（AA 数据）",
+    "output": "本轮未取得对应官方证据，待核验",
+    "modality": "text; image; audio; video input; text output（AA 数据）",
+    "reasoning": "reasoning model; AA variants high/medium/low",
+    "price": "introductory: $2/1M input, $10/1M output; cached input 95% off; later $4/$20",
+    "platforms": [
+      "Gemini API",
+      "Google product surfaces"
+    ],
+    "officialLink": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "Wiki card created as user and safe-write verified; Wiki URL included for readback.",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "cybersecurity",
+      "coding",
+      "long-horizon agent workflows"
+    ],
+    "avoid": [
+      "Do not treat AA scores as Google official independent results",
+      "do not infer undisclosed parameters"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 4,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+      "https://ai.google.dev/gemini-api/docs/models",
+      "https://ai.google.dev/gemini-api/docs/pricing",
+      "https://artificialanalysis.ai/models/gemini-4-carbon",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/ZMhYde5UCoQO1cxTdW4cl2sinOc"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "nanbeige4-3-33b",
+    "name": "Nanbeige4.3-33B",
+    "slug": "nanbeige4-3-33b",
+    "vendorId": "nanbeige",
+    "vendor": "Nanbeige",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "Nanbeige4.3-33B：33B 开放权重长上下文智能体模型",
+    "summary": "Nanbeige4.3-33B 是 Nanbeige LLM Lab 的 33B 级开放权重文本模型，支持 512K 上下文、thinking 与工具调用，面向编码和办公协作智能体任务。",
+    "releaseDate": "2026-10-25",
+    "modelId": "nanbeige4-3-33b",
+    "context": "524288 tokens",
+    "output": "README scenario guidance: 65536 or 262144 max new tokens; provider limit not established",
+    "modality": "text-in/text-out",
+    "reasoning": "true",
+    "price": "No official hosted API price verified; AA third-party price unavailable",
+    "platforms": [
+      "Transformers",
+      "SGLang",
+      "vLLM",
+      "Hugging Face / Transformers / SGLang / vLLM"
+    ],
+    "officialLink": "https://huggingface.co/Nanbeige/Nanbeige4.3-33B",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "Wiki card created with user identity and safe-write source gate; status Hold pending remaining field research. Exact release slug preserved.",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "Self-hosted coding agents",
+      "tool-use workflows",
+      "enterprise-controlled deployments",
+      "research",
+      "自托管编码、工具调用、长上下文和智能体研究"
+    ],
+    "avoid": [
+      "Low-latency short-answer use without GPU deployment capacity",
+      "不能把官方自测当独立复测；不能把推理设置当统一服务限额"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 4,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://huggingface.co/Nanbeige/Nanbeige4.3-33B",
+      "https://huggingface.co/Nanbeige/Nanbeige4.3-33B/raw/main/README.md",
+      "https://huggingface.co/Nanbeige/Nanbeige4.3-33B/raw/main/config.json",
+      "https://artificialanalysis.ai/models/nanbeige4-3-33b",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/YwwJwH3duibalJkPEKsc7qj1nIb"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "gemma-2",
+    "name": "Gemma 2",
+    "slug": "gemma-2",
+    "vendorId": "google",
+    "vendor": "Google",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "Gemma 2 模型卡",
+    "summary": "Google 第二代 Gemma 开放权重文本模型，覆盖 2B、9B、27B。",
+    "releaseDate": "2024-06-27",
+    "modelId": "gemma-2",
+    "context": "以具体尺寸官方模型卡为准",
+    "output": "以具体尺寸官方模型卡为准",
+    "modality": "文本输入、文本输出",
+    "reasoning": "标准生成",
+    "price": "自部署；API价格不适用/本轮未取得",
+    "platforms": [
+      "Hugging Face / 本地部署"
+    ],
+    "officialLink": "https://ai.google.dev/gemma/docs/core/model_card_2",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "已有 Wiki 卡回读验证；本次仅补 Atlas 记录",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "本地部署、研究、端侧与私有知识库实验"
+    ],
+    "avoid": [
+      "不要把 family 级资料扩展为具体尺寸未证实字段"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 3,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://ai.google.dev/gemma/docs/core/model_card_2",
+      "https://ai.google.dev/gemma/docs",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/JJ0LwUUrRi21LZkoZ49cm92Mn1d"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "gemma-3",
+    "name": "Gemma 3",
+    "slug": "gemma-3",
+    "vendorId": "google",
+    "vendor": "Google",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "Gemma 3 模型卡",
+    "summary": "Google Gemma 3 开放权重多模态系列，覆盖 270M 至 27B，支持文本与图像输入。",
+    "releaseDate": "2025-03-10",
+    "modelId": "gemma-3",
+    "context": "128K tokens",
+    "output": "按具体尺寸官方配置",
+    "modality": "文本、图像输入；文本输出（按尺寸区分）",
+    "reasoning": "标准生成 / thinking按具体变体",
+    "price": "自部署；API价格不适用/本轮未取得",
+    "platforms": [
+      "Hugging Face / 本地部署"
+    ],
+    "officialLink": "https://ai.google.dev/gemma/docs/core/model_card_3",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "已有 Wiki 卡回读验证；本次仅补 Atlas 记录",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "多模态、本地部署、研究与端侧应用"
+    ],
+    "avoid": [
+      "不能将全系列模态能力套用到每个尺寸"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 3,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://ai.google.dev/gemma/docs/core/model_card_3",
+      "https://ai.google.dev/gemma/docs",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/VuqpwpjXLi7iMekizHecwHslnqf"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "gemma-4",
+    "name": "Gemma 4",
+    "slug": "gemma-4",
+    "vendorId": "google",
+    "vendor": "Google",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "Gemma 4 模型卡",
+    "summary": "Google Gemma 4 开放权重系列，覆盖 Dense 与 MoE 多模态模型，面向长上下文、thinking、coding 与 agentic workflow。",
+    "releaseDate": "2026-04-17",
+    "modelId": "gemma-4",
+    "context": "小模型128K；大模型256K",
+    "output": "按具体尺寸官方配置",
+    "modality": "文本、图像；E2B/E4B另支持音频",
+    "reasoning": "thinking / non-thinking按具体变体",
+    "price": "自部署；API价格不适用/本轮未取得",
+    "platforms": [
+      "Hugging Face / 本地部署"
+    ],
+    "officialLink": "https://ai.google.dev/gemma/docs/core/model_card_4",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "已有 Wiki 卡回读验证；本次仅补 Atlas 记录",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "本地部署、代码、长上下文与 agentic workflow 研究"
+    ],
+    "avoid": [
+      "不能把某一尺寸的模态和上下文套用于全系列"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 3,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://ai.google.dev/gemma/docs/core/model_card_4",
+      "https://ai.google.dev/gemma/docs",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/NVwAwBcaXiDK72kX1wtc7lEZnNg"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "gpt-6-2-astra",
+    "name": "GPT-6.2 Astra",
+    "slug": "gpt-6-2-astra",
+    "vendorId": "openai",
+    "vendor": "OpenAI",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "GPT-6.2 Astra 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "gpt-6-2-astra",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "OpenAI"
+    ],
+    "officialLink": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/XjqkwPLfZi37bqkoVnXcHJbrnpc"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "gpt-6-2-sol",
+    "name": "GPT-6.2 Sol",
+    "slug": "gpt-6-2-sol",
+    "vendorId": "openai",
+    "vendor": "OpenAI",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "GPT-6.2 Sol 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "gpt-6-2-sol",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "OpenAI"
+    ],
+    "officialLink": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/WrUMwIa38iIBFqkm6r0cheXTnfe"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "gemini-4-neon",
+    "name": "Gemini 4 Neon",
+    "slug": "gemini-4-neon",
+    "vendorId": "google",
+    "vendor": "Google",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "Gemini 4 Neon 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "gemini-4-neon",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "Google"
+    ],
+    "officialLink": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/Q3Rwwnub4iuCQwknM7icJYRTnDg"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "gemini-4-hydrogen",
+    "name": "Gemini 4 Hydrogen",
+    "slug": "gemini-4-hydrogen",
+    "vendorId": "google",
+    "vendor": "Google",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "Gemini 4 Hydrogen 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "gemini-4-hydrogen",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "Google"
+    ],
+    "officialLink": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/VZ1nwyt77iakuCk2GrBcI6BCnmg"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "claude-fable-5-2",
+    "name": "Claude Fable 5.2",
+    "slug": "claude-fable-5-2",
+    "vendorId": "anthropic",
+    "vendor": "Anthropic",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "Claude Fable 5.2 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "claude-fable-5-2",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "Anthropic"
+    ],
+    "officialLink": "https://platform.claude.com/docs/en/models/fable-5-2/overview",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://platform.claude.com/docs/en/models/fable-5-2/overview",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/P24PwiEkCiheHika0rEcjItUnCb"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "qwen4-max",
+    "name": "Qwen4 Max",
+    "slug": "qwen4-max",
+    "vendorId": "qwen-alibaba",
+    "vendor": "Qwen",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "Qwen4 Max 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "qwen4-max",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "Qwen"
+    ],
+    "officialLink": "https://help.aliyun.com/en/model-studio/qwen4-max",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://help.aliyun.com/en/model-studio/qwen4-max",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/VRiDwiLD2i8ufQkYokdc88jbn1g"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "ernie-5-5-flash",
+    "name": "ERNIE 5.5 Flash Preview",
+    "slug": "ernie-5-5-flash",
+    "vendorId": "baidu",
+    "vendor": "Baidu",
+    "publishability": "Publishable",
+    "caseStatus": "已有 5 条自动 gate 通过的 A 类案例，达到完整补齐线",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "ERNIE 5.5 Flash Preview 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "ernie-5-5-flash",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "Baidu"
+    ],
+    "officialLink": "https://ernie.baidu.com/release/ernie-5-5-flash-preview",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 5,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "已达到 5 条 A 类案例目标线；仍需保存原始证据、产物页截图和页面快照。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://ernie.baidu.com/release/ernie-5-5-flash-preview",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/K27awhjhCiDzhgkO25Hc4olunzd"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "inkling-2-mini",
+    "name": "Inkling 2 Mini",
+    "slug": "inkling-2-mini",
+    "vendorId": "thinking-machines-lab",
+    "vendor": "Thinking Machines Lab",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "Inkling 2 Mini 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "inkling-2-mini",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "Thinking Machines Lab"
+    ],
+    "officialLink": "https://thinkingmachines.ai/news/inkling-2-mini/",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://thinkingmachines.ai/news/inkling-2-mini/",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/YDtJwqhBaiVicUkqjfMc2CTlnqu"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "inkling-2-small",
+    "name": "Inkling 2 Small",
+    "slug": "inkling-2-small",
+    "vendorId": "thinking-machines-lab",
+    "vendor": "Thinking Machines Lab",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "Inkling 2 Small 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "inkling-2-small",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "Thinking Machines Lab"
+    ],
+    "officialLink": "https://thinkingmachines.ai/news/inkling-2-small/",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://thinkingmachines.ai/news/inkling-2-small/",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/D0XFwrwMWiiadKktYuFcXvt5nac"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "ling-3-2-air",
+    "name": "Ling-3.2-air",
+    "slug": "ling-3-2-air",
+    "vendorId": "inclusionai",
+    "vendor": "InclusionAI",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "Ling-3.2-air 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "ling-3-2-air",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "InclusionAI"
+    ],
+    "officialLink": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://huggingface.co/inclusionAI/Ling-3.2-air",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/MRfxwQN0CibNqzkayeacte08nCc"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "lfm3-vl-2b",
+    "name": "LFM3-VL-2B",
+    "slug": "lfm3-vl-2b",
+    "vendorId": "liquid-ai",
+    "vendor": "Liquid AI",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "LFM3-VL-2B 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "lfm3-vl-2b",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "Liquid AI"
+    ],
+    "officialLink": "https://huggingface.co/LiquidAI/LFM3-VL-2B",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://huggingface.co/LiquidAI/LFM3-VL-2B",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/OtuEw7RsZiw6a7kDWXNca0rxnUb"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "lfm3-1-7b",
+    "name": "LFM3-1.7B",
+    "slug": "lfm3-1-7b",
+    "vendorId": "liquid-ai",
+    "vendor": "Liquid AI",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "LFM3-1.7B 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "lfm3-1-7b",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "Liquid AI"
+    ],
+    "officialLink": "https://huggingface.co/LiquidAI/LFM3-1.7B",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://huggingface.co/LiquidAI/LFM3-1.7B",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/TD1gw0qS7i7Iubk7ZWlctJCvn1g"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "k2-horizon-32b",
+    "name": "K2 Horizon 32B",
+    "slug": "k2-horizon-32b",
+    "vendorId": "mbzuai-ifm",
+    "vendor": "MBZUAI Institute of Foundation Models",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "K2 Horizon 32B 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "k2-horizon-32b",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "MBZUAI Institute of Foundation Models"
+    ],
+    "officialLink": "https://huggingface.co/IFM/K2-Horizon-32B",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://huggingface.co/IFM/K2-Horizon-32B",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/O2tcwuQJAijVpbkmDXOcMjHEnmg"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "amazon-ergo",
+    "name": "Amazon Ergo",
+    "slug": "amazon-ergo",
+    "vendorId": "amazon",
+    "vendor": "Amazon",
+    "publishability": "Hold",
+    "caseStatus": "已有 3 条自动 gate 通过的 A 类案例，达到公开达标线",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "Amazon Ergo 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "amazon-ergo",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "Amazon"
+    ],
+    "officialLink": "https://huggingface.co/Amazon-FMR/Ergo",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 3,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "已达到 3 条 A 类案例公开达标线；继续补齐到 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://huggingface.co/Amazon-FMR/Ergo",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/AyfBwdTtxiPOT1kXoc3cqMbGnbe"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "lingsante-3-1-flash-1119",
+    "name": "LingSante-3.1-flash",
+    "slug": "lingsante-3-1-flash-1119",
+    "vendorId": "inclusionai",
+    "vendor": "InclusionAI",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "LingSante-3.1-flash 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "lingsante-3-1-flash-1119",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "InclusionAI"
+    ],
+    "officialLink": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/YMlIwHI8PisuRKkjvWscN25hnQb"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "step-5",
+    "name": "Step 5",
+    "slug": "step-5",
+    "vendorId": "stepfun",
+    "vendor": "StepFun",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "Step 5 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "step-5",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "StepFun"
+    ],
+    "officialLink": "https://www.stepfun.com/step-5",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://www.stepfun.com/step-5",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/AyjVwHKlbiHaeFkbdfzcPyfGnOg"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "agnes-2-5-pro-theta",
+    "name": "Agnes 2.5 Pro Theta",
+    "slug": "agnes-2-5-pro-theta",
+    "vendorId": "sapiens-ai",
+    "vendor": "Sapiens AI",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "Agnes 2.5 Pro Theta 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "agnes-2-5-pro-theta",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "Sapiens AI"
+    ],
+    "officialLink": "https://huggingface.co/Agnes-AI/Agnes-2.5-Pro-Theta",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://huggingface.co/Agnes-AI/Agnes-2.5-Pro-Theta",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/Sti4wUlIYiBGkZkH5pwcwJYNn8b"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "quasar-1-2-358b",
+    "name": "Quasar 1.2 358B",
+    "slug": "quasar-1-2-358b",
+    "vendorId": "multiverse-computing",
+    "vendor": "Multiverse Computing",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "Quasar 1.2 358B 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "quasar-1-2-358b",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "Multiverse Computing"
+    ],
+    "officialLink": "https://docs.compactif.ai/models/quasar_1_2_358b/",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://docs.compactif.ai/models/quasar_1_2_358b/",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/QKxAwArHNiEKLok82Ancj8Upnfb"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "tencent-hy4",
+    "name": "Tencent Hy4",
+    "slug": "tencent-hy4",
+    "vendorId": "tencent",
+    "vendor": "Tencent",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "Tencent Hy4 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "tencent-hy4",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "Tencent"
+    ],
+    "officialLink": "https://huggingface.co/tencent/Hy4",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://huggingface.co/tencent/Hy4",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/T5v7wEmCxiDV9akhR5Qc7Zosn0g"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "muse-ember",
+    "name": "Muse Ember",
+    "slug": "muse-ember",
+    "vendorId": "meta",
+    "vendor": "Meta",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "Muse Ember 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "muse-ember",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "Meta"
+    ],
+    "officialLink": "https://dev.meta.ai/docs/muse-ember",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://dev.meta.ai/docs/muse-ember",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/N5APwVnT5iqNGrkwuzLc6c0Inrh"
+    ],
+    "sourceFile": "Feishu Bitable"
+  },
+  {
+    "id": "astra-for-law-6-2",
+    "name": "Astra for Law 6.2",
+    "slug": "astra-for-law-6-2",
+    "vendorId": "openai",
+    "vendor": "OpenAI",
+    "publishability": "Hold",
+    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
+    "headline": "Astra for Law 6.2 的 Model Atlas 模型卡。",
+    "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
+    "releaseDate": "暂无数据",
+    "modelId": "astra-for-law-6-2",
+    "context": "暂无数据",
+    "output": "暂无数据",
+    "modality": "文本 / 多模态待核验",
+    "reasoning": "否或官方未披露",
+    "price": "官方未披露 / 暂无数据",
+    "platforms": [
+      "OpenAI"
+    ],
+    "officialLink": "https://openai.com/index/astra-law-6-2/",
+    "score": null,
+    "scoreDelta": null,
+    "vendorOrder": null,
+    "artificialAnalysisId": null,
+    "baseModelReleaseDate": "Artificial Analysis 未披露",
+    "notes": "对应飞书模型卡已回读；不完整资料暂不公开。",
+    "sourceKind": "feishu",
+    "capabilities": {
+      "codingAgent": "待核验",
+      "longContext": "暂无数据",
+      "research": "待核验",
+      "openEcosystem": "待核验",
+      "lifecycleRisk": "中"
+    },
+    "fit": [
+      "作为完整模型索引和厂商路线追踪入口"
+    ],
+    "avoid": [
+      "缺少真实案例时不要包装成推荐"
+    ],
+    "aCaseCount": 0,
+    "sourceCoverage": "supplemented",
+    "supplementalSourceCount": 2,
+    "riskNotes": [
+      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "完整补齐为 5 条。"
+    ],
+    "sources": [
+      "https://openai.com/index/astra-law-6-2/",
+      "https://ycn3zdw6f1p7.feishu.cn/wiki/JAxlwLuDZi8SYyk1gJxcbTOPnJe"
     ],
     "sourceFile": "Feishu Bitable"
   }

@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "name": "Model Atlas Evidence Archive Manifest",
-  "datasetCut": "2026-11-03",
+  "datasetCut": "2026-12-23",
   "policy": "Every public A showcase case must have a stable archive target for original evidence and public artifact URLs. This manifest is the queue and integrity ledger for external evidence snapshots.",
   "summary": {
-    "aCaseCount": 1091,
-    "manifestedCases": 1091,
+    "aCaseCount": 1099,
+    "manifestedCases": 1099,
     "missingOriginalEvidence": 0,
     "missingArtifact": 0,
     "snapshottedCases": 594,
     "partialSnapshotCases": 0,
     "snapshotAttentionCases": 1,
-    "pendingSnapshotCases": 496,
+    "pendingSnapshotCases": 504,
     "snapshotIssueTypes": 2,
-    "uniqueHosts": 156,
-    "targets": 2187
+    "uniqueHosts": 158,
+    "targets": 2203
   },
   "hosts": [
     "3d-sound-journey-builder.vercel.app",
@@ -73,6 +73,7 @@
     "docs.bigmodel.cn",
     "doubao.com",
     "enterprise.kt.com",
+    "ernie.baidu.com",
     "exp.volcengine.com",
     "exywuu.github.io",
     "fal.ai",
@@ -170,6 +171,7 @@
     "workshoplabs.ai",
     "worldofclaudecraft.com",
     "yasserrmd.github.io",
+    "yiyanstatic.cdn.bcebos.com",
     "youtu.be",
     "youtube.com",
     "z.ai"
@@ -180,14 +182,14 @@
       "label": "未开始抓取",
       "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
       "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。",
-      "cases": 496,
-      "targets": 994,
-      "highPriorityCases": 425,
+      "cases": 504,
+      "targets": 1010,
+      "highPriorityCases": 433,
       "hosts": [
         {
           "host": "github.com",
-          "cases": 378,
-          "targets": 666
+          "cases": 381,
+          "targets": 672
         },
         {
           "host": "huggingface.co",
@@ -249,6 +251,111 @@
     }
   ],
   "cases": [
+    {
+      "caseId": "amazon-ergo-comeddy-selfhost-studio",
+      "modelId": "amazon-ergo",
+      "modelName": "Amazon Ergo",
+      "title": "comeddy 在 AWS H200 上自托管 Amazon Ergo 并构建 Ergo Studio",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T06:00:57Z",
+      "priority": "high",
+      "evidenceFingerprint": "05dd1e12118587f9a1e69b738dddfe5646185a93e007c6dea6a4c2d7249f8614",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/amazon-ergo-comeddy-selfhost-studio/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/comeddy/amazon-ergo-selfhost/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/amazon-ergo-comeddy-selfhost-studio/original-evidence-b324e933b539.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/comeddy/amazon-ergo-selfhost",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/amazon-ergo-comeddy-selfhost-studio/artifact-1-2bc333d1094d.json"
+        }
+      ]
+    },
+    {
+      "caseId": "amazon-ergo-mjjjjaazing-spark-serving",
+      "modelId": "amazon-ergo",
+      "modelName": "Amazon Ergo",
+      "title": "mjjjjaazing 在四台 NVIDIA DGX Spark 上构建 Amazon Ergo 生产推理服务",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T06:00:57Z",
+      "priority": "high",
+      "evidenceFingerprint": "15894b137d5a67f891b5cfada12a4dcb4d81dd75b8d1643d538e3c25393d8129",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/amazon-ergo-mjjjjaazing-spark-serving/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/mjjjjaazing/spark-ergo/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/amazon-ergo-mjjjjaazing-spark-serving/original-evidence-f484261b3f59.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/mjjjjaazing/spark-ergo",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/amazon-ergo-mjjjjaazing-spark-serving/artifact-1-5e06879c08fa.json"
+        }
+      ]
+    },
+    {
+      "caseId": "amazon-ergo-wolf75222-romeo-dsh",
+      "modelId": "amazon-ergo",
+      "modelName": "Amazon Ergo",
+      "title": "wolf75222 在 ROMEO 集群上用 Amazon Ergo 驱动 DeepSeek Harness 编程 Agent",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T06:00:57Z",
+      "priority": "high",
+      "evidenceFingerprint": "9fda068e074652d8e9b9502f57294844474249fd6c976e74575d1769d7ff615e",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/amazon-ergo-wolf75222-romeo-dsh/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/wolf75222/dsh-romeo/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/amazon-ergo-wolf75222-romeo-dsh/original-evidence-f8b05eda286a.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/wolf75222/dsh-romeo",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/amazon-ergo-wolf75222-romeo-dsh/artifact-1-48b715e234a4.json"
+        }
+      ]
+    },
     {
       "caseId": "antigravity-agent-github-aimingsurvival-study-guide",
       "modelId": "antigravity-agent",
@@ -6255,6 +6362,181 @@
           "url": "https://github.com/maifeipin/lite_agent",
           "host": "github.com",
           "recommendedSnapshotPath": "archive/evidence/ds-v4-pro-case-005/artifact-1-7c4d1ddbcfba.json"
+        }
+      ]
+    },
+    {
+      "caseId": "ernie-5-5-flash-baidu-ai-power-bill-report",
+      "modelId": "ernie-5-5-flash",
+      "modelName": "ERNIE 5.5 Flash Preview",
+      "title": "独立完成 AI 数据中心电力成本研究报告",
+      "sourcePlatform": "official_web",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T06:00:31Z",
+      "priority": "high",
+      "evidenceFingerprint": "ba7130dceed324b7b522276f3ecc27d0a5217ba13238f57a5db935cfe6ac166d",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/ernie-5-5-flash-baidu-ai-power-bill-report/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/#knowledge-work",
+          "host": "ernie.baidu.com",
+          "recommendedSnapshotPath": "archive/evidence/ernie-5-5-flash-baidu-ai-power-bill-report/original-evidence-da21247941be.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://yiyanstatic.cdn.bcebos.com/research-assets/ernie-5-5-flash-preview/documents/the-ai-power-bill.13d385a77097.pptx",
+          "host": "yiyanstatic.cdn.bcebos.com",
+          "recommendedSnapshotPath": "archive/evidence/ernie-5-5-flash-baidu-ai-power-bill-report/artifact-1-bf76857b1e07.json"
+        }
+      ]
+    },
+    {
+      "caseId": "ernie-5-5-flash-baidu-airport-airliner-blender",
+      "modelId": "ernie-5-5-flash",
+      "modelName": "ERNIE 5.5 Flash Preview",
+      "title": "用 Blender Python API 协同构建机场与客机三维场景",
+      "sourcePlatform": "official_web",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T06:00:31Z",
+      "priority": "high",
+      "evidenceFingerprint": "e9ff1c4b006975e414f8e2fd2c3f7a29eb9cce93c0435171b500678f71ba2274",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/ernie-5-5-flash-baidu-airport-airliner-blender/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/#airport-airliner-blender",
+          "host": "ernie.baidu.com",
+          "recommendedSnapshotPath": "archive/evidence/ernie-5-5-flash-baidu-airport-airliner-blender/original-evidence-8526f13e61f7.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://yiyanstatic.cdn.bcebos.com/research-assets/ernie-5-5-flash-preview/videos/boeing-747-daxing-airport-1080p.a7cf155654d9.mp4",
+          "host": "yiyanstatic.cdn.bcebos.com",
+          "recommendedSnapshotPath": "archive/evidence/ernie-5-5-flash-baidu-airport-airliner-blender/artifact-1-fd25b2c56967.json"
+        }
+      ]
+    },
+    {
+      "caseId": "ernie-5-5-flash-baidu-building-cad-design",
+      "modelId": "ernie-5-5-flash",
+      "modelName": "ERNIE 5.5 Flash Preview",
+      "title": "在 CAD 工作流中设计 Baidu International Building（深圳）",
+      "sourcePlatform": "official_web",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T06:00:31Z",
+      "priority": "high",
+      "evidenceFingerprint": "007f37bfe05801b233edeb05d6956db54d0e1bcccfd4c9a5fcf830d63572e839",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/ernie-5-5-flash-baidu-building-cad-design/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/#cad-design",
+          "host": "ernie.baidu.com",
+          "recommendedSnapshotPath": "archive/evidence/ernie-5-5-flash-baidu-building-cad-design/original-evidence-55fb6f51868c.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://yiyanstatic.cdn.bcebos.com/research-assets/ernie-5-5-flash-preview/videos/baidu-shenzhen-towers-4k.dde3a84812ee.mp4",
+          "host": "yiyanstatic.cdn.bcebos.com",
+          "recommendedSnapshotPath": "archive/evidence/ernie-5-5-flash-baidu-building-cad-design/artifact-1-d8baf1115ff2.json"
+        }
+      ]
+    },
+    {
+      "caseId": "ernie-5-5-flash-baidu-mini-games-showcase",
+      "modelId": "ernie-5-5-flash",
+      "modelName": "ERNIE 5.5 Flash Preview",
+      "title": "从游戏设计文档端到端生成近 100 个可玩的移动小游戏",
+      "sourcePlatform": "official_web",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T06:00:31Z",
+      "priority": "high",
+      "evidenceFingerprint": "51055698fb6e5c7ef3df5de1b92a5ff9cf4ece151c185741d60150784c84431c",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/ernie-5-5-flash-baidu-mini-games-showcase/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/#game-development",
+          "host": "ernie.baidu.com",
+          "recommendedSnapshotPath": "archive/evidence/ernie-5-5-flash-baidu-mini-games-showcase/original-evidence-2a56e5ff0763.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://yiyanstatic.cdn.bcebos.com/research-assets/ernie-5-5-flash-preview/originals/mobile-games-showcase-original.705ea32ee644.mp4",
+          "host": "yiyanstatic.cdn.bcebos.com",
+          "recommendedSnapshotPath": "archive/evidence/ernie-5-5-flash-baidu-mini-games-showcase/artifact-1-07378e64304e.json"
+        }
+      ]
+    },
+    {
+      "caseId": "ernie-5-5-flash-baidu-prompt-to-finished-video",
+      "modelId": "ernie-5-5-flash",
+      "modelName": "ERNIE 5.5 Flash Preview",
+      "title": "从单个问题到完整科普视频的端到端制作",
+      "sourcePlatform": "official_web",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T06:00:31Z",
+      "priority": "high",
+      "evidenceFingerprint": "577cb217fc5fa5a65044cb3e965e7002c222eb3d5b0859dc8c4672a942fbd434",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/ernie-5-5-flash-baidu-prompt-to-finished-video/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/#video-creation",
+          "host": "ernie.baidu.com",
+          "recommendedSnapshotPath": "archive/evidence/ernie-5-5-flash-baidu-prompt-to-finished-video/original-evidence-0681eb29d2fe.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://yiyanstatic.cdn.bcebos.com/research-assets/ernie-5-5-flash-preview/videos/prompt-to-video-showcase-1080p.aeeb53c9568e.mp4",
+          "host": "yiyanstatic.cdn.bcebos.com",
+          "recommendedSnapshotPath": "archive/evidence/ernie-5-5-flash-baidu-prompt-to-finished-video/artifact-1-1b9ac7da9461.json"
         }
       ]
     },

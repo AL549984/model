@@ -139,7 +139,7 @@
       "厂商级资料仍待补齐",
       "真实公开案例仍待核验"
     ],
-    "modelCount": 5,
+    "modelCount": 6,
     "sourceFile": "Feishu Bitable (auto-created vendor registry)"
   },
   {
@@ -171,7 +171,7 @@
       "数据保留和 fallback 约束",
       "Fable/Mythos 以外案例仍需补证"
     ],
-    "modelCount": 24,
+    "modelCount": 25,
     "sourceFile": "../../outputs/vendors/anthropic.md"
   },
   {
@@ -248,7 +248,7 @@
       "厂商级资料仍待补齐",
       "真实公开案例仍待核验"
     ],
-    "modelCount": 2,
+    "modelCount": 3,
     "sourceFile": "Feishu Bitable (auto-created vendor registry)"
   },
   {
@@ -480,7 +480,7 @@
       "模型命名和迁移节奏变化快",
       "公开 A 类案例未冻结"
     ],
-    "modelCount": 36,
+    "modelCount": 42,
     "sourceFile": "../../outputs/vendors/google.md"
   },
   {
@@ -565,7 +565,7 @@
       "厂商级资料仍待补齐",
       "真实公开案例仍待核验"
     ],
-    "modelCount": 8,
+    "modelCount": 10,
     "sourceFile": "Feishu Bitable (auto-created vendor registry)"
   },
   {
@@ -704,7 +704,7 @@
       "厂商级资料仍待补齐",
       "真实公开案例仍待核验"
     ],
-    "modelCount": 8,
+    "modelCount": 10,
     "sourceFile": "Feishu Bitable (auto-created vendor registry)"
   },
   {
@@ -760,7 +760,7 @@
       "产品化边界不清",
       "案例库仅适合归档 / 背景资料"
     ],
-    "modelCount": 7,
+    "modelCount": 8,
     "sourceFile": "../../outputs/vendors/mbzuai-ifm.md"
   },
   {
@@ -792,7 +792,7 @@
       "hosted provider 价格不能混入 Meta 原生页",
       "A 类案例未冻结"
     ],
-    "modelCount": 17,
+    "modelCount": 18,
     "sourceFile": "../../outputs/vendors/meta.md"
   },
   {
@@ -938,7 +938,7 @@
       "厂商级资料仍待补齐",
       "真实公开案例仍待核验"
     ],
-    "modelCount": 2,
+    "modelCount": 3,
     "sourceFile": "Feishu Bitable (auto-created vendor registry)"
   },
   {
@@ -963,7 +963,7 @@
       "厂商级资料仍待补齐",
       "真实公开案例仍待核验"
     ],
-    "modelCount": 1,
+    "modelCount": 2,
     "sourceFile": "Feishu Bitable (auto-created vendor registry)"
   },
   {
@@ -1106,7 +1106,7 @@
       "案例库缺少 A 类公开证据",
       "effort/variant 容易被误建成独立模型"
     ],
-    "modelCount": 37,
+    "modelCount": 40,
     "sourceFile": "../../outputs/vendors/openai.md"
   },
   {
@@ -1216,7 +1216,7 @@
       "VL/Omni/Coder 案例不能混入通用 Qwen",
       "A 类案例待补证"
     ],
-    "modelCount": 39,
+    "modelCount": 40,
     "sourceFile": "../../outputs/vendors/qwen-alibaba.md"
   },
   {
@@ -1320,7 +1320,7 @@
       "厂商级资料仍待补齐",
       "真实公开案例仍待核验"
     ],
-    "modelCount": 2,
+    "modelCount": 3,
     "sourceFile": "Feishu Bitable (auto-created vendor registry)"
   },
   {
@@ -1427,7 +1427,7 @@
       "价格和模型可用性需定期更新",
       "案例库待补证"
     ],
-    "modelCount": 4,
+    "modelCount": 5,
     "sourceFile": "../../outputs/vendors/stepfun.md"
   },
   {
@@ -1479,7 +1479,7 @@
       "厂商级资料仍待补齐",
       "真实公开案例仍待核验"
     ],
-    "modelCount": 1,
+    "modelCount": 2,
     "sourceFile": "Feishu Bitable (auto-created vendor registry)"
   },
   {
@@ -1505,7 +1505,7 @@
       "公开真实案例仍不足",
       "模型能力与部署成本需持续核验"
     ],
-    "modelCount": 2,
+    "modelCount": 4,
     "sourceFile": "Feishu Bitable"
   },
   {

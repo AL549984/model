@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { retryRead } from "./atlas-read-retry.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dataDir = path.join(root, "src/data");
@@ -403,7 +404,7 @@ function larkCliFetch(pathname, { method = "GET", body } = {}) {
   return payload.ok === true && payload.data ? { code: 0, data: payload.data } : payload;
 }
 
-async function feishuFetch(pathname, { method = "GET", token, body } = {}) {
+async function feishuFetchOnce(pathname, { method = "GET", token, body } = {}) {
   if (token === LARK_CLI_USER_TOKEN) {
     return larkCliFetch(pathname, { method, body });
   }
@@ -421,6 +422,11 @@ async function feishuFetch(pathname, { method = "GET", token, body } = {}) {
     throw new Error(`Feishu API error ${response.status}: ${payload.code ?? ""} ${payload.msg ?? response.statusText}`);
   }
   return payload;
+}
+
+async function feishuFetch(pathname, options = {}) {
+  if ((options.method || "GET").toUpperCase() !== "GET") return feishuFetchOnce(pathname, options);
+  return retryRead(() => feishuFetchOnce(pathname, options));
 }
 
 async function getTenantAccessToken() {

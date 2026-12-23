@@ -921,6 +921,68 @@
     "upgradeGate": "达到公开达标线；继续补到 5 条并补 evidence_snapshot_url、artifact 快照和关键字段复核。"
   },
   {
+    "modelId": "ernie-5-5-flash",
+    "slug": "ernie-5-5-flash",
+    "modelName": "ERNIE 5.5 Flash Preview",
+    "vendorId": "baidu",
+    "vendor": "Baidu",
+    "publishability": "Publishable",
+    "aCaseCount": 5,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P2",
+    "status": "target_met_snapshot_refresh",
+    "blocker": "已达到 5 条目标线，下一步是补快照和 URL 健康检查。",
+    "requiredEvidence": [
+      "确认是否应并入家族模型页，而不是单独追独立案例。",
+      "A/B 证据必须保存快照，不能只保留 live URL。"
+    ],
+    "targetSources": [
+      "official release or docs",
+      "customer story or product page",
+      "public repo, demo, PR, video or engineering blog"
+    ],
+    "searchQueries": [
+      {
+        "query": "ERNIE 5.5 Flash Preview Baidu case study customer",
+        "url": "https://www.google.com/search?q=ERNIE%205.5%20Flash%20Preview%20Baidu%20case%20study%20customer"
+      },
+      {
+        "query": "ERNIE 5.5 Flash Preview Baidu built with GitHub demo",
+        "url": "https://www.google.com/search?q=ERNIE%205.5%20Flash%20Preview%20Baidu%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "ERNIE 5.5 Flash Preview Baidu production use product blog",
+        "url": "https://www.google.com/search?q=ERNIE%205.5%20Flash%20Preview%20Baidu%20production%20use%20product%20blog"
+      },
+      {
+        "query": "ERNIE 5.5 Flash Preview Baidu model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=ERNIE%205.5%20Flash%20Preview%20Baidu%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "ERNIE 5.5 Flash Preview Baidu 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=ERNIE%205.5%20Flash%20Preview%20Baidu%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "ERNIE 5.5 Flash Preview Baidu GitHub README built with",
+        "url": "https://www.google.com/search?q=ERNIE%205.5%20Flash%20Preview%20Baidu%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "ERNIE 5.5 Flash Preview Baidu B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=ERNIE%205.5%20Flash%20Preview%20Baidu%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "ERNIE 5.5 Flash Preview Baidu 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=ERNIE%205.5%20Flash%20Preview%20Baidu%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "达到公开达标线；继续补到 5 条并补 evidence_snapshot_url、artifact 快照和关键字段复核。"
+  },
+  {
     "modelId": "bagel",
     "slug": "bagel",
     "modelName": "BAGEL",
@@ -10443,6 +10505,68 @@
     "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
   },
   {
+    "modelId": "amazon-ergo",
+    "slug": "amazon-ergo",
+    "modelName": "Amazon Ergo",
+    "vendorId": "amazon",
+    "vendor": "Amazon",
+    "publishability": "Hold",
+    "aCaseCount": 3,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "official release or docs",
+      "customer story or product page",
+      "public repo, demo, PR, video or engineering blog"
+    ],
+    "searchQueries": [
+      {
+        "query": "Amazon Ergo Amazon case study customer",
+        "url": "https://www.google.com/search?q=Amazon%20Ergo%20Amazon%20case%20study%20customer"
+      },
+      {
+        "query": "Amazon Ergo Amazon built with GitHub demo",
+        "url": "https://www.google.com/search?q=Amazon%20Ergo%20Amazon%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Amazon Ergo Amazon production use product blog",
+        "url": "https://www.google.com/search?q=Amazon%20Ergo%20Amazon%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Amazon Ergo Amazon model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Amazon%20Ergo%20Amazon%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Amazon Ergo Amazon 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Amazon%20Ergo%20Amazon%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Amazon Ergo Amazon GitHub README built with",
+        "url": "https://www.google.com/search?q=Amazon%20Ergo%20Amazon%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Amazon Ergo Amazon B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Amazon%20Ergo%20Amazon%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Amazon Ergo Amazon 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Amazon%20Ergo%20Amazon%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动升级；需人工恢复为活跃模型后再评估案例覆盖。"
+  },
+  {
     "modelId": "nova-2-0-lite",
     "slug": "nova-2-0-lite",
     "modelName": "Nova 2.0 Lite",
@@ -10810,6 +10934,68 @@
       {
         "query": "Claude Fable 5.1 Anthropic 微信公众号 使用 案例 产品",
         "url": "https://www.google.com/search?q=Claude%20Fable%205.1%20Anthropic%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
+    "modelId": "claude-fable-5-2",
+    "slug": "claude-fable-5-2",
+    "modelName": "Claude Fable 5.2",
+    "vendorId": "anthropic",
+    "vendor": "Anthropic",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "Anthropic customer stories",
+      "Anthropic docs model overview",
+      "customer product page or engineering blog"
+    ],
+    "searchQueries": [
+      {
+        "query": "Claude Fable 5.2 Anthropic case study customer",
+        "url": "https://www.google.com/search?q=Claude%20Fable%205.2%20Anthropic%20case%20study%20customer"
+      },
+      {
+        "query": "Claude Fable 5.2 Anthropic built with GitHub demo",
+        "url": "https://www.google.com/search?q=Claude%20Fable%205.2%20Anthropic%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Claude Fable 5.2 Anthropic production use product blog",
+        "url": "https://www.google.com/search?q=Claude%20Fable%205.2%20Anthropic%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Claude Fable 5.2 Anthropic model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Claude%20Fable%205.2%20Anthropic%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Claude Fable 5.2 Anthropic 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Claude%20Fable%205.2%20Anthropic%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Claude Fable 5.2 Anthropic GitHub README built with",
+        "url": "https://www.google.com/search?q=Claude%20Fable%205.2%20Anthropic%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Claude Fable 5.2 Anthropic B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Claude%20Fable%205.2%20Anthropic%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Claude Fable 5.2 Anthropic 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Claude%20Fable%205.2%20Anthropic%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
       }
     ],
     "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
@@ -13729,6 +13915,192 @@
     "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
   },
   {
+    "modelId": "gemini-4-carbon",
+    "slug": "gemini-4-carbon",
+    "modelName": "Gemini 4 Carbon",
+    "vendorId": "google",
+    "vendor": "Google",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 4,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "Google Cloud customer stories",
+      "Google AI / DeepMind model docs",
+      "Vertex AI customer implementation"
+    ],
+    "searchQueries": [
+      {
+        "query": "Gemini 4 Carbon Google case study customer",
+        "url": "https://www.google.com/search?q=Gemini%204%20Carbon%20Google%20case%20study%20customer"
+      },
+      {
+        "query": "Gemini 4 Carbon Google built with GitHub demo",
+        "url": "https://www.google.com/search?q=Gemini%204%20Carbon%20Google%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Gemini 4 Carbon Google production use product blog",
+        "url": "https://www.google.com/search?q=Gemini%204%20Carbon%20Google%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Gemini 4 Carbon Google model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Gemini%204%20Carbon%20Google%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Gemini 4 Carbon Google 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Gemini%204%20Carbon%20Google%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Gemini 4 Carbon Google GitHub README built with",
+        "url": "https://www.google.com/search?q=Gemini%204%20Carbon%20Google%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Gemini 4 Carbon Google B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Gemini%204%20Carbon%20Google%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Gemini 4 Carbon Google 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Gemini%204%20Carbon%20Google%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
+    "modelId": "gemini-4-hydrogen",
+    "slug": "gemini-4-hydrogen",
+    "modelName": "Gemini 4 Hydrogen",
+    "vendorId": "google",
+    "vendor": "Google",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "Google Cloud customer stories",
+      "Google AI / DeepMind model docs",
+      "Vertex AI customer implementation"
+    ],
+    "searchQueries": [
+      {
+        "query": "Gemini 4 Hydrogen Google case study customer",
+        "url": "https://www.google.com/search?q=Gemini%204%20Hydrogen%20Google%20case%20study%20customer"
+      },
+      {
+        "query": "Gemini 4 Hydrogen Google built with GitHub demo",
+        "url": "https://www.google.com/search?q=Gemini%204%20Hydrogen%20Google%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Gemini 4 Hydrogen Google production use product blog",
+        "url": "https://www.google.com/search?q=Gemini%204%20Hydrogen%20Google%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Gemini 4 Hydrogen Google model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Gemini%204%20Hydrogen%20Google%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Gemini 4 Hydrogen Google 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Gemini%204%20Hydrogen%20Google%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Gemini 4 Hydrogen Google GitHub README built with",
+        "url": "https://www.google.com/search?q=Gemini%204%20Hydrogen%20Google%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Gemini 4 Hydrogen Google B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Gemini%204%20Hydrogen%20Google%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Gemini 4 Hydrogen Google 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Gemini%204%20Hydrogen%20Google%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
+    "modelId": "gemini-4-neon",
+    "slug": "gemini-4-neon",
+    "modelName": "Gemini 4 Neon",
+    "vendorId": "google",
+    "vendor": "Google",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "Google Cloud customer stories",
+      "Google AI / DeepMind model docs",
+      "Vertex AI customer implementation"
+    ],
+    "searchQueries": [
+      {
+        "query": "Gemini 4 Neon Google case study customer",
+        "url": "https://www.google.com/search?q=Gemini%204%20Neon%20Google%20case%20study%20customer"
+      },
+      {
+        "query": "Gemini 4 Neon Google built with GitHub demo",
+        "url": "https://www.google.com/search?q=Gemini%204%20Neon%20Google%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Gemini 4 Neon Google production use product blog",
+        "url": "https://www.google.com/search?q=Gemini%204%20Neon%20Google%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Gemini 4 Neon Google model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Gemini%204%20Neon%20Google%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Gemini 4 Neon Google 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Gemini%204%20Neon%20Google%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Gemini 4 Neon Google GitHub README built with",
+        "url": "https://www.google.com/search?q=Gemini%204%20Neon%20Google%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Gemini 4 Neon Google B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Gemini%204%20Neon%20Google%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Gemini 4 Neon Google 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Gemini%204%20Neon%20Google%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
     "modelId": "gemini-robotics-er-2",
     "slug": "gemini-robotics-er-2",
     "modelName": "Gemini Robotics ER 2",
@@ -13789,6 +14161,192 @@
       }
     ],
     "upgradeGate": "Archive/Hold 状态不自动升级；需人工恢复为活跃模型后再评估案例覆盖。"
+  },
+  {
+    "modelId": "gemma-2",
+    "slug": "gemma-2",
+    "modelName": "Gemma 2",
+    "vendorId": "google",
+    "vendor": "Google",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 3,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "Google Cloud customer stories",
+      "Google AI / DeepMind model docs",
+      "Vertex AI customer implementation"
+    ],
+    "searchQueries": [
+      {
+        "query": "Gemma 2 Google case study customer",
+        "url": "https://www.google.com/search?q=Gemma%202%20Google%20case%20study%20customer"
+      },
+      {
+        "query": "Gemma 2 Google built with GitHub demo",
+        "url": "https://www.google.com/search?q=Gemma%202%20Google%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Gemma 2 Google production use product blog",
+        "url": "https://www.google.com/search?q=Gemma%202%20Google%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Gemma 2 Google model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Gemma%202%20Google%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Gemma 2 Google 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Gemma%202%20Google%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Gemma 2 Google GitHub README built with",
+        "url": "https://www.google.com/search?q=Gemma%202%20Google%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Gemma 2 Google B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Gemma%202%20Google%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Gemma 2 Google 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Gemma%202%20Google%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
+    "modelId": "gemma-3",
+    "slug": "gemma-3",
+    "modelName": "Gemma 3",
+    "vendorId": "google",
+    "vendor": "Google",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 3,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "Google Cloud customer stories",
+      "Google AI / DeepMind model docs",
+      "Vertex AI customer implementation"
+    ],
+    "searchQueries": [
+      {
+        "query": "Gemma 3 Google case study customer",
+        "url": "https://www.google.com/search?q=Gemma%203%20Google%20case%20study%20customer"
+      },
+      {
+        "query": "Gemma 3 Google built with GitHub demo",
+        "url": "https://www.google.com/search?q=Gemma%203%20Google%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Gemma 3 Google production use product blog",
+        "url": "https://www.google.com/search?q=Gemma%203%20Google%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Gemma 3 Google model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Gemma%203%20Google%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Gemma 3 Google 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Gemma%203%20Google%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Gemma 3 Google GitHub README built with",
+        "url": "https://www.google.com/search?q=Gemma%203%20Google%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Gemma 3 Google B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Gemma%203%20Google%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Gemma 3 Google 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Gemma%203%20Google%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
+    "modelId": "gemma-4",
+    "slug": "gemma-4",
+    "modelName": "Gemma 4",
+    "vendorId": "google",
+    "vendor": "Google",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 3,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "Google Cloud customer stories",
+      "Google AI / DeepMind model docs",
+      "Vertex AI customer implementation"
+    ],
+    "searchQueries": [
+      {
+        "query": "Gemma 4 Google case study customer",
+        "url": "https://www.google.com/search?q=Gemma%204%20Google%20case%20study%20customer"
+      },
+      {
+        "query": "Gemma 4 Google built with GitHub demo",
+        "url": "https://www.google.com/search?q=Gemma%204%20Google%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Gemma 4 Google production use product blog",
+        "url": "https://www.google.com/search?q=Gemma%204%20Google%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Gemma 4 Google model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Gemma%204%20Google%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Gemma 4 Google 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Gemma%204%20Google%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Gemma 4 Google GitHub README built with",
+        "url": "https://www.google.com/search?q=Gemma%204%20Google%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Gemma 4 Google B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Gemma%204%20Google%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Gemma 4 Google 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Gemma%204%20Google%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
   },
   {
     "modelId": "gemma-4-26b-a4b",
@@ -14969,6 +15527,130 @@
     "upgradeGate": "Archive/Hold 状态不自动升级；需人工恢复为活跃模型后再评估案例覆盖。"
   },
   {
+    "modelId": "ling-3-2-air",
+    "slug": "ling-3-2-air",
+    "modelName": "Ling-3.2-air",
+    "vendorId": "inclusionai",
+    "vendor": "InclusionAI",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "official release or docs",
+      "customer story or product page",
+      "public repo, demo, PR, video or engineering blog"
+    ],
+    "searchQueries": [
+      {
+        "query": "Ling-3.2-air InclusionAI case study customer",
+        "url": "https://www.google.com/search?q=Ling-3.2-air%20InclusionAI%20case%20study%20customer"
+      },
+      {
+        "query": "Ling-3.2-air InclusionAI built with GitHub demo",
+        "url": "https://www.google.com/search?q=Ling-3.2-air%20InclusionAI%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Ling-3.2-air InclusionAI production use product blog",
+        "url": "https://www.google.com/search?q=Ling-3.2-air%20InclusionAI%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Ling-3.2-air InclusionAI model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Ling-3.2-air%20InclusionAI%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Ling-3.2-air InclusionAI 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Ling-3.2-air%20InclusionAI%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Ling-3.2-air InclusionAI GitHub README built with",
+        "url": "https://www.google.com/search?q=Ling-3.2-air%20InclusionAI%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Ling-3.2-air InclusionAI B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Ling-3.2-air%20InclusionAI%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Ling-3.2-air InclusionAI 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Ling-3.2-air%20InclusionAI%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
+    "modelId": "lingsante-3-1-flash-1119",
+    "slug": "lingsante-3-1-flash-1119",
+    "modelName": "LingSante-3.1-flash",
+    "vendorId": "inclusionai",
+    "vendor": "InclusionAI",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "official release or docs",
+      "customer story or product page",
+      "public repo, demo, PR, video or engineering blog"
+    ],
+    "searchQueries": [
+      {
+        "query": "LingSante-3.1-flash InclusionAI case study customer",
+        "url": "https://www.google.com/search?q=LingSante-3.1-flash%20InclusionAI%20case%20study%20customer"
+      },
+      {
+        "query": "LingSante-3.1-flash InclusionAI built with GitHub demo",
+        "url": "https://www.google.com/search?q=LingSante-3.1-flash%20InclusionAI%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "LingSante-3.1-flash InclusionAI production use product blog",
+        "url": "https://www.google.com/search?q=LingSante-3.1-flash%20InclusionAI%20production%20use%20product%20blog"
+      },
+      {
+        "query": "LingSante-3.1-flash InclusionAI model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=LingSante-3.1-flash%20InclusionAI%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "LingSante-3.1-flash InclusionAI 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=LingSante-3.1-flash%20InclusionAI%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "LingSante-3.1-flash InclusionAI GitHub README built with",
+        "url": "https://www.google.com/search?q=LingSante-3.1-flash%20InclusionAI%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "LingSante-3.1-flash InclusionAI B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=LingSante-3.1-flash%20InclusionAI%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "LingSante-3.1-flash InclusionAI 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=LingSante-3.1-flash%20InclusionAI%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
     "modelId": "ring-2-6-1t",
     "slug": "ring-2-6-1t",
     "modelName": "Ring-2.6-1T",
@@ -15961,6 +16643,130 @@
     "upgradeGate": "Archive/Hold 状态不自动升级；需人工恢复为活跃模型后再评估案例覆盖。"
   },
   {
+    "modelId": "lfm3-1-7b",
+    "slug": "lfm3-1-7b",
+    "modelName": "LFM3-1.7B",
+    "vendorId": "liquid-ai",
+    "vendor": "Liquid AI",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "official release or docs",
+      "customer story or product page",
+      "public repo, demo, PR, video or engineering blog"
+    ],
+    "searchQueries": [
+      {
+        "query": "LFM3-1.7B Liquid AI case study customer",
+        "url": "https://www.google.com/search?q=LFM3-1.7B%20Liquid%20AI%20case%20study%20customer"
+      },
+      {
+        "query": "LFM3-1.7B Liquid AI built with GitHub demo",
+        "url": "https://www.google.com/search?q=LFM3-1.7B%20Liquid%20AI%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "LFM3-1.7B Liquid AI production use product blog",
+        "url": "https://www.google.com/search?q=LFM3-1.7B%20Liquid%20AI%20production%20use%20product%20blog"
+      },
+      {
+        "query": "LFM3-1.7B Liquid AI model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=LFM3-1.7B%20Liquid%20AI%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "LFM3-1.7B Liquid AI 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=LFM3-1.7B%20Liquid%20AI%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "LFM3-1.7B Liquid AI GitHub README built with",
+        "url": "https://www.google.com/search?q=LFM3-1.7B%20Liquid%20AI%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "LFM3-1.7B Liquid AI B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=LFM3-1.7B%20Liquid%20AI%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "LFM3-1.7B Liquid AI 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=LFM3-1.7B%20Liquid%20AI%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
+    "modelId": "lfm3-vl-2b",
+    "slug": "lfm3-vl-2b",
+    "modelName": "LFM3-VL-2B",
+    "vendorId": "liquid-ai",
+    "vendor": "Liquid AI",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "official release or docs",
+      "customer story or product page",
+      "public repo, demo, PR, video or engineering blog"
+    ],
+    "searchQueries": [
+      {
+        "query": "LFM3-VL-2B Liquid AI case study customer",
+        "url": "https://www.google.com/search?q=LFM3-VL-2B%20Liquid%20AI%20case%20study%20customer"
+      },
+      {
+        "query": "LFM3-VL-2B Liquid AI built with GitHub demo",
+        "url": "https://www.google.com/search?q=LFM3-VL-2B%20Liquid%20AI%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "LFM3-VL-2B Liquid AI production use product blog",
+        "url": "https://www.google.com/search?q=LFM3-VL-2B%20Liquid%20AI%20production%20use%20product%20blog"
+      },
+      {
+        "query": "LFM3-VL-2B Liquid AI model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=LFM3-VL-2B%20Liquid%20AI%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "LFM3-VL-2B Liquid AI 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=LFM3-VL-2B%20Liquid%20AI%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "LFM3-VL-2B Liquid AI GitHub README built with",
+        "url": "https://www.google.com/search?q=LFM3-VL-2B%20Liquid%20AI%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "LFM3-VL-2B Liquid AI B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=LFM3-VL-2B%20Liquid%20AI%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "LFM3-VL-2B Liquid AI 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=LFM3-VL-2B%20Liquid%20AI%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
     "modelId": "longcat-2-0",
     "slug": "longcat-2-0",
     "modelName": "LongCat 2.0",
@@ -16333,6 +17139,68 @@
     "upgradeGate": "Archive/Hold 状态不自动升级；需人工恢复为活跃模型后再评估案例覆盖。"
   },
   {
+    "modelId": "k2-horizon-32b",
+    "slug": "k2-horizon-32b",
+    "modelName": "K2 Horizon 32B",
+    "vendorId": "mbzuai-ifm",
+    "vendor": "MBZUAI Institute of Foundation Models",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "official release or docs",
+      "customer story or product page",
+      "public repo, demo, PR, video or engineering blog"
+    ],
+    "searchQueries": [
+      {
+        "query": "K2 Horizon 32B MBZUAI Institute of Foundation Models case study customer",
+        "url": "https://www.google.com/search?q=K2%20Horizon%2032B%20MBZUAI%20Institute%20of%20Foundation%20Models%20case%20study%20customer"
+      },
+      {
+        "query": "K2 Horizon 32B MBZUAI Institute of Foundation Models built with GitHub demo",
+        "url": "https://www.google.com/search?q=K2%20Horizon%2032B%20MBZUAI%20Institute%20of%20Foundation%20Models%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "K2 Horizon 32B MBZUAI Institute of Foundation Models production use product blog",
+        "url": "https://www.google.com/search?q=K2%20Horizon%2032B%20MBZUAI%20Institute%20of%20Foundation%20Models%20production%20use%20product%20blog"
+      },
+      {
+        "query": "K2 Horizon 32B MBZUAI Institute of Foundation Models model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=K2%20Horizon%2032B%20MBZUAI%20Institute%20of%20Foundation%20Models%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "K2 Horizon 32B MBZUAI Institute of Foundation Models 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=K2%20Horizon%2032B%20MBZUAI%20Institute%20of%20Foundation%20Models%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "K2 Horizon 32B MBZUAI Institute of Foundation Models GitHub README built with",
+        "url": "https://www.google.com/search?q=K2%20Horizon%2032B%20MBZUAI%20Institute%20of%20Foundation%20Models%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "K2 Horizon 32B MBZUAI Institute of Foundation Models B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=K2%20Horizon%2032B%20MBZUAI%20Institute%20of%20Foundation%20Models%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "K2 Horizon 32B MBZUAI Institute of Foundation Models 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=K2%20Horizon%2032B%20MBZUAI%20Institute%20of%20Foundation%20Models%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
     "modelId": "k2-horizon-375b-a23b",
     "slug": "k2-horizon-375b-a23b",
     "modelName": "K2 Horizon 375B A23B",
@@ -16517,6 +17385,68 @@
       }
     ],
     "upgradeGate": "Archive/Hold 状态不自动升级；需人工恢复为活跃模型后再评估案例覆盖。"
+  },
+  {
+    "modelId": "muse-ember",
+    "slug": "muse-ember",
+    "modelName": "Muse Ember",
+    "vendorId": "meta",
+    "vendor": "Meta",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "Llama official case studies",
+      "Meta AI model cards",
+      "customer implementation pages"
+    ],
+    "searchQueries": [
+      {
+        "query": "Muse Ember Meta case study customer",
+        "url": "https://www.google.com/search?q=Muse%20Ember%20Meta%20case%20study%20customer"
+      },
+      {
+        "query": "Muse Ember Meta built with GitHub demo",
+        "url": "https://www.google.com/search?q=Muse%20Ember%20Meta%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Muse Ember Meta production use product blog",
+        "url": "https://www.google.com/search?q=Muse%20Ember%20Meta%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Muse Ember Meta model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Muse%20Ember%20Meta%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Muse Ember Meta 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Muse%20Ember%20Meta%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Muse Ember Meta GitHub README built with",
+        "url": "https://www.google.com/search?q=Muse%20Ember%20Meta%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Muse Ember Meta B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Muse%20Ember%20Meta%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Muse Ember Meta 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Muse%20Ember%20Meta%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
   },
   {
     "modelId": "muse-glimmer",
@@ -17635,68 +18565,6 @@
     "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
   },
   {
-    "modelId": "mistral-large-4",
-    "slug": "mistral-large-4",
-    "modelName": "Mistral Large 4",
-    "vendorId": "mistral",
-    "vendor": "Mistral",
-    "publishability": "Hold",
-    "aCaseCount": 0,
-    "minACases": 3,
-    "targetACases": 5,
-    "minDeficit": 0,
-    "targetDeficit": 0,
-    "sourceCount": 3,
-    "score": null,
-    "priority": "P3",
-    "status": "archive_review",
-    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
-    "requiredEvidence": [
-      "当前不进入活跃模型目标线，暂停自动补案例。",
-      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
-    ],
-    "targetSources": [
-      "official release or docs",
-      "customer story or product page",
-      "public repo, demo, PR, video or engineering blog"
-    ],
-    "searchQueries": [
-      {
-        "query": "Mistral Large 4 Mistral case study customer",
-        "url": "https://www.google.com/search?q=Mistral%20Large%204%20Mistral%20case%20study%20customer"
-      },
-      {
-        "query": "Mistral Large 4 Mistral built with GitHub demo",
-        "url": "https://www.google.com/search?q=Mistral%20Large%204%20Mistral%20built%20with%20GitHub%20demo"
-      },
-      {
-        "query": "Mistral Large 4 Mistral production use product blog",
-        "url": "https://www.google.com/search?q=Mistral%20Large%204%20Mistral%20production%20use%20product%20blog"
-      },
-      {
-        "query": "Mistral Large 4 Mistral model card docs API pricing context window",
-        "url": "https://www.google.com/search?q=Mistral%20Large%204%20Mistral%20model%20card%20docs%20API%20pricing%20context%20window"
-      },
-      {
-        "query": "Mistral Large 4 Mistral 真实使用 案例 项目 开源",
-        "url": "https://www.google.com/search?q=Mistral%20Large%204%20Mistral%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
-      },
-      {
-        "query": "Mistral Large 4 Mistral GitHub README built with",
-        "url": "https://www.google.com/search?q=Mistral%20Large%204%20Mistral%20GitHub%20README%20built%20with"
-      },
-      {
-        "query": "Mistral Large 4 Mistral B站 使用 案例 demo",
-        "url": "https://www.google.com/search?q=Mistral%20Large%204%20Mistral%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
-      },
-      {
-        "query": "Mistral Large 4 Mistral 微信公众号 使用 案例 产品",
-        "url": "https://www.google.com/search?q=Mistral%20Large%204%20Mistral%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
-      }
-    ],
-    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
-  },
-  {
     "modelId": "mistral-medium-3-5",
     "slug": "mistral-medium-3-5",
     "modelName": "Mistral Medium 3.5",
@@ -17816,6 +18684,68 @@
       {
         "query": "Mistral Small 4 Mistral 微信公众号 使用 案例 产品",
         "url": "https://www.google.com/search?q=Mistral%20Small%204%20Mistral%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
+    "modelId": "mistral-large-4",
+    "slug": "mistral-large-4",
+    "modelName": "Mistral Large 4",
+    "vendorId": "mistral",
+    "vendor": "Mistral AI",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 3,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "official release or docs",
+      "customer story or product page",
+      "public repo, demo, PR, video or engineering blog"
+    ],
+    "searchQueries": [
+      {
+        "query": "Mistral Large 4 Mistral AI case study customer",
+        "url": "https://www.google.com/search?q=Mistral%20Large%204%20Mistral%20AI%20case%20study%20customer"
+      },
+      {
+        "query": "Mistral Large 4 Mistral AI built with GitHub demo",
+        "url": "https://www.google.com/search?q=Mistral%20Large%204%20Mistral%20AI%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Mistral Large 4 Mistral AI production use product blog",
+        "url": "https://www.google.com/search?q=Mistral%20Large%204%20Mistral%20AI%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Mistral Large 4 Mistral AI model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Mistral%20Large%204%20Mistral%20AI%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Mistral Large 4 Mistral AI 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Mistral%20Large%204%20Mistral%20AI%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Mistral Large 4 Mistral AI GitHub README built with",
+        "url": "https://www.google.com/search?q=Mistral%20Large%204%20Mistral%20AI%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Mistral Large 4 Mistral AI B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Mistral%20Large%204%20Mistral%20AI%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Mistral Large 4 Mistral AI 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Mistral%20Large%204%20Mistral%20AI%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
       }
     ],
     "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
@@ -18069,6 +18999,68 @@
     "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
   },
   {
+    "modelId": "quasar-1-2-358b",
+    "slug": "quasar-1-2-358b",
+    "modelName": "Quasar 1.2 358B",
+    "vendorId": "multiverse-computing",
+    "vendor": "Multiverse Computing",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "official release or docs",
+      "customer story or product page",
+      "public repo, demo, PR, video or engineering blog"
+    ],
+    "searchQueries": [
+      {
+        "query": "Quasar 1.2 358B Multiverse Computing case study customer",
+        "url": "https://www.google.com/search?q=Quasar%201.2%20358B%20Multiverse%20Computing%20case%20study%20customer"
+      },
+      {
+        "query": "Quasar 1.2 358B Multiverse Computing built with GitHub demo",
+        "url": "https://www.google.com/search?q=Quasar%201.2%20358B%20Multiverse%20Computing%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Quasar 1.2 358B Multiverse Computing production use product blog",
+        "url": "https://www.google.com/search?q=Quasar%201.2%20358B%20Multiverse%20Computing%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Quasar 1.2 358B Multiverse Computing model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Quasar%201.2%20358B%20Multiverse%20Computing%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Quasar 1.2 358B Multiverse Computing 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Quasar%201.2%20358B%20Multiverse%20Computing%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Quasar 1.2 358B Multiverse Computing GitHub README built with",
+        "url": "https://www.google.com/search?q=Quasar%201.2%20358B%20Multiverse%20Computing%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Quasar 1.2 358B Multiverse Computing B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Quasar%201.2%20358B%20Multiverse%20Computing%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Quasar 1.2 358B Multiverse Computing 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Quasar%201.2%20358B%20Multiverse%20Computing%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
     "modelId": "quasar-438b",
     "slug": "quasar-438b",
     "modelName": "Quasar 438B",
@@ -18188,6 +19180,68 @@
       {
         "query": "Nanbeige4.1-3B Nanbeige 微信公众号 使用 案例 产品",
         "url": "https://www.google.com/search?q=Nanbeige4.1-3B%20Nanbeige%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
+    "modelId": "nanbeige4-3-33b",
+    "slug": "nanbeige4-3-33b",
+    "modelName": "Nanbeige4.3-33B",
+    "vendorId": "nanbeige",
+    "vendor": "Nanbeige",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 4,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "official release or docs",
+      "customer story or product page",
+      "public repo, demo, PR, video or engineering blog"
+    ],
+    "searchQueries": [
+      {
+        "query": "Nanbeige4.3-33B Nanbeige case study customer",
+        "url": "https://www.google.com/search?q=Nanbeige4.3-33B%20Nanbeige%20case%20study%20customer"
+      },
+      {
+        "query": "Nanbeige4.3-33B Nanbeige built with GitHub demo",
+        "url": "https://www.google.com/search?q=Nanbeige4.3-33B%20Nanbeige%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Nanbeige4.3-33B Nanbeige production use product blog",
+        "url": "https://www.google.com/search?q=Nanbeige4.3-33B%20Nanbeige%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Nanbeige4.3-33B Nanbeige model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Nanbeige4.3-33B%20Nanbeige%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Nanbeige4.3-33B Nanbeige 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Nanbeige4.3-33B%20Nanbeige%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Nanbeige4.3-33B Nanbeige GitHub README built with",
+        "url": "https://www.google.com/search?q=Nanbeige4.3-33B%20Nanbeige%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Nanbeige4.3-33B Nanbeige B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Nanbeige4.3-33B%20Nanbeige%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Nanbeige4.3-33B Nanbeige 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Nanbeige4.3-33B%20Nanbeige%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
       }
     ],
     "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
@@ -19495,6 +20549,68 @@
     "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
   },
   {
+    "modelId": "astra-for-law-6-2",
+    "slug": "astra-for-law-6-2",
+    "modelName": "Astra for Law 6.2",
+    "vendorId": "openai",
+    "vendor": "OpenAI",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "OpenAI customer stories / news",
+      "OpenAI platform model docs",
+      "customer product blog or press release"
+    ],
+    "searchQueries": [
+      {
+        "query": "Astra for Law 6.2 OpenAI case study customer",
+        "url": "https://www.google.com/search?q=Astra%20for%20Law%206.2%20OpenAI%20case%20study%20customer"
+      },
+      {
+        "query": "Astra for Law 6.2 OpenAI built with GitHub demo",
+        "url": "https://www.google.com/search?q=Astra%20for%20Law%206.2%20OpenAI%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Astra for Law 6.2 OpenAI production use product blog",
+        "url": "https://www.google.com/search?q=Astra%20for%20Law%206.2%20OpenAI%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Astra for Law 6.2 OpenAI model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Astra%20for%20Law%206.2%20OpenAI%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Astra for Law 6.2 OpenAI 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Astra%20for%20Law%206.2%20OpenAI%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Astra for Law 6.2 OpenAI GitHub README built with",
+        "url": "https://www.google.com/search?q=Astra%20for%20Law%206.2%20OpenAI%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Astra for Law 6.2 OpenAI B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Astra%20for%20Law%206.2%20OpenAI%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Astra for Law 6.2 OpenAI 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Astra%20for%20Law%206.2%20OpenAI%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
     "modelId": "chatgpt-images-2-5",
     "slug": "chatgpt-images-2-5",
     "modelName": "ChatGPT Images 2.5",
@@ -20482,6 +21598,130 @@
       {
         "query": "GPT-6.1 Sol OpenAI 微信公众号 使用 案例 产品",
         "url": "https://www.google.com/search?q=GPT-6.1%20Sol%20OpenAI%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
+    "modelId": "gpt-6-2-astra",
+    "slug": "gpt-6-2-astra",
+    "modelName": "GPT-6.2 Astra",
+    "vendorId": "openai",
+    "vendor": "OpenAI",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "OpenAI customer stories / news",
+      "OpenAI platform model docs",
+      "customer product blog or press release"
+    ],
+    "searchQueries": [
+      {
+        "query": "GPT-6.2 Astra OpenAI case study customer",
+        "url": "https://www.google.com/search?q=GPT-6.2%20Astra%20OpenAI%20case%20study%20customer"
+      },
+      {
+        "query": "GPT-6.2 Astra OpenAI built with GitHub demo",
+        "url": "https://www.google.com/search?q=GPT-6.2%20Astra%20OpenAI%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "GPT-6.2 Astra OpenAI production use product blog",
+        "url": "https://www.google.com/search?q=GPT-6.2%20Astra%20OpenAI%20production%20use%20product%20blog"
+      },
+      {
+        "query": "GPT-6.2 Astra OpenAI model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=GPT-6.2%20Astra%20OpenAI%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "GPT-6.2 Astra OpenAI 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=GPT-6.2%20Astra%20OpenAI%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "GPT-6.2 Astra OpenAI GitHub README built with",
+        "url": "https://www.google.com/search?q=GPT-6.2%20Astra%20OpenAI%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "GPT-6.2 Astra OpenAI B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=GPT-6.2%20Astra%20OpenAI%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "GPT-6.2 Astra OpenAI 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=GPT-6.2%20Astra%20OpenAI%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
+    "modelId": "gpt-6-2-sol",
+    "slug": "gpt-6-2-sol",
+    "modelName": "GPT-6.2 Sol",
+    "vendorId": "openai",
+    "vendor": "OpenAI",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "OpenAI customer stories / news",
+      "OpenAI platform model docs",
+      "customer product blog or press release"
+    ],
+    "searchQueries": [
+      {
+        "query": "GPT-6.2 Sol OpenAI case study customer",
+        "url": "https://www.google.com/search?q=GPT-6.2%20Sol%20OpenAI%20case%20study%20customer"
+      },
+      {
+        "query": "GPT-6.2 Sol OpenAI built with GitHub demo",
+        "url": "https://www.google.com/search?q=GPT-6.2%20Sol%20OpenAI%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "GPT-6.2 Sol OpenAI production use product blog",
+        "url": "https://www.google.com/search?q=GPT-6.2%20Sol%20OpenAI%20production%20use%20product%20blog"
+      },
+      {
+        "query": "GPT-6.2 Sol OpenAI model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=GPT-6.2%20Sol%20OpenAI%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "GPT-6.2 Sol OpenAI 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=GPT-6.2%20Sol%20OpenAI%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "GPT-6.2 Sol OpenAI GitHub README built with",
+        "url": "https://www.google.com/search?q=GPT-6.2%20Sol%20OpenAI%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "GPT-6.2 Sol OpenAI B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=GPT-6.2%20Sol%20OpenAI%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "GPT-6.2 Sol OpenAI 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=GPT-6.2%20Sol%20OpenAI%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
       }
     ],
     "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
@@ -21727,6 +22967,68 @@
     "upgradeGate": "Archive/Hold 状态不自动升级；需人工恢复为活跃模型后再评估案例覆盖。"
   },
   {
+    "modelId": "qwen4-max",
+    "slug": "qwen4-max",
+    "modelName": "Qwen4 Max",
+    "vendorId": "qwen-alibaba",
+    "vendor": "Qwen",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "Qwen official blog / docs",
+      "ModelScope or GitHub model page",
+      "developer project demos with source"
+    ],
+    "searchQueries": [
+      {
+        "query": "Qwen4 Max Qwen case study customer",
+        "url": "https://www.google.com/search?q=Qwen4%20Max%20Qwen%20case%20study%20customer"
+      },
+      {
+        "query": "Qwen4 Max Qwen built with GitHub demo",
+        "url": "https://www.google.com/search?q=Qwen4%20Max%20Qwen%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Qwen4 Max Qwen production use product blog",
+        "url": "https://www.google.com/search?q=Qwen4%20Max%20Qwen%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Qwen4 Max Qwen model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Qwen4%20Max%20Qwen%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Qwen4 Max Qwen 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Qwen4%20Max%20Qwen%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Qwen4 Max Qwen GitHub README built with",
+        "url": "https://www.google.com/search?q=Qwen4%20Max%20Qwen%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Qwen4 Max Qwen B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Qwen4%20Max%20Qwen%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Qwen4 Max Qwen 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Qwen4%20Max%20Qwen%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
     "modelId": "qwen3-6-flash",
     "slug": "qwen3-6-flash",
     "modelName": "Qwen3.6 Flash",
@@ -22223,6 +23525,68 @@
     "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
   },
   {
+    "modelId": "agnes-2-5-pro-theta",
+    "slug": "agnes-2-5-pro-theta",
+    "modelName": "Agnes 2.5 Pro Theta",
+    "vendorId": "sapiens-ai",
+    "vendor": "Sapiens AI",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "official release or docs",
+      "customer story or product page",
+      "public repo, demo, PR, video or engineering blog"
+    ],
+    "searchQueries": [
+      {
+        "query": "Agnes 2.5 Pro Theta Sapiens AI case study customer",
+        "url": "https://www.google.com/search?q=Agnes%202.5%20Pro%20Theta%20Sapiens%20AI%20case%20study%20customer"
+      },
+      {
+        "query": "Agnes 2.5 Pro Theta Sapiens AI built with GitHub demo",
+        "url": "https://www.google.com/search?q=Agnes%202.5%20Pro%20Theta%20Sapiens%20AI%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Agnes 2.5 Pro Theta Sapiens AI production use product blog",
+        "url": "https://www.google.com/search?q=Agnes%202.5%20Pro%20Theta%20Sapiens%20AI%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Agnes 2.5 Pro Theta Sapiens AI model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Agnes%202.5%20Pro%20Theta%20Sapiens%20AI%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Agnes 2.5 Pro Theta Sapiens AI 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Agnes%202.5%20Pro%20Theta%20Sapiens%20AI%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Agnes 2.5 Pro Theta Sapiens AI GitHub README built with",
+        "url": "https://www.google.com/search?q=Agnes%202.5%20Pro%20Theta%20Sapiens%20AI%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Agnes 2.5 Pro Theta Sapiens AI B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Agnes%202.5%20Pro%20Theta%20Sapiens%20AI%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Agnes 2.5 Pro Theta Sapiens AI 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Agnes%202.5%20Pro%20Theta%20Sapiens%20AI%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
     "modelId": "sarvam-105b",
     "slug": "sarvam-105b",
     "modelName": "Sarvam 105B",
@@ -22657,6 +24021,68 @@
     "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
   },
   {
+    "modelId": "step-5",
+    "slug": "step-5",
+    "modelName": "Step 5",
+    "vendorId": "stepfun",
+    "vendor": "StepFun",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "official release or docs",
+      "customer story or product page",
+      "public repo, demo, PR, video or engineering blog"
+    ],
+    "searchQueries": [
+      {
+        "query": "Step 5 StepFun case study customer",
+        "url": "https://www.google.com/search?q=Step%205%20StepFun%20case%20study%20customer"
+      },
+      {
+        "query": "Step 5 StepFun built with GitHub demo",
+        "url": "https://www.google.com/search?q=Step%205%20StepFun%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Step 5 StepFun production use product blog",
+        "url": "https://www.google.com/search?q=Step%205%20StepFun%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Step 5 StepFun model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Step%205%20StepFun%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Step 5 StepFun 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Step%205%20StepFun%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Step 5 StepFun GitHub README built with",
+        "url": "https://www.google.com/search?q=Step%205%20StepFun%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Step 5 StepFun B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Step%205%20StepFun%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Step 5 StepFun 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Step%205%20StepFun%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
     "modelId": "step-5-preview",
     "slug": "step-5-preview",
     "modelName": "Step 5 Preview",
@@ -22967,6 +24393,68 @@
     "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
   },
   {
+    "modelId": "tencent-hy4",
+    "slug": "tencent-hy4",
+    "modelName": "Tencent Hy4",
+    "vendorId": "tencent",
+    "vendor": "Tencent",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "official release or docs",
+      "customer story or product page",
+      "public repo, demo, PR, video or engineering blog"
+    ],
+    "searchQueries": [
+      {
+        "query": "Tencent Hy4 Tencent case study customer",
+        "url": "https://www.google.com/search?q=Tencent%20Hy4%20Tencent%20case%20study%20customer"
+      },
+      {
+        "query": "Tencent Hy4 Tencent built with GitHub demo",
+        "url": "https://www.google.com/search?q=Tencent%20Hy4%20Tencent%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Tencent Hy4 Tencent production use product blog",
+        "url": "https://www.google.com/search?q=Tencent%20Hy4%20Tencent%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Tencent Hy4 Tencent model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Tencent%20Hy4%20Tencent%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Tencent Hy4 Tencent 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Tencent%20Hy4%20Tencent%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Tencent Hy4 Tencent GitHub README built with",
+        "url": "https://www.google.com/search?q=Tencent%20Hy4%20Tencent%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Tencent Hy4 Tencent B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Tencent%20Hy4%20Tencent%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Tencent Hy4 Tencent 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Tencent%20Hy4%20Tencent%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
     "modelId": "inkling",
     "slug": "inkling",
     "modelName": "Inkling",
@@ -23024,6 +24512,130 @@
       {
         "query": "Inkling Thinking Machines Lab 微信公众号 使用 案例 产品",
         "url": "https://www.google.com/search?q=Inkling%20Thinking%20Machines%20Lab%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
+    "modelId": "inkling-2-mini",
+    "slug": "inkling-2-mini",
+    "modelName": "Inkling 2 Mini",
+    "vendorId": "thinking-machines-lab",
+    "vendor": "Thinking Machines Lab",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "official release or docs",
+      "customer story or product page",
+      "public repo, demo, PR, video or engineering blog"
+    ],
+    "searchQueries": [
+      {
+        "query": "Inkling 2 Mini Thinking Machines Lab case study customer",
+        "url": "https://www.google.com/search?q=Inkling%202%20Mini%20Thinking%20Machines%20Lab%20case%20study%20customer"
+      },
+      {
+        "query": "Inkling 2 Mini Thinking Machines Lab built with GitHub demo",
+        "url": "https://www.google.com/search?q=Inkling%202%20Mini%20Thinking%20Machines%20Lab%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Inkling 2 Mini Thinking Machines Lab production use product blog",
+        "url": "https://www.google.com/search?q=Inkling%202%20Mini%20Thinking%20Machines%20Lab%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Inkling 2 Mini Thinking Machines Lab model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Inkling%202%20Mini%20Thinking%20Machines%20Lab%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Inkling 2 Mini Thinking Machines Lab 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Inkling%202%20Mini%20Thinking%20Machines%20Lab%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Inkling 2 Mini Thinking Machines Lab GitHub README built with",
+        "url": "https://www.google.com/search?q=Inkling%202%20Mini%20Thinking%20Machines%20Lab%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Inkling 2 Mini Thinking Machines Lab B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Inkling%202%20Mini%20Thinking%20Machines%20Lab%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Inkling 2 Mini Thinking Machines Lab 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Inkling%202%20Mini%20Thinking%20Machines%20Lab%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
+      }
+    ],
+    "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"
+  },
+  {
+    "modelId": "inkling-2-small",
+    "slug": "inkling-2-small",
+    "modelName": "Inkling 2 Small",
+    "vendorId": "thinking-machines-lab",
+    "vendor": "Thinking Machines Lab",
+    "publishability": "Hold",
+    "aCaseCount": 0,
+    "minACases": 3,
+    "targetACases": 5,
+    "minDeficit": 0,
+    "targetDeficit": 0,
+    "sourceCount": 2,
+    "score": null,
+    "priority": "P3",
+    "status": "archive_review",
+    "blocker": "归档或暂停状态，先确认是否仍需公开模型页。",
+    "requiredEvidence": [
+      "当前不进入活跃模型目标线，暂停自动补案例。",
+      "若恢复为活跃模型，先确认模型身份、公开可用性和一手资料，再补 A 类案例。"
+    ],
+    "targetSources": [
+      "official release or docs",
+      "customer story or product page",
+      "public repo, demo, PR, video or engineering blog"
+    ],
+    "searchQueries": [
+      {
+        "query": "Inkling 2 Small Thinking Machines Lab case study customer",
+        "url": "https://www.google.com/search?q=Inkling%202%20Small%20Thinking%20Machines%20Lab%20case%20study%20customer"
+      },
+      {
+        "query": "Inkling 2 Small Thinking Machines Lab built with GitHub demo",
+        "url": "https://www.google.com/search?q=Inkling%202%20Small%20Thinking%20Machines%20Lab%20built%20with%20GitHub%20demo"
+      },
+      {
+        "query": "Inkling 2 Small Thinking Machines Lab production use product blog",
+        "url": "https://www.google.com/search?q=Inkling%202%20Small%20Thinking%20Machines%20Lab%20production%20use%20product%20blog"
+      },
+      {
+        "query": "Inkling 2 Small Thinking Machines Lab model card docs API pricing context window",
+        "url": "https://www.google.com/search?q=Inkling%202%20Small%20Thinking%20Machines%20Lab%20model%20card%20docs%20API%20pricing%20context%20window"
+      },
+      {
+        "query": "Inkling 2 Small Thinking Machines Lab 真实使用 案例 项目 开源",
+        "url": "https://www.google.com/search?q=Inkling%202%20Small%20Thinking%20Machines%20Lab%20%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E9%A1%B9%E7%9B%AE%20%E5%BC%80%E6%BA%90"
+      },
+      {
+        "query": "Inkling 2 Small Thinking Machines Lab GitHub README built with",
+        "url": "https://www.google.com/search?q=Inkling%202%20Small%20Thinking%20Machines%20Lab%20GitHub%20README%20built%20with"
+      },
+      {
+        "query": "Inkling 2 Small Thinking Machines Lab B站 使用 案例 demo",
+        "url": "https://www.google.com/search?q=Inkling%202%20Small%20Thinking%20Machines%20Lab%20B%E7%AB%99%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20demo"
+      },
+      {
+        "query": "Inkling 2 Small Thinking Machines Lab 微信公众号 使用 案例 产品",
+        "url": "https://www.google.com/search?q=Inkling%202%20Small%20Thinking%20Machines%20Lab%20%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%20%E4%BD%BF%E7%94%A8%20%E6%A1%88%E4%BE%8B%20%E4%BA%A7%E5%93%81"
       }
     ],
     "upgradeGate": "Archive/Hold 状态不自动补案例；需人工恢复为活跃模型后再进入 backfill。"

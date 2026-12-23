@@ -1,29 +1,29 @@
 # Evidence Backfill Full Plan
 
-> Generated from site data. Dataset cut: 2026-11-03.
+> Generated from site data. Dataset cut: 2026-12-23.
 
 ## Summary
 
-- Models: 396
-- Active models: 158
-- Publishable models: 158
+- Models: 422
+- Active models: 159
+- Publishable models: 159
 - Limited models: 0
 - Archive models: 4
-- Verified A-grade cases: 1091
-- Models without A-grade cases: 162
+- Verified A-grade cases: 1099
+- Models without A-grade cases: 186
 - Minimum public case line: 3 A-grade cases per model
 - Full target case line: 5 A-grade cases per model
-- Models meeting minimum line: 158
-- Models meeting full target line: 158
+- Models meeting minimum line: 159
+- Models meeting full target line: 159
 - Active A-case deficit to minimum line: 0
 - Active A-case deficit to full target line: 0
-- All-model A-case deficit to minimum line: 533
-- All-model A-case deficit to full target line: 991
-- Backfill rows: 396
+- All-model A-case deficit to minimum line: 605
+- All-model A-case deficit to full target line: 1113
+- Backfill rows: 422
 - P0 rows: 0
 - P1 rows: 0
-- P2 rows: 158
-- P3 rows: 238
+- P2 rows: 159
+- P3 rows: 263
 
 ## Operating Rule
 
