@@ -4,17 +4,17 @@
   "datasetCut": "2026-12-23",
   "policy": "Every public A showcase case must have a stable archive target for original evidence and public artifact URLs. This manifest is the queue and integrity ledger for external evidence snapshots.",
   "summary": {
-    "aCaseCount": 1099,
-    "manifestedCases": 1099,
+    "aCaseCount": 1105,
+    "manifestedCases": 1105,
     "missingOriginalEvidence": 0,
     "missingArtifact": 0,
     "snapshottedCases": 594,
     "partialSnapshotCases": 0,
     "snapshotAttentionCases": 1,
-    "pendingSnapshotCases": 504,
+    "pendingSnapshotCases": 510,
     "snapshotIssueTypes": 2,
-    "uniqueHosts": 158,
-    "targets": 2203
+    "uniqueHosts": 160,
+    "targets": 2215
   },
   "hosts": [
     "3d-sound-journey-builder.vercel.app",
@@ -77,6 +77,7 @@
     "exp.volcengine.com",
     "exywuu.github.io",
     "fal.ai",
+    "finmickey.github.io",
     "fireworks.ai",
     "flo.ruv.io",
     "gemini.google.com",
@@ -97,6 +98,7 @@
     "kimi.com",
     "lailoo.github.io",
     "latent.space",
+    "leeruibin.github.io",
     "legis-pilot.vercel.app",
     "lf3-static.bytednsdoc.com",
     "llama.com",
@@ -182,24 +184,24 @@
       "label": "未开始抓取",
       "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
       "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。",
-      "cases": 504,
-      "targets": 1010,
-      "highPriorityCases": 433,
+      "cases": 510,
+      "targets": 1022,
+      "highPriorityCases": 439,
       "hosts": [
         {
           "host": "github.com",
-          "cases": 381,
-          "targets": 672
+          "cases": 384,
+          "targets": 675
         },
         {
           "host": "huggingface.co",
-          "cases": 57,
-          "targets": 92
+          "cases": 58,
+          "targets": 93
         },
         {
           "host": "raw.githubusercontent.com",
-          "cases": 49,
-          "targets": 49
+          "cases": 55,
+          "targets": 55
         },
         {
           "host": "bilibili.com",
@@ -10531,6 +10533,111 @@
       ]
     },
     {
+      "caseId": "gemma-2-google-chrome-labs-product-review-auto-rating",
+      "modelId": "gemma-2",
+      "modelName": "Gemma 2B",
+      "title": "Product-review demo generates ratings and safety signals at Google I/O 2024",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T12:11:34Z",
+      "priority": "high",
+      "evidenceFingerprint": "dc937f6089485d4eb505230dd34a7c76f126edc8b00ca4675aec3156c6211cb2",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/gemma-2-google-chrome-labs-product-review-auto-rating/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://raw.githubusercontent.com/GoogleChromeLabs/web-ai-demos/main/product-review-auto-rating-io/README.md",
+          "host": "raw.githubusercontent.com",
+          "recommendedSnapshotPath": "archive/evidence/gemma-2-google-chrome-labs-product-review-auto-rating/original-evidence-dacd25e26d0a.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/GoogleChromeLabs/web-ai-demos/tree/main/product-review-auto-rating-io",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gemma-2-google-chrome-labs-product-review-auto-rating/artifact-1-e39951492bad.json"
+        }
+      ]
+    },
+    {
+      "caseId": "gemma-2-google-chrome-labs-right-click-superpowers",
+      "modelId": "gemma-2",
+      "modelName": "Gemma 2 2B",
+      "title": "Right-click webpage utility for summarization, translation, and definitions",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T12:11:34Z",
+      "priority": "high",
+      "evidenceFingerprint": "8dbef24501bb9adaead41aad23cf830aee6aa3338d4b0aa634235f7f498c69ee",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/gemma-2-google-chrome-labs-right-click-superpowers/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://raw.githubusercontent.com/GoogleChromeLabs/web-ai-demos/main/right-click-for-superpowers/readme.md",
+          "host": "raw.githubusercontent.com",
+          "recommendedSnapshotPath": "archive/evidence/gemma-2-google-chrome-labs-right-click-superpowers/original-evidence-22079431b951.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/GoogleChromeLabs/web-ai-demos/tree/main/right-click-for-superpowers",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gemma-2-google-chrome-labs-right-click-superpowers/artifact-1-d56e4758bf7c.json"
+        }
+      ]
+    },
+    {
+      "caseId": "gemma-2-jasonmayes-web-ai-flights-agent",
+      "modelId": "gemma-2",
+      "modelName": "Gemma 2 2B",
+      "title": "Web AI Agent controls a flight-booking webpage entirely in the browser",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T12:11:34Z",
+      "priority": "high",
+      "evidenceFingerprint": "de2b1e1b27e19d9acac374d9d6f72d4b0460c3d673605524093627c908d87c27",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/gemma-2-jasonmayes-web-ai-flights-agent/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://raw.githubusercontent.com/jasonmayes/WebAIAgent/main/README.md",
+          "host": "raw.githubusercontent.com",
+          "recommendedSnapshotPath": "archive/evidence/gemma-2-jasonmayes-web-ai-flights-agent/original-evidence-5dacba0b7e22.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/jasonmayes/WebAIAgent",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gemma-2-jasonmayes-web-ai-flights-agent/artifact-1-5db0e134b113.json"
+        }
+      ]
+    },
+    {
       "caseId": "gemma-3-270m-briefly-on-device-news-summarizer",
       "modelId": "gemma-3-270m",
       "modelName": "Gemma 3 270M",
@@ -10702,6 +10809,111 @@
           "url": "https://github.com/lagna360/gemma3-270m-browser-demo",
           "host": "github.com",
           "recommendedSnapshotPath": "archive/evidence/gemma-3-270m-sql-browser-data-generator/artifact-1-74a1726d3fc4.json"
+        }
+      ]
+    },
+    {
+      "caseId": "gemma-3-avatarforever-audio-driven-avatars",
+      "modelId": "gemma-3",
+      "modelName": "Gemma 3 12B IT QAT",
+      "title": "Avatar-Forever generates real-time audio-driven talking-avatar video",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T12:11:34Z",
+      "priority": "high",
+      "evidenceFingerprint": "019f4672c3837c9dba35e062cea495b43418ce9fb1572fa80ceddca5eda8fcea",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/gemma-3-avatarforever-audio-driven-avatars/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://raw.githubusercontent.com/leeruibin/avatarforever/main/README.md",
+          "host": "raw.githubusercontent.com",
+          "recommendedSnapshotPath": "archive/evidence/gemma-3-avatarforever-audio-driven-avatars/original-evidence-804a21f0ce11.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://leeruibin.github.io/avatarforever-project-page/",
+          "host": "leeruibin.github.io",
+          "recommendedSnapshotPath": "archive/evidence/gemma-3-avatarforever-audio-driven-avatars/artifact-1-4ceae8f6e362.json"
+        }
+      ]
+    },
+    {
+      "caseId": "gemma-3-finmickey-scena-audio-scenes",
+      "modelId": "gemma-3",
+      "modelName": "Gemma 3 12B IT",
+      "title": "ScenA creates multi-speaker audio scenes from text and reference voices",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T12:11:34Z",
+      "priority": "high",
+      "evidenceFingerprint": "f3e8ebcc5f196dbd5b53d82af3c26fcc6ba7e572b7b3f4126b9f39d180a3e826",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/gemma-3-finmickey-scena-audio-scenes/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://raw.githubusercontent.com/finmickey/scena/main/README.md",
+          "host": "raw.githubusercontent.com",
+          "recommendedSnapshotPath": "archive/evidence/gemma-3-finmickey-scena-audio-scenes/original-evidence-16e267465ee4.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://finmickey.github.io/scena/",
+          "host": "finmickey.github.io",
+          "recommendedSnapshotPath": "archive/evidence/gemma-3-finmickey-scena-audio-scenes/artifact-1-6fa4819a2832.json"
+        }
+      ]
+    },
+    {
+      "caseId": "gemma-3-resemble-ai-dramabox",
+      "modelId": "gemma-3",
+      "modelName": "Gemma 3 12B IT",
+      "title": "DramaBox expressive text-to-speech with voice cloning",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T12:11:34Z",
+      "priority": "high",
+      "evidenceFingerprint": "839fdd7348d49bbdb89f591b9475e434445973a51735483a7985aa37dff70096",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/gemma-3-resemble-ai-dramabox/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://raw.githubusercontent.com/resemble-ai/DramaBox/master/README.md",
+          "host": "raw.githubusercontent.com",
+          "recommendedSnapshotPath": "archive/evidence/gemma-3-resemble-ai-dramabox/original-evidence-e96ec16c6392.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://huggingface.co/spaces/ResembleAI/Dramabox",
+          "host": "huggingface.co",
+          "recommendedSnapshotPath": "archive/evidence/gemma-3-resemble-ai-dramabox/artifact-1-b149f808d716.json"
         }
       ]
     },

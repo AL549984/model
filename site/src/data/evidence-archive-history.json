@@ -1519,10 +1519,10 @@
       "id": "current-2026-12-23",
       "date": "2026-12-23",
       "label": "当前数据截点",
-      "aCaseCount": 1099,
-      "targets": 2203,
+      "aCaseCount": 1105,
+      "targets": 2215,
       "snapshottedCases": 594,
-      "pendingSnapshotCases": 504,
+      "pendingSnapshotCases": 510,
       "partialSnapshotCases": 0,
       "snapshotAttentionCases": 1,
       "source": "site/src/data/evidence-archive.json"
