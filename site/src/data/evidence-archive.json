@@ -4,17 +4,17 @@
   "datasetCut": "2026-12-23",
   "policy": "Every public A showcase case must have a stable archive target for original evidence and public artifact URLs. This manifest is the queue and integrity ledger for external evidence snapshots.",
   "summary": {
-    "aCaseCount": 1105,
-    "manifestedCases": 1105,
+    "aCaseCount": 1119,
+    "manifestedCases": 1119,
     "missingOriginalEvidence": 0,
     "missingArtifact": 0,
     "snapshottedCases": 594,
     "partialSnapshotCases": 0,
     "snapshotAttentionCases": 1,
-    "pendingSnapshotCases": 510,
+    "pendingSnapshotCases": 524,
     "snapshotIssueTypes": 2,
-    "uniqueHosts": 160,
-    "targets": 2215
+    "uniqueHosts": 161,
+    "targets": 2243
   },
   "hosts": [
     "3d-sound-journey-builder.vercel.app",
@@ -91,6 +91,7 @@
     "huggingface.co",
     "ilikekillnerds.com",
     "intellibar.app",
+    "joeynyc.github.io",
     "kai9000.com",
     "keakon.top",
     "khanmigo.ai",
@@ -184,14 +185,14 @@
       "label": "未开始抓取",
       "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
       "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。",
-      "cases": 510,
-      "targets": 1022,
-      "highPriorityCases": 439,
+      "cases": 524,
+      "targets": 1050,
+      "highPriorityCases": 453,
       "hosts": [
         {
           "host": "github.com",
-          "cases": 384,
-          "targets": 675
+          "cases": 398,
+          "targets": 702
         },
         {
           "host": "huggingface.co",
@@ -11373,6 +11374,76 @@
       ]
     },
     {
+      "caseId": "gemma-4-ammaarreshi-gemma-chat",
+      "modelId": "gemma-4",
+      "modelName": "Gemma 4",
+      "title": "Offline local coding agent that writes and previews multi-file projects",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T02:17:59+08:00",
+      "priority": "high",
+      "evidenceFingerprint": "110d25ab10ffdc6c78a391704cf289da136e15560d0455e9fb42f4839a6d15f9",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/gemma-4-ammaarreshi-gemma-chat/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/ammaarreshi/gemma-chat",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gemma-4-ammaarreshi-gemma-chat/original-evidence-16d967d3cfbe.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/ammaarreshi/gemma-chat",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gemma-4-ammaarreshi-gemma-chat/artifact-1-16d967d3cfbe.json"
+        }
+      ]
+    },
+    {
+      "caseId": "gemma-4-brekel-visioncaptioner",
+      "modelId": "gemma-4",
+      "modelName": "Gemma 4",
+      "title": "Batch image and video captioning for custom-model datasets",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T02:17:59+08:00",
+      "priority": "high",
+      "evidenceFingerprint": "e2b7f5dced04dff58daf748b768847e0eea47510d97fd11bca0b1884399791c7",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/gemma-4-brekel-visioncaptioner/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/Brekel/VisionCaptioner",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gemma-4-brekel-visioncaptioner/original-evidence-1d4c488ce548.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/Brekel/VisionCaptioner",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gemma-4-brekel-visioncaptioner/artifact-1-1d4c488ce548.json"
+        }
+      ]
+    },
+    {
       "caseId": "gemma-4-e2b-android-chatbot",
       "modelId": "gemma-4-e2b",
       "modelName": "Gemma 4 E2B",
@@ -11719,6 +11790,76 @@
           "url": "https://github.com/yashksaini-coder/DeepRead",
           "host": "github.com",
           "recommendedSnapshotPath": "archive/evidence/gemma-4-e4b-yashksaini-deepread/artifact-1-d3c0d3448f0a.json"
+        }
+      ]
+    },
+    {
+      "caseId": "gemma-4-nico-martin-browser-extension",
+      "modelId": "gemma-4",
+      "modelName": "Gemma 4",
+      "title": "Gemma 4 browser assistant for local tab and webpage control",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T02:17:59+08:00",
+      "priority": "high",
+      "evidenceFingerprint": "5b875490ae44d3850a74ab1d6495c57f783faf7ededcf3b67e70cbb764c69a82",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/gemma-4-nico-martin-browser-extension/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/nico-martin/gemma4-browser-extension",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gemma-4-nico-martin-browser-extension/original-evidence-b363164ee448.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/nico-martin/gemma4-browser-extension",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gemma-4-nico-martin-browser-extension/artifact-1-b363164ee448.json"
+        }
+      ]
+    },
+    {
+      "caseId": "gemma-4-promtengineer-visual-agent",
+      "modelId": "gemma-4",
+      "modelName": "Gemma 4",
+      "title": "Local visual reasoning agent for object detection and video tracking",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T02:17:59+08:00",
+      "priority": "high",
+      "evidenceFingerprint": "9a46573d1df7eae0994103262c9b189685eec1f41498681d3b216a400ba5ea0d",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/gemma-4-promtengineer-visual-agent/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/PromtEngineer/Gemma4-Visual-Agent",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gemma-4-promtengineer-visual-agent/original-evidence-5732e5d2efc0.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/PromtEngineer/Gemma4-Visual-Agent",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gemma-4-promtengineer-visual-agent/artifact-1-5732e5d2efc0.json"
         }
       ]
     },
@@ -21809,6 +21950,216 @@
       ]
     },
     {
+      "caseId": "lfm3-1-7b-aish-natural-language-shell",
+      "modelId": "lfm3-1-7b",
+      "modelName": "LFM3-1.7B",
+      "title": "aish: local natural-language shell for daily command-line work",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T18:19:45Z",
+      "priority": "high",
+      "evidenceFingerprint": "94a10b567deb485322926d0ea94aab3812e6c8c32589e4d0c43b2ce699df1bbd",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/lfm3-1-7b-aish-natural-language-shell/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/UnderStudioHK/aish/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lfm3-1-7b-aish-natural-language-shell/original-evidence-121ed8407038.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/UnderStudioHK/aish",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lfm3-1-7b-aish-natural-language-shell/artifact-1-799fa693b46b.json"
+        }
+      ]
+    },
+    {
+      "caseId": "lfm3-1-7b-doollm-gzdoom-console",
+      "modelId": "lfm3-1-7b",
+      "modelName": "LFM3-1.7B",
+      "title": "doollm: in-game LFM3 inference inside GZDoom",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T18:19:45Z",
+      "priority": "high",
+      "evidenceFingerprint": "3d4aa8e121bb75746de00c684472237f65ba2932dea37791f5c0ca94b4da7432",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/lfm3-1-7b-doollm-gzdoom-console/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/karthik20066002/doollm/blob/master/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lfm3-1-7b-doollm-gzdoom-console/original-evidence-4d433a1da8d5.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/karthik20066002/doollm",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lfm3-1-7b-doollm-gzdoom-console/artifact-1-8f5bd2161290.json"
+        }
+      ]
+    },
+    {
+      "caseId": "lfm3-1-7b-grading-buddy-offline-taekwondo-study",
+      "modelId": "lfm3-1-7b",
+      "modelName": "LFM3-1.7B",
+      "title": "Grading Buddy: offline Taekwon-Do study assistant",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T18:19:45Z",
+      "priority": "high",
+      "evidenceFingerprint": "14078acb091c91b438697b9bf35c7e55271024d2482d33088dc930cf52f8a618",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/lfm3-1-7b-grading-buddy-offline-taekwondo-study/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/debs-obrien/grading-buddy-lfm3-demo/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lfm3-1-7b-grading-buddy-offline-taekwondo-study/original-evidence-fefd658903d2.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/debs-obrien/grading-buddy-lfm3-demo",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lfm3-1-7b-grading-buddy-offline-taekwondo-study/artifact-1-9fd75a7f5464.json"
+        }
+      ]
+    },
+    {
+      "caseId": "lfm3-1-7b-liquid-agent-local-computer-agent",
+      "modelId": "lfm3-1-7b",
+      "modelName": "LFM3-1.7B",
+      "title": "Liquid Agent: local computer-use agent for files, web and browser actions",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T18:19:45Z",
+      "priority": "high",
+      "evidenceFingerprint": "c52886be17a456c6c7317f1ccd5afa8d689a4e1a95c9df39a1a93d1ce1ce49ad",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/lfm3-1-7b-liquid-agent-local-computer-agent/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/morriszdweck/liquid-agent/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lfm3-1-7b-liquid-agent-local-computer-agent/original-evidence-34927814e54a.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/morriszdweck/liquid-agent",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lfm3-1-7b-liquid-agent-local-computer-agent/artifact-1-6745b3a2f2d9.json"
+        }
+      ]
+    },
+    {
+      "caseId": "lfm3-1-7b-private-ai-server-grounded-documents",
+      "modelId": "lfm3-1-7b",
+      "modelName": "LFM3-1.7B",
+      "title": "Private AI Server: loopback document assistant for office applications",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T18:19:45Z",
+      "priority": "high",
+      "evidenceFingerprint": "54dd70650b91ab466bd812c057246e5ee451393380661f7b6ee003e8d32277ba",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/lfm3-1-7b-private-ai-server-grounded-documents/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/limbonggg/private-ai-server/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lfm3-1-7b-private-ai-server-grounded-documents/original-evidence-6d6089f75cbc.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/limbonggg/private-ai-server",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lfm3-1-7b-private-ai-server-grounded-documents/artifact-1-f6d1d244717f.json"
+        }
+      ]
+    },
+    {
+      "caseId": "lfm3-1-7b-smoothstone-3d-printable-parts",
+      "modelId": "lfm3-1-7b",
+      "modelName": "LFM3-1.7B",
+      "title": "smoothstone: constrained 3D-printable part generation",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T18:19:45Z",
+      "priority": "high",
+      "evidenceFingerprint": "d83d9da16c34aeb6d13bf15e8daad9863aa1a79d598dbe26b76dfaf8a88cb1b1",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/lfm3-1-7b-smoothstone-3d-printable-parts/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/Students-of-Local/smoothstone/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lfm3-1-7b-smoothstone-3d-printable-parts/original-evidence-c27fa5620c83.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/Students-of-Local/smoothstone",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lfm3-1-7b-smoothstone-3d-printable-parts/artifact-1-a3732fbe9990.json"
+        }
+      ]
+    },
+    {
       "caseId": "ling-3-0-flash-fin-harshshuklaa-github-rag-assistant",
       "modelId": "ling-3-0-flash-fin",
       "modelName": "Ling-3.0-flash-Fin",
@@ -22225,6 +22576,146 @@
           "url": "https://sggg221.github.io/ling-taoyuan-3d/",
           "host": "sggg221.github.io",
           "recommendedSnapshotPath": "archive/evidence/ling-3-1-flash-sggg221-taoyuan-3d/artifact-1-1e54718269cc.json"
+        }
+      ]
+    },
+    {
+      "caseId": "ling-3-2-air-enntity-sparkling",
+      "modelId": "ling-3-2-air",
+      "modelName": "Ling-3.2-air",
+      "title": "Multimodal API service and clinical-document workflow demonstration on DGX Spark",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T02:17:59+08:00",
+      "priority": "high",
+      "evidenceFingerprint": "1589df738c49e886e1f25c46dec720d698d577f6899e15e656d2cee0ac5a102e",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/ling-3-2-air-enntity-sparkling/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/Enntity/sparkling",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ling-3-2-air-enntity-sparkling/original-evidence-b6f9f051b146.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/Enntity/sparkling/tree/main/demo/lingsante",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ling-3-2-air-enntity-sparkling/artifact-1-cbb4ae4c18a6.json"
+        }
+      ]
+    },
+    {
+      "caseId": "ling-3-2-air-joeynyc-forensic-audit",
+      "modelId": "ling-3-2-air",
+      "modelName": "Ling-3.2-air",
+      "title": "Zero-OCR forensic review of scanned financial close documents",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T02:17:59+08:00",
+      "priority": "high",
+      "evidenceFingerprint": "47f679680cf913206b06cdee64601735955af731810a8f3a677538ac3901fdba",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/ling-3-2-air-joeynyc-forensic-audit/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/joeynyc/ling-3.2-air-dgx-spark",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ling-3-2-air-joeynyc-forensic-audit/original-evidence-54352b8849d7.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://joeynyc.github.io/ling-3.2-air-dgx-spark/",
+          "host": "joeynyc.github.io",
+          "recommendedSnapshotPath": "archive/evidence/ling-3-2-air-joeynyc-forensic-audit/artifact-1-b822aaf4094f.json"
+        }
+      ]
+    },
+    {
+      "caseId": "ling-3-2-air-mw00-project-maya",
+      "modelId": "ling-3-2-air",
+      "modelName": "Ling-3.2-air",
+      "title": "Local multi-model chat and OpenAI-compatible serving on consumer GPUs",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T02:17:59+08:00",
+      "priority": "high",
+      "evidenceFingerprint": "1323e7bd8c843374acf12d3c8ab757295658ed58efb7b96b497e47a291f9a88a",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/ling-3-2-air-mw00-project-maya/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/mw00/project-maya",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ling-3-2-air-mw00-project-maya/original-evidence-c20cb5cc14b8.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/mw00/project-maya",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ling-3-2-air-mw00-project-maya/artifact-1-c20cb5cc14b8.json"
+        }
+      ]
+    },
+    {
+      "caseId": "lingsante-3-1-flash-doctormaster-dgx-spark-clinical-chart",
+      "modelId": "lingsante-3-1-flash-1119",
+      "modelName": "LingSante-3.1-flash",
+      "title": "Four-node DGX Spark deployment for long clinical-chart lookup",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-23T18:19:45Z",
+      "priority": "high",
+      "evidenceFingerprint": "10b4927b60796f0049e5478947c7533df9d41c352b52cf2e61f7c4ec8229d85e",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/lingsante-3-1-flash-doctormaster-dgx-spark-clinical-chart/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/DoctorMasterNewb/LingSante-3.1-flash_DGX_Spark_TP4/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lingsante-3-1-flash-doctormaster-dgx-spark-clinical-chart/original-evidence-93f7556f23b2.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/DoctorMasterNewb/LingSante-3.1-flash_DGX_Spark_TP4",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lingsante-3-1-flash-doctormaster-dgx-spark-clinical-chart/artifact-1-8b1c8f8090a7.json"
         }
       ]
     },

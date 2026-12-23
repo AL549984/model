@@ -24516,7 +24516,7 @@
     "vendorId": "google",
     "vendor": "Google",
     "publishability": "Hold",
-    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "caseStatus": "已有 4 条自动 gate 通过的 A 类案例，达到公开达标线",
     "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
     "headline": "Gemma 4 模型卡",
     "summary": "Google Gemma 4 开放权重系列，覆盖 Dense 与 MoE 多模态模型，面向长上下文、thinking、coding 与 agentic workflow。",
@@ -24551,11 +24551,11 @@
     "avoid": [
       "不能把某一尺寸的模态和上下文套用于全系列"
     ],
-    "aCaseCount": 0,
+    "aCaseCount": 4,
     "sourceCoverage": "supplemented",
     "supplementalSourceCount": 3,
     "riskNotes": [
-      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "已达到 3 条 A 类案例公开达标线；继续补齐到 5 条。",
       "完整补齐为 5 条。"
     ],
     "sources": [
@@ -25067,7 +25067,7 @@
     "vendorId": "inclusionai",
     "vendor": "InclusionAI",
     "publishability": "Hold",
-    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "caseStatus": "已有 3 条自动 gate 通过的 A 类案例，达到公开达标线",
     "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
     "headline": "Ling-3.2-air 的 Model Atlas 模型卡。",
     "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
@@ -25102,11 +25102,11 @@
     "avoid": [
       "缺少真实案例时不要包装成推荐"
     ],
-    "aCaseCount": 0,
+    "aCaseCount": 3,
     "sourceCoverage": "supplemented",
     "supplementalSourceCount": 2,
     "riskNotes": [
-      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "已达到 3 条 A 类案例公开达标线；继续补齐到 5 条。",
       "完整补齐为 5 条。"
     ],
     "sources": [
@@ -25176,8 +25176,8 @@
     "slug": "lfm3-1-7b",
     "vendorId": "liquid-ai",
     "vendor": "Liquid AI",
-    "publishability": "Hold",
-    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "publishability": "Publishable",
+    "caseStatus": "已有 6 条自动 gate 通过的 A 类案例，达到完整补齐线",
     "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
     "headline": "LFM3-1.7B 的 Model Atlas 模型卡。",
     "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
@@ -25212,11 +25212,11 @@
     "avoid": [
       "缺少真实案例时不要包装成推荐"
     ],
-    "aCaseCount": 0,
+    "aCaseCount": 6,
     "sourceCoverage": "supplemented",
     "supplementalSourceCount": 2,
     "riskNotes": [
-      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "已达到 5 条 A 类案例目标线；仍需保存原始证据、产物页截图和页面快照。",
       "完整补齐为 5 条。"
     ],
     "sources": [
@@ -25342,7 +25342,7 @@
     "vendorId": "inclusionai",
     "vendor": "InclusionAI",
     "publishability": "Hold",
-    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "caseStatus": "已有 1 条自动 gate 通过的 A 类案例，低于公开达标线",
     "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
     "headline": "LingSante-3.1-flash 的 Model Atlas 模型卡。",
     "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
@@ -25377,11 +25377,11 @@
     "avoid": [
       "缺少真实案例时不要包装成推荐"
     ],
-    "aCaseCount": 0,
+    "aCaseCount": 1,
     "sourceCoverage": "supplemented",
     "supplementalSourceCount": 2,
     "riskNotes": [
-      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "已有 1 条 A 类案例，但低于 3 条公开达标线。",
       "完整补齐为 5 条。"
     ],
     "sources": [
