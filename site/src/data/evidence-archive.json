@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "name": "Model Atlas Evidence Archive Manifest",
-  "datasetCut": "2026-12-23",
+  "datasetCut": "2026-12-24",
   "policy": "Every public A showcase case must have a stable archive target for original evidence and public artifact URLs. This manifest is the queue and integrity ledger for external evidence snapshots.",
   "summary": {
-    "aCaseCount": 1119,
-    "manifestedCases": 1119,
+    "aCaseCount": 1122,
+    "manifestedCases": 1122,
     "missingOriginalEvidence": 0,
     "missingArtifact": 0,
     "snapshottedCases": 594,
     "partialSnapshotCases": 0,
     "snapshotAttentionCases": 1,
-    "pendingSnapshotCases": 524,
+    "pendingSnapshotCases": 527,
     "snapshotIssueTypes": 2,
     "uniqueHosts": 161,
-    "targets": 2243
+    "targets": 2249
   },
   "hosts": [
     "3d-sound-journey-builder.vercel.app",
@@ -185,14 +185,14 @@
       "label": "未开始抓取",
       "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
       "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。",
-      "cases": 524,
-      "targets": 1050,
-      "highPriorityCases": 453,
+      "cases": 527,
+      "targets": 1056,
+      "highPriorityCases": 456,
       "hosts": [
         {
           "host": "github.com",
-          "cases": 398,
-          "targets": 702
+          "cases": 401,
+          "targets": 708
         },
         {
           "host": "huggingface.co",
@@ -22156,6 +22156,111 @@
           "url": "https://github.com/Students-of-Local/smoothstone",
           "host": "github.com",
           "recommendedSnapshotPath": "archive/evidence/lfm3-1-7b-smoothstone-3d-printable-parts/artifact-1-a3732fbe9990.json"
+        }
+      ]
+    },
+    {
+      "caseId": "lfm3-vl-2b-experimental-machines-mobile-agent",
+      "modelId": "lfm3-vl-2b",
+      "modelName": "LFM3-VL-2B-MobileAgent",
+      "title": "ExperimentalMachines Mobile Agent：手机端离线 GUI Agent",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T00:30:00Z",
+      "priority": "high",
+      "evidenceFingerprint": "d1e96b7ccd257fea10f998f54b9d6089f92c72646aa41ecb088960b1a11303d1",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/lfm3-vl-2b-experimental-machines-mobile-agent/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/ExperimentalMachines/mobile-agent/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lfm3-vl-2b-experimental-machines-mobile-agent/original-evidence-8b5aaf42ca87.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/ExperimentalMachines/mobile-agent",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lfm3-vl-2b-experimental-machines-mobile-agent/artifact-1-b434348678d8.json"
+        }
+      ]
+    },
+    {
+      "caseId": "lfm3-vl-2b-minchocoin-raspberry-pi",
+      "modelId": "lfm3-vl-2b",
+      "modelName": "LFM3-VL-2B",
+      "title": "minchoCoin：Raspberry Pi 5 裸机相机问答",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T00:30:00Z",
+      "priority": "high",
+      "evidenceFingerprint": "1aed5c9d9956b90a4f66a93215cc58da0228c6ecaa5cc3b801ff29a93b94da44",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/lfm3-vl-2b-minchocoin-raspberry-pi/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/minchoCoin/lfm-vl-pi.asm/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lfm3-vl-2b-minchocoin-raspberry-pi/original-evidence-82a84493614e.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/minchoCoin/lfm-vl-pi.asm",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lfm3-vl-2b-minchocoin-raspberry-pi/artifact-1-277926acd5ca.json"
+        }
+      ]
+    },
+    {
+      "caseId": "lfm3-vl-2b-xiaohajimi-dsh-vision",
+      "modelId": "lfm3-vl-2b",
+      "modelName": "LFM3-VL-2B",
+      "title": "xiaohajimi dsh-lfm-vision：本地视觉粗筛工具",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T00:30:00Z",
+      "priority": "high",
+      "evidenceFingerprint": "c35c650a5bbc7bfbf4f1dc431ef2bf38d3e5651738380ebf61f1fd0b6a5ff123",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/lfm3-vl-2b-xiaohajimi-dsh-vision/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/xiaohajimi/dsh-lfm-vision/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lfm3-vl-2b-xiaohajimi-dsh-vision/original-evidence-db1a1abc8731.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/xiaohajimi/dsh-lfm-vision",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/lfm3-vl-2b-xiaohajimi-dsh-vision/artifact-1-7e6cd1e0cb07.json"
         }
       ]
     },

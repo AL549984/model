@@ -1526,6 +1526,18 @@
       "partialSnapshotCases": 0,
       "snapshotAttentionCases": 1,
       "source": "site/src/data/evidence-archive.json"
+    },
+    {
+      "id": "current-2026-12-24",
+      "date": "2026-12-24",
+      "label": "当前数据截点",
+      "aCaseCount": 1122,
+      "targets": 2249,
+      "snapshottedCases": 594,
+      "pendingSnapshotCases": 527,
+      "partialSnapshotCases": 0,
+      "snapshotAttentionCases": 1,
+      "source": "site/src/data/evidence-archive.json"
     }
   ]
 }
