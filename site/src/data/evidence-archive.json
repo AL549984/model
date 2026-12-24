@@ -4,17 +4,17 @@
   "datasetCut": "2026-12-24",
   "policy": "Every public A showcase case must have a stable archive target for original evidence and public artifact URLs. This manifest is the queue and integrity ledger for external evidence snapshots.",
   "summary": {
-    "aCaseCount": 1122,
-    "manifestedCases": 1122,
+    "aCaseCount": 1131,
+    "manifestedCases": 1131,
     "missingOriginalEvidence": 0,
     "missingArtifact": 0,
     "snapshottedCases": 594,
     "partialSnapshotCases": 0,
     "snapshotAttentionCases": 1,
-    "pendingSnapshotCases": 527,
+    "pendingSnapshotCases": 536,
     "snapshotIssueTypes": 2,
     "uniqueHosts": 161,
-    "targets": 2249
+    "targets": 2267
   },
   "hosts": [
     "3d-sound-journey-builder.vercel.app",
@@ -185,14 +185,14 @@
       "label": "未开始抓取",
       "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
       "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。",
-      "cases": 527,
-      "targets": 1056,
-      "highPriorityCases": 456,
+      "cases": 536,
+      "targets": 1074,
+      "highPriorityCases": 465,
       "hosts": [
         {
           "host": "github.com",
-          "cases": 401,
-          "targets": 708
+          "cases": 410,
+          "targets": 726
         },
         {
           "host": "huggingface.co",
@@ -15189,6 +15189,216 @@
       ]
     },
     {
+      "caseId": "gpt-6-2-astra-sam1983-ogive-watch-film",
+      "modelId": "gpt-6-2-astra",
+      "modelName": "GPT-6.2 Astra",
+      "title": "Codex 驱动 Blender 制作可自组装陀飞轮腕表短片",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T06:37:42Z",
+      "priority": "high",
+      "evidenceFingerprint": "94c39be0f489b70cf9c227be1f28ca3aa043e32a98163859e127c851c852119f",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/gpt-6-2-astra-sam1983-ogive-watch-film/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/Sam1983Aing/ogive-watch-film/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gpt-6-2-astra-sam1983-ogive-watch-film/original-evidence-233e95c8fd86.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/Sam1983Aing/ogive-watch-film",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gpt-6-2-astra-sam1983-ogive-watch-film/artifact-1-52033ec16708.json"
+        }
+      ]
+    },
+    {
+      "caseId": "gpt-6-2-astra-souranyp-solar-drift",
+      "modelId": "gpt-6-2-astra",
+      "modelName": "GPT-6.2 Astra",
+      "title": "五轮提示词生成可玩的 3D 悬浮车竞速游戏",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T06:37:42Z",
+      "priority": "high",
+      "evidenceFingerprint": "4aba71a2e605ac44cc95ea10efa13138c910b66ed002df3becc3a7f7b13a9b3b",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/gpt-6-2-astra-souranyp-solar-drift/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/souranyp-stack/solar-drift/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gpt-6-2-astra-souranyp-solar-drift/original-evidence-c37fe6b6f0bf.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/souranyp-stack/solar-drift",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gpt-6-2-astra-souranyp-solar-drift/artifact-1-66f8e783b10d.json"
+        }
+      ]
+    },
+    {
+      "caseId": "gpt-6-2-astra-w1379-asia-one",
+      "modelId": "gpt-6-2-astra",
+      "modelName": "GPT-6.2 Astra",
+      "title": "用 Codex 和 GPT-6.2 Astra 重建《三体》亚洲一号太空城",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T06:37:42Z",
+      "priority": "high",
+      "evidenceFingerprint": "23ccda7c12db8a8a64cd45d39bfde5d08c312da41bcbad49b4115a89d4555c01",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/gpt-6-2-astra-w1379-asia-one/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/w1379/Asia-One/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gpt-6-2-astra-w1379-asia-one/original-evidence-210c9ccda93e.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/w1379/Asia-One",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gpt-6-2-astra-w1379-asia-one/artifact-1-1d7ddf37b60c.json"
+        }
+      ]
+    },
+    {
+      "caseId": "gpt-6-2-sol-gradedprompts-dusksway",
+      "modelId": "gpt-6-2-sol",
+      "modelName": "GPT-6.2 Sol",
+      "title": "单次提示词生成可玩的群鸟生态游戏",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T06:37:42Z",
+      "priority": "high",
+      "evidenceFingerprint": "b99417c1202849ee5f8e676a18258c3b7854ba5ddd4d133d5a727045c0c21630",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/gpt-6-2-sol-gradedprompts-dusksway/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/gradedprompts/dusksway/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gpt-6-2-sol-gradedprompts-dusksway/original-evidence-575834f27642.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/gradedprompts/dusksway",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gpt-6-2-sol-gradedprompts-dusksway/artifact-1-5f82fb303d22.json"
+        }
+      ]
+    },
+    {
+      "caseId": "gpt-6-2-sol-pankaj-singularity-black-hole",
+      "modelId": "gpt-6-2-sol",
+      "modelName": "GPT-6.2 Sol",
+      "title": "GPT-6.2 Sol 生成实时 WebGL 黑洞可视化影片",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T06:37:42Z",
+      "priority": "high",
+      "evidenceFingerprint": "92b54efc219691e777b2daf9b8013657267709dfc5080d413241d0b49bcbdf81",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/gpt-6-2-sol-pankaj-singularity-black-hole/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/PankajKumardev/singularity-black-hole/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gpt-6-2-sol-pankaj-singularity-black-hole/original-evidence-8c5568d2d9b8.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/PankajKumardev/singularity-black-hole",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gpt-6-2-sol-pankaj-singularity-black-hole/artifact-1-2366845f821f.json"
+        }
+      ]
+    },
+    {
+      "caseId": "gpt-6-2-sol-sea9612-matgim",
+      "modelId": "gpt-6-2-sol",
+      "modelName": "GPT-6.2 Sol",
+      "title": "用 GPT-6.2 Sol 制作照护服务预约与履约演示原型",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T06:37:42Z",
+      "priority": "high",
+      "evidenceFingerprint": "a1f0999dba64e524819d279529dd59a56f8c151e15123f87cb3d4f3c8a2934a4",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/gpt-6-2-sol-sea9612-matgim/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/SeA9612/matgim-gpt/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gpt-6-2-sol-sea9612-matgim/original-evidence-83cf0f5d858d.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/SeA9612/matgim-gpt",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gpt-6-2-sol-sea9612-matgim/artifact-1-80651ab3798c.json"
+        }
+      ]
+    },
+    {
       "caseId": "gpt-oss-120b-alexa-llm-integration",
       "modelId": "gpt-oss-120b",
       "modelName": "gpt-oss-120b",
@@ -28386,6 +28596,111 @@
           "url": "https://studio-yebisu.github.io/musewonder-arcade/",
           "host": "studio-yebisu.github.io",
           "recommendedSnapshotPath": "archive/evidence/muse-wonder-full-studio-yebisu-musewonder-arcade/artifact-1-842899eec271.json"
+        }
+      ]
+    },
+    {
+      "caseId": "nanbeige4-3-33b-dedene-dgx-spark-agent-api",
+      "modelId": "nanbeige4-3-33b",
+      "modelName": "Nanbeige4.3-33B",
+      "title": "dedene served Nanbeige4.3-33B as an OpenAI-compatible coding and tool-use API on a DGX Spark",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T06:36:37Z",
+      "priority": "high",
+      "evidenceFingerprint": "c661aebae37f82e16f2107fc25d1b7a46ac0bc3080a8188e30f36b14b5c76dbf",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/nanbeige4-3-33b-dedene-dgx-spark-agent-api/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/dedene/Nanbeige4.3-33B-DGX-Spark/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/nanbeige4-3-33b-dedene-dgx-spark-agent-api/original-evidence-e3d591db29a1.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/dedene/Nanbeige4.3-33B-DGX-Spark",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/nanbeige4-3-33b-dedene-dgx-spark-agent-api/artifact-1-0785245b43c0.json"
+        }
+      ]
+    },
+    {
+      "caseId": "nanbeige4-3-33b-schoolofai-local-coding-game",
+      "modelId": "nanbeige4-3-33b",
+      "modelName": "Nanbeige4.3-33B",
+      "title": "School of AI tested Nanbeige4.3-33B locally for bug fixing and a playable Snake game",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T06:36:37Z",
+      "priority": "high",
+      "evidenceFingerprint": "109cca07a50eeaace070d8cad8d0d0023c2b3410d7ee58d22f340a488aa4316e",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/nanbeige4-3-33b-schoolofai-local-coding-game/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/schoolofai/nanbeige-4-3-33b-local-test/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/nanbeige4-3-33b-schoolofai-local-coding-game/original-evidence-a654684fb478.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/schoolofai/nanbeige-4-3-33b-local-test",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/nanbeige4-3-33b-schoolofai-local-coding-game/artifact-1-89f3aacb9370.json"
+        }
+      ]
+    },
+    {
+      "caseId": "nanbeige4-3-33b-tonyd2wild-vllm-serving",
+      "modelId": "nanbeige4-3-33b",
+      "modelName": "Nanbeige4.3-33B",
+      "title": "tonyd2wild built and served a Nanbeige4.3-33B INT4 deployment across two RTX 3090s",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T06:36:37Z",
+      "priority": "high",
+      "evidenceFingerprint": "be03a31f8791d58ace7439a53e0db8942dce36cc7a506125775992e4dd05f1c0",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/nanbeige4-3-33b-tonyd2wild-vllm-serving/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/tonyd2wild/Nanbeige4.3-33B-W4A16-2x-RTX-3090/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/nanbeige4-3-33b-tonyd2wild-vllm-serving/original-evidence-0a8b7c694202.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/tonyd2wild/Nanbeige4.3-33B-W4A16-2x-RTX-3090",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/nanbeige4-3-33b-tonyd2wild-vllm-serving/artifact-1-b641ef5de079.json"
         }
       ]
     },

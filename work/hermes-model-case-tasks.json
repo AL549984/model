@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:26:48.154Z",
+  "generatedAt": "2026-12-24T06:33:48.828Z",
   "summary": {
     "models": 422,
     "activeModels": 160,
@@ -11,10 +11,10 @@
     "targetDeficit": 0,
     "activeMinDeficit": 0,
     "activeTargetDeficit": 0,
-    "allModelMinDeficit": 589,
-    "allModelTargetDeficit": 1094,
+    "allModelMinDeficit": 586,
+    "allModelTargetDeficit": 1091,
     "queuedModels": 258,
-    "crawlTargetDeficit": 1074
+    "crawlTargetDeficit": 1071
   },
   "tasks": [
     {
@@ -58426,17 +58426,17 @@
       "priority": "P0",
       "status": "needs_a_case",
       "publishability": "Hold",
-      "aCaseCount": 0,
+      "aCaseCount": 3,
       "minACases": 3,
       "targetACases": 5,
-      "minDeficit": 3,
-      "targetDeficit": 5,
-      "publicReady": false,
+      "minDeficit": 0,
+      "targetDeficit": 2,
+      "publicReady": true,
       "fullCoverageReady": false,
       "crawlBudget": {
         "minCandidatesPerMissingACase": 12,
-        "targetCandidateCount": 60,
-        "maxCandidatesPerRun": 80
+        "targetCandidateCount": 24,
+        "maxCandidatesPerRun": 36
       },
       "officialSources": [
         "https://huggingface.co/LiquidAI/LFM3-VL-2B",

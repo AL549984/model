@@ -24338,7 +24338,7 @@
     "vendorId": "nanbeige",
     "vendor": "Nanbeige",
     "publishability": "Hold",
-    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "caseStatus": "已有 3 条自动 gate 通过的 A 类案例，达到公开达标线",
     "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
     "headline": "Nanbeige4.3-33B：33B 开放权重长上下文智能体模型",
     "summary": "Nanbeige4.3-33B 是 Nanbeige LLM Lab 的 33B 级开放权重文本模型，支持 512K 上下文、thinking 与工具调用，面向编码和办公协作智能体任务。",
@@ -24381,11 +24381,11 @@
       "Low-latency short-answer use without GPU deployment capacity",
       "不能把官方自测当独立复测；不能把推理设置当统一服务限额"
     ],
-    "aCaseCount": 0,
+    "aCaseCount": 3,
     "sourceCoverage": "supplemented",
     "supplementalSourceCount": 4,
     "riskNotes": [
-      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "已达到 3 条 A 类案例公开达标线；继续补齐到 5 条。",
       "完整补齐为 5 条。"
     ],
     "sources": [
@@ -24572,7 +24572,7 @@
     "vendorId": "openai",
     "vendor": "OpenAI",
     "publishability": "Hold",
-    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "caseStatus": "已有 3 条自动 gate 通过的 A 类案例，达到公开达标线",
     "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
     "headline": "GPT-6.2 Astra 的 Model Atlas 模型卡。",
     "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
@@ -24607,11 +24607,11 @@
     "avoid": [
       "缺少真实案例时不要包装成推荐"
     ],
-    "aCaseCount": 0,
+    "aCaseCount": 3,
     "sourceCoverage": "supplemented",
     "supplementalSourceCount": 2,
     "riskNotes": [
-      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "已达到 3 条 A 类案例公开达标线；继续补齐到 5 条。",
       "完整补齐为 5 条。"
     ],
     "sources": [
@@ -24627,7 +24627,7 @@
     "vendorId": "openai",
     "vendor": "OpenAI",
     "publishability": "Hold",
-    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "caseStatus": "已有 3 条自动 gate 通过的 A 类案例，达到公开达标线",
     "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
     "headline": "GPT-6.2 Sol 的 Model Atlas 模型卡。",
     "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
@@ -24662,11 +24662,11 @@
     "avoid": [
       "缺少真实案例时不要包装成推荐"
     ],
-    "aCaseCount": 0,
+    "aCaseCount": 3,
     "sourceCoverage": "supplemented",
     "supplementalSourceCount": 2,
     "riskNotes": [
-      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "已达到 3 条 A 类案例公开达标线；继续补齐到 5 条。",
       "完整补齐为 5 条。"
     ],
     "sources": [

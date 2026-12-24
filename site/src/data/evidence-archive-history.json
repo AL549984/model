@@ -1531,10 +1531,10 @@
       "id": "current-2026-12-24",
       "date": "2026-12-24",
       "label": "当前数据截点",
-      "aCaseCount": 1122,
-      "targets": 2249,
+      "aCaseCount": 1131,
+      "targets": 2267,
       "snapshottedCases": 594,
-      "pendingSnapshotCases": 527,
+      "pendingSnapshotCases": 536,
       "partialSnapshotCases": 0,
       "snapshotAttentionCases": 1,
       "source": "site/src/data/evidence-archive.json"
