@@ -9,16 +9,16 @@
 - Publishable models: 160
 - Limited models: 0
 - Archive models: 4
-- Verified A-grade cases: 1131
-- Models without A-grade cases: 176
+- Verified A-grade cases: 1139
+- Models without A-grade cases: 172
 - Minimum public case line: 3 A-grade cases per model
 - Full target case line: 5 A-grade cases per model
 - Models meeting minimum line: 160
 - Models meeting full target line: 160
 - Active A-case deficit to minimum line: 0
 - Active A-case deficit to full target line: 0
-- All-model A-case deficit to minimum line: 577
-- All-model A-case deficit to full target line: 1082
+- All-model A-case deficit to minimum line: 569
+- All-model A-case deficit to full target line: 1074
 - Backfill rows: 422
 - P0 rows: 0
 - P1 rows: 0

@@ -24276,7 +24276,7 @@
     "vendorId": "google",
     "vendor": "Google",
     "publishability": "Hold",
-    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "caseStatus": "已有 3 条自动 gate 通过的 A 类案例，达到公开达标线",
     "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
     "headline": "Gemini 4 Carbon：面向网络安全、编码与长时程智能体任务的 Gemini 4 前沿模型。",
     "summary": "Google DeepMind 于 2026-10-28 发布 Gemini 4 Carbon；官方发布页给出网络安全 benchmark 与 API 价格，部分规格保留待核验。",
@@ -24315,11 +24315,11 @@
       "Do not treat AA scores as Google official independent results",
       "do not infer undisclosed parameters"
     ],
-    "aCaseCount": 0,
+    "aCaseCount": 3,
     "sourceCoverage": "supplemented",
     "supplementalSourceCount": 4,
     "riskNotes": [
-      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "已达到 3 条 A 类案例公开达标线；继续补齐到 5 条。",
       "完整补齐为 5 条。"
     ],
     "sources": [
@@ -24792,7 +24792,7 @@
     "vendorId": "anthropic",
     "vendor": "Anthropic",
     "publishability": "Hold",
-    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "caseStatus": "已有 3 条自动 gate 通过的 A 类案例，达到公开达标线",
     "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
     "headline": "Claude Fable 5.2 的 Model Atlas 模型卡。",
     "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
@@ -24827,11 +24827,11 @@
     "avoid": [
       "缺少真实案例时不要包装成推荐"
     ],
-    "aCaseCount": 0,
+    "aCaseCount": 3,
     "sourceCoverage": "supplemented",
     "supplementalSourceCount": 2,
     "riskNotes": [
-      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "已达到 3 条 A 类案例公开达标线；继续补齐到 5 条。",
       "完整补齐为 5 条。"
     ],
     "sources": [
@@ -24957,7 +24957,7 @@
     "vendorId": "thinking-machines-lab",
     "vendor": "Thinking Machines Lab",
     "publishability": "Hold",
-    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "caseStatus": "已有 1 条自动 gate 通过的 A 类案例，低于公开达标线",
     "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
     "headline": "Inkling 2 Mini 的 Model Atlas 模型卡。",
     "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
@@ -24992,11 +24992,11 @@
     "avoid": [
       "缺少真实案例时不要包装成推荐"
     ],
-    "aCaseCount": 0,
+    "aCaseCount": 1,
     "sourceCoverage": "supplemented",
     "supplementalSourceCount": 2,
     "riskNotes": [
-      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "已有 1 条 A 类案例，但低于 3 条公开达标线。",
       "完整补齐为 5 条。"
     ],
     "sources": [
@@ -25012,7 +25012,7 @@
     "vendorId": "thinking-machines-lab",
     "vendor": "Thinking Machines Lab",
     "publishability": "Hold",
-    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "caseStatus": "已有 1 条自动 gate 通过的 A 类案例，低于公开达标线",
     "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
     "headline": "Inkling 2 Small 的 Model Atlas 模型卡。",
     "summary": "已建立飞书模型卡并核验部分规格；Atlas 条目待完整审核。",
@@ -25047,11 +25047,11 @@
     "avoid": [
       "缺少真实案例时不要包装成推荐"
     ],
-    "aCaseCount": 0,
+    "aCaseCount": 1,
     "sourceCoverage": "supplemented",
     "supplementalSourceCount": 2,
     "riskNotes": [
-      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "已有 1 条 A 类案例，但低于 3 条公开达标线。",
       "完整补齐为 5 条。"
     ],
     "sources": [

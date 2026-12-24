@@ -4,17 +4,17 @@
   "datasetCut": "2026-12-24",
   "policy": "Every public A showcase case must have a stable archive target for original evidence and public artifact URLs. This manifest is the queue and integrity ledger for external evidence snapshots.",
   "summary": {
-    "aCaseCount": 1131,
-    "manifestedCases": 1131,
+    "aCaseCount": 1139,
+    "manifestedCases": 1139,
     "missingOriginalEvidence": 0,
     "missingArtifact": 0,
     "snapshottedCases": 594,
     "partialSnapshotCases": 0,
     "snapshotAttentionCases": 1,
-    "pendingSnapshotCases": 536,
+    "pendingSnapshotCases": 544,
     "snapshotIssueTypes": 2,
-    "uniqueHosts": 161,
-    "targets": 2267
+    "uniqueHosts": 163,
+    "targets": 2283
   },
   "hosts": [
     "3d-sound-journey-builder.vercel.app",
@@ -119,6 +119,7 @@
     "notion.com",
     "npmjs.com",
     "o1ie12.github.io",
+    "ololo-dev.github.io",
     "olup-blog.pages.dev",
     "openai.com",
     "openai.github.io",
@@ -160,6 +161,7 @@
     "survai.ramy-comm.workers.dev",
     "tamerc.com",
     "theverge.com",
+    "thinkingmachines.ai",
     "trae.ai",
     "triplewhale.com",
     "tylerstraub.github.io",
@@ -185,14 +187,14 @@
       "label": "未开始抓取",
       "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
       "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。",
-      "cases": 536,
-      "targets": 1074,
-      "highPriorityCases": 465,
+      "cases": 544,
+      "targets": 1090,
+      "highPriorityCases": 473,
       "hosts": [
         {
           "host": "github.com",
-          "cases": 410,
-          "targets": 726
+          "cases": 416,
+          "targets": 737
         },
         {
           "host": "huggingface.co",
@@ -1465,6 +1467,111 @@
           "url": "https://github.com/levy-street/world-of-claudecraft",
           "host": "github.com",
           "recommendedSnapshotPath": "archive/evidence/cf5-case-world-of-claudecraft/artifact-2-5d740d3abcb9.json"
+        }
+      ]
+    },
+    {
+      "caseId": "cf52-andris-bevel-os",
+      "modelId": "claude-fable-5-2",
+      "modelName": "Claude Fable 5.2",
+      "title": "Bevel OS desktop operating system for ESP32-S3",
+      "sourcePlatform": "GitHub",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T18:56:41Z",
+      "priority": "high",
+      "evidenceFingerprint": "b88ec69fae7954ac9384b79f86adb646211c35f72cdb1c25101d953928327792",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/cf52-andris-bevel-os/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/andrisgauracs/bevel-os",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/cf52-andris-bevel-os/original-evidence-f9177c6dbf89.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/andrisgauracs/bevel-os",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/cf52-andris-bevel-os/artifact-1-f9177c6dbf89.json"
+        }
+      ]
+    },
+    {
+      "caseId": "cf52-hashem-xray-mirror",
+      "modelId": "claude-fable-5-2",
+      "modelName": "Claude Fable 5.2",
+      "title": "Live webcam X-Ray Mirror browser application",
+      "sourcePlatform": "GitHub",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T18:56:41Z",
+      "priority": "high",
+      "evidenceFingerprint": "a492b8e95d9a2cfbcb2ea0682714cb5788c442e7a291a974261c01d6aecb4f37",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/cf52-hashem-xray-mirror/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/Hashem-Al-Ghaili/xray-mirror",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/cf52-hashem-xray-mirror/original-evidence-40e08cb348c5.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/Hashem-Al-Ghaili/xray-mirror",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/cf52-hashem-xray-mirror/artifact-1-40e08cb348c5.json"
+        }
+      ]
+    },
+    {
+      "caseId": "cf52-saffet-iphonefix-transfer",
+      "modelId": "claude-fable-5-2",
+      "modelName": "Claude Fable 5.2",
+      "title": "IphoneFix Transfer local iPhone-to-Windows file transfer utility",
+      "sourcePlatform": "GitHub",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T18:56:41Z",
+      "priority": "high",
+      "evidenceFingerprint": "66ed57dfd140d0d1a8cc67028ce3166dc3fb5ecdff2be248ec5b61c61741ee16",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/cf52-saffet-iphonefix-transfer/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/saffetcelik/iphonefix-transfer",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/cf52-saffet-iphonefix-transfer/original-evidence-2c6b2a99489b.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/saffetcelik/iphonefix-transfer/releases/latest",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/cf52-saffet-iphonefix-transfer/artifact-1-8287fcaf66bc.json"
         }
       ]
     },
@@ -7240,6 +7347,111 @@
           "url": "https://bitwrangler.uk/2025/12/29/finishing-my-zx-spectrum-emulator-with-gemini-3-pro/",
           "host": "bitwrangler.uk",
           "recommendedSnapshotPath": "archive/evidence/g3ph-zx-spectrum-emulator-2025-12/artifact-1-fadf49256e21.json"
+        }
+      ]
+    },
+    {
+      "caseId": "g4carbon-chikn8-retake",
+      "modelId": "gemini-4-carbon",
+      "modelName": "Gemini 4 Carbon",
+      "title": "Retake multimodal short-video coaching application",
+      "sourcePlatform": "GitHub",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T18:56:41Z",
+      "priority": "high",
+      "evidenceFingerprint": "79980ba4edb96eca59970c036d9912aed7bc472bf76f956e8f8e93bcd5194d9c",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/g4carbon-chikn8-retake/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/chikn8/retake",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/g4carbon-chikn8-retake/original-evidence-673ceccac27f.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/chikn8/retake",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/g4carbon-chikn8-retake/artifact-1-673ceccac27f.json"
+        }
+      ]
+    },
+    {
+      "caseId": "g4carbon-ololo-apex-lap",
+      "modelId": "gemini-4-carbon",
+      "modelName": "Gemini 4 Carbon",
+      "title": "Apex Lap 3D browser racing game with Blender assets",
+      "sourcePlatform": "GitHub",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T18:56:41Z",
+      "priority": "high",
+      "evidenceFingerprint": "cbb13a969a495e90bd1b127322211a5dd7c1ccedce0194b1138762ead4b95425",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/g4carbon-ololo-apex-lap/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/ololo-dev/apex-lap-gemini-4-carbon-blender",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/g4carbon-ololo-apex-lap/original-evidence-501136fcfc62.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://ololo-dev.github.io/apex-lap-gemini-4-carbon-blender/",
+          "host": "ololo-dev.github.io",
+          "recommendedSnapshotPath": "archive/evidence/g4carbon-ololo-apex-lap/artifact-1-f90d4bf921b8.json"
+        }
+      ]
+    },
+    {
+      "caseId": "g4carbon-svnbnvi-storefront-os",
+      "modelId": "gemini-4-carbon",
+      "modelName": "Gemini 4 Carbon",
+      "title": "StorefrontOS verified video-to-Shopify checkout",
+      "sourcePlatform": "GitHub",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T18:56:41Z",
+      "priority": "high",
+      "evidenceFingerprint": "afbc8117e2b17e15bc69265eef6c88829686bc7975dc738fb2f87285b0de3f0f",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/g4carbon-svnbnvi-storefront-os/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/SVNBNVI/storefront-os",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/g4carbon-svnbnvi-storefront-os/original-evidence-b4e03770acdd.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/SVNBNVI/storefront-os",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/g4carbon-svnbnvi-storefront-os/artifact-1-b4e03770acdd.json"
         }
       ]
     },
@@ -19181,6 +19393,76 @@
           "url": "https://www.loom.com/share/c63c3a5668e2440e9dc67829299714f4",
           "host": "loom.com",
           "recommendedSnapshotPath": "archive/evidence/haiku-voice-agent-stress-test-001/artifact-1-dfb84983a02b.json"
+        }
+      ]
+    },
+    {
+      "caseId": "inkling-2-mini-thinking-machines-thinkyville",
+      "modelId": "inkling-2-mini",
+      "modelName": "Inkling 2 Mini",
+      "title": "Inkling 2 Mini powers 20 persistent villagers in an offline town simulation",
+      "sourcePlatform": "official_web",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T18:56:28Z",
+      "priority": "high",
+      "evidenceFingerprint": "92f0b728efcdc640694e6e281d95495b682bd8cd8d458d02a5e85ffdfa2c3d98",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/inkling-2-mini-thinking-machines-thinkyville/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+          "host": "thinkingmachines.ai",
+          "recommendedSnapshotPath": "archive/evidence/inkling-2-mini-thinking-machines-thinkyville/original-evidence-89c1b5008b7a.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://thinkingmachines.ai/_astro/thinkyville.CSVNowDo.mp4",
+          "host": "thinkingmachines.ai",
+          "recommendedSnapshotPath": "archive/evidence/inkling-2-mini-thinking-machines-thinkyville/artifact-1-8c91a9c059d7.json"
+        }
+      ]
+    },
+    {
+      "caseId": "inkling-2-small-thinking-machines-autonomous-time-series-posttraining",
+      "modelId": "inkling-2-small",
+      "modelName": "Inkling 2 Small",
+      "title": "Inkling 2 Small autonomously fine-tunes Qwen3.5-4B for time-series forecasting",
+      "sourcePlatform": "official_web",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-24T18:56:28Z",
+      "priority": "high",
+      "evidenceFingerprint": "ffc6951f84fb70bd023e4660a2b53610512de561ffa1c354c106e5773dbe3414",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/inkling-2-small-thinking-machines-autonomous-time-series-posttraining/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://thinkingmachines.ai/news/inkling-2-small/",
+          "host": "thinkingmachines.ai",
+          "recommendedSnapshotPath": "archive/evidence/inkling-2-small-thinking-machines-autonomous-time-series-posttraining/original-evidence-e5707d4ca802.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://thinkingmachines.ai/news/inkling-2-small/",
+          "host": "thinkingmachines.ai",
+          "recommendedSnapshotPath": "archive/evidence/inkling-2-small-thinking-machines-autonomous-time-series-posttraining/artifact-1-e5707d4ca802.json"
         }
       ]
     },
