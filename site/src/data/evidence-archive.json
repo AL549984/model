@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "name": "Model Atlas Evidence Archive Manifest",
-  "datasetCut": "2026-12-24",
+  "datasetCut": "2026-12-25",
   "policy": "Every public A showcase case must have a stable archive target for original evidence and public artifact URLs. This manifest is the queue and integrity ledger for external evidence snapshots.",
   "summary": {
-    "aCaseCount": 1139,
-    "manifestedCases": 1139,
+    "aCaseCount": 1145,
+    "manifestedCases": 1145,
     "missingOriginalEvidence": 0,
     "missingArtifact": 0,
     "snapshottedCases": 594,
     "partialSnapshotCases": 0,
     "snapshotAttentionCases": 1,
-    "pendingSnapshotCases": 544,
+    "pendingSnapshotCases": 550,
     "snapshotIssueTypes": 2,
     "uniqueHosts": 163,
-    "targets": 2283
+    "targets": 2295
   },
   "hosts": [
     "3d-sound-journey-builder.vercel.app",
@@ -187,14 +187,14 @@
       "label": "未开始抓取",
       "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
       "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。",
-      "cases": 544,
-      "targets": 1090,
-      "highPriorityCases": 473,
+      "cases": 550,
+      "targets": 1102,
+      "highPriorityCases": 479,
       "hosts": [
         {
           "host": "github.com",
-          "cases": 416,
-          "targets": 737
+          "cases": 422,
+          "targets": 748
         },
         {
           "host": "huggingface.co",
@@ -10427,6 +10427,41 @@
           "url": "https://github.com/EkiAhmad/travel-buddy-ai",
           "host": "github.com",
           "recommendedSnapshotPath": "archive/evidence/gemini-35-flash-lite-travel-buddy-eki-ahmad/artifact-1-0f9dd9ad2c92.json"
+        }
+      ]
+    },
+    {
+      "caseId": "gemini-4-hydrogen-google-sheets-pixel-canvas",
+      "modelId": "gemini-4-hydrogen",
+      "modelName": "Gemini 4 Hydrogen",
+      "title": "Google Antigravity 用 Gemini 4 Hydrogen 将 Google Sheets 变成动画像素画布",
+      "sourcePlatform": "official_web",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T01:04:06Z",
+      "priority": "high",
+      "evidenceFingerprint": "92a836d4bbc489ba6270e4f61b450b9d144d9604e643dbbca222d3096df0db7e",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/gemini-4-hydrogen-google-sheets-pixel-canvas/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+          "host": "blog.google",
+          "recommendedSnapshotPath": "archive/evidence/gemini-4-hydrogen-google-sheets-pixel-canvas/original-evidence-80edea19d5fd.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/google-gemini/demolab",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/gemini-4-hydrogen-google-sheets-pixel-canvas/artifact-1-f24acf4da159.json"
         }
       ]
     },
@@ -27968,6 +28003,181 @@
           "url": "https://huggingface.co/spaces/tiedong/Molmo2-SGCoT-Demo",
           "host": "huggingface.co",
           "recommendedSnapshotPath": "archive/evidence/molmo2-8b-tiedong-shellgame-visual-tracking/artifact-1-80dbd19f6d1f.json"
+        }
+      ]
+    },
+    {
+      "caseId": "muse-ember-abdtriedcoding-quire-rebuild",
+      "modelId": "muse-ember",
+      "modelName": "Muse Ember 1.1 Free (opencode/muse-ember-1.1-free)",
+      "title": "Muse Ember autonomously rebuilt the Quire second-brain application",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T01:05:01Z",
+      "priority": "high",
+      "evidenceFingerprint": "cbdeab10842286b0809e48cb1cc067d8c9dcb356adaf4bca40251106c6d63386",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/muse-ember-abdtriedcoding-quire-rebuild/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/abdtriedcoding/noted/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/muse-ember-abdtriedcoding-quire-rebuild/original-evidence-af876646ae0d.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/abdtriedcoding/noted",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/muse-ember-abdtriedcoding-quire-rebuild/artifact-1-4795d21d1cbb.json"
+        }
+      ]
+    },
+    {
+      "caseId": "muse-ember-bg2404-embermeet",
+      "modelId": "muse-ember",
+      "modelName": "Muse Ember 1.0 (muse-ember-1.0)",
+      "title": "Muse Ember powered EmberMeet's fair-travel group meetup finder",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T01:05:01Z",
+      "priority": "high",
+      "evidenceFingerprint": "a3fee720865a1305b0496af269626c4c822a6892904eac7d5bad973681570495",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/muse-ember-bg2404-embermeet/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/bg2404/ember-meet/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/muse-ember-bg2404-embermeet/original-evidence-43f65dd545b0.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/bg2404/ember-meet",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/muse-ember-bg2404-embermeet/artifact-1-bfbd90b8719d.json"
+        }
+      ]
+    },
+    {
+      "caseId": "muse-ember-bg2404-emberreach",
+      "modelId": "muse-ember",
+      "modelName": "Muse Ember 1.0 (muse-ember-1.0)",
+      "title": "Muse Ember ran natural-language planning and multimodal venue intelligence in EmberReach",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T01:05:01Z",
+      "priority": "high",
+      "evidenceFingerprint": "78d5513a93d0be7845d75f154f2eb32d6997ba5a83439036f25b7991742c943b",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/muse-ember-bg2404-emberreach/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/bg2404/ember-reach/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/muse-ember-bg2404-emberreach/original-evidence-5d18a6e1d5a3.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/bg2404/ember-reach",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/muse-ember-bg2404-emberreach/artifact-1-441e04333153.json"
+        }
+      ]
+    },
+    {
+      "caseId": "muse-ember-chasko-buddy-lora",
+      "modelId": "muse-ember",
+      "modelName": "Muse Ember",
+      "title": "Muse Ember triaged and evaluated a 1,001-photo cat LoRA training pipeline",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T01:05:01Z",
+      "priority": "high",
+      "evidenceFingerprint": "83df5e174470cdb92452881635c0a097cb5e4c5eb4b81dbcc260e31c1ed45415",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/muse-ember-chasko-buddy-lora/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/chasko-labs/llm-meta-muse-ember-buddy-loop/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/muse-ember-chasko-buddy-lora/original-evidence-c6bb39669ad7.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/chasko-labs/llm-meta-muse-ember-buddy-loop",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/muse-ember-chasko-buddy-lora/artifact-1-1b816d939030.json"
+        }
+      ]
+    },
+    {
+      "caseId": "muse-ember-floha-pdf2epub",
+      "modelId": "muse-ember",
+      "modelName": "Muse Ember 1.1",
+      "title": "Muse Ember helped convert scanned Turkish and English books into EPUB",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T01:05:01Z",
+      "priority": "high",
+      "evidenceFingerprint": "d4f248e773418b86750643a3945156d0fb321afdd8e8908736ced135f62c0b81",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/muse-ember-floha-pdf2epub/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/Floha0/pdf-to-epub/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/muse-ember-floha-pdf2epub/original-evidence-39b323db9e11.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/Floha0/pdf-to-epub",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/muse-ember-floha-pdf2epub/artifact-1-acaf46df1311.json"
         }
       ]
     },
