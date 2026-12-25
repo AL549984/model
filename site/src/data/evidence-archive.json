@@ -4,17 +4,17 @@
   "datasetCut": "2026-12-25",
   "policy": "Every public A showcase case must have a stable archive target for original evidence and public artifact URLs. This manifest is the queue and integrity ledger for external evidence snapshots.",
   "summary": {
-    "aCaseCount": 1145,
-    "manifestedCases": 1145,
+    "aCaseCount": 1156,
+    "manifestedCases": 1156,
     "missingOriginalEvidence": 0,
     "missingArtifact": 0,
     "snapshottedCases": 594,
     "partialSnapshotCases": 0,
     "snapshotAttentionCases": 1,
-    "pendingSnapshotCases": 550,
+    "pendingSnapshotCases": 561,
     "snapshotIssueTypes": 2,
     "uniqueHosts": 163,
-    "targets": 2295
+    "targets": 2317
   },
   "hosts": [
     "3d-sound-journey-builder.vercel.app",
@@ -187,24 +187,24 @@
       "label": "未开始抓取",
       "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
       "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。",
-      "cases": 550,
-      "targets": 1102,
-      "highPriorityCases": 479,
+      "cases": 561,
+      "targets": 1124,
+      "highPriorityCases": 487,
       "hosts": [
         {
           "host": "github.com",
-          "cases": 422,
-          "targets": 748
+          "cases": 430,
+          "targets": 762
         },
         {
           "host": "huggingface.co",
-          "cases": 58,
-          "targets": 93
+          "cases": 61,
+          "targets": 99
         },
         {
           "host": "raw.githubusercontent.com",
-          "cases": 55,
-          "targets": 55
+          "cases": 57,
+          "targets": 57
         },
         {
           "host": "bilibili.com",
@@ -6017,6 +6017,216 @@
           "url": "https://github.com/tonyd2wild/DeepSeek-V4.1-Flash-vLLM-DGX-Spark",
           "host": "github.com",
           "recommendedSnapshotPath": "archive/evidence/deepseek-v41-flash-tonyd2wild-four-sparks/artifact-1-7582d48c34ea.json"
+        }
+      ]
+    },
+    {
+      "caseId": "devstral-2-revibe-rust-cli",
+      "modelId": "devstral-2",
+      "modelName": "Devstral 2",
+      "title": "Revibe: Rust port of a CLI coding assistant powered by Devstral 2",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T07:19:02Z",
+      "priority": "high",
+      "evidenceFingerprint": "127edc29551828a4688a2e63d110cc85db653b92159ccbcffec205835d6dd704",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/devstral-2-revibe-rust-cli/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://raw.githubusercontent.com/nicksenger/revibe/master/README.md",
+          "host": "raw.githubusercontent.com",
+          "recommendedSnapshotPath": "archive/evidence/devstral-2-revibe-rust-cli/original-evidence-d4006ce17527.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/nicksenger/revibe",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/devstral-2-revibe-rust-cli/artifact-1-072e1e641e10.json"
+        }
+      ]
+    },
+    {
+      "caseId": "devstral-2-zaphira-four-rtx3060-inference",
+      "modelId": "devstral-2",
+      "modelName": "Devstral 2",
+      "title": "Zaphira: running Devstral 2 123B on four consumer RTX 3060 GPUs",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T07:19:02Z",
+      "priority": "high",
+      "evidenceFingerprint": "67415489f6d25d3ce5837dd9822868ec9f63823d6ebc8b6e9fb0051e36a5c62d",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/devstral-2-zaphira-four-rtx3060-inference/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://raw.githubusercontent.com/TheRootKIDD/zaphira/main/README.md",
+          "host": "raw.githubusercontent.com",
+          "recommendedSnapshotPath": "archive/evidence/devstral-2-zaphira-four-rtx3060-inference/original-evidence-00ddc162f0c9.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/TheRootKIDD/zaphira",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/devstral-2-zaphira-four-rtx3060-inference/artifact-1-0826c1ed55dd.json"
+        }
+      ]
+    },
+    {
+      "caseId": "devstral-small-2-asphalt-emissions-map",
+      "modelId": "devstral-small-2",
+      "modelName": "Devstral Small 2",
+      "title": "EPA asphalt-emissions choropleth map generated with Devstral Small 2 through Cline",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T07:19:02Z",
+      "priority": "high",
+      "evidenceFingerprint": "cc8f6880434817be5265b8f8027ef902fbf375cfd1ee086d09bbfb9796fdad87",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/devstral-small-2-asphalt-emissions-map/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/brianhigh/asphalt_emissions_2018_Devstral-Small-2-24B_cline/blob/main/walkthrough.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/devstral-small-2-asphalt-emissions-map/original-evidence-9575f3fa22d9.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/brianhigh/asphalt_emissions_2018_Devstral-Small-2-24B_cline",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/devstral-small-2-asphalt-emissions-map/artifact-1-76d94f87b511.json"
+        }
+      ]
+    },
+    {
+      "caseId": "devstral-small-2-chat-template-fix",
+      "modelId": "devstral-small-2",
+      "modelName": "Devstral Small 2",
+      "title": "Chat-template patch for Devstral Small 2 agent tool use",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T07:19:02Z",
+      "priority": "high",
+      "evidenceFingerprint": "40676489062ef5bc4c58010ef27bb7970d46891642085e060ccc0178476b7ff2",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/devstral-small-2-chat-template-fix/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/wonderfuldestruction/devstral-small-2-template-fix/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/devstral-small-2-chat-template-fix/original-evidence-6a0d6b965a5f.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/wonderfuldestruction/devstral-small-2-template-fix",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/devstral-small-2-chat-template-fix/artifact-1-a7ee3bc68dbd.json"
+        }
+      ]
+    },
+    {
+      "caseId": "devstral-small-2-kbocwwb-rag-chatbot",
+      "modelId": "devstral-small-2",
+      "modelName": "Devstral Small 2",
+      "title": "Shrama Sahayak welfare-scheme RAG chatbot using Devstral 24B",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T07:19:02Z",
+      "priority": "high",
+      "evidenceFingerprint": "0549702aaef5fe8b7f20ea0cbaa753fb4b850f9ab694e175ae634e565adb71fa",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/devstral-small-2-kbocwwb-rag-chatbot/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/kshapw/devstral24b/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/devstral-small-2-kbocwwb-rag-chatbot/original-evidence-6face50d4d63.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/kshapw/devstral24b",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/devstral-small-2-kbocwwb-rag-chatbot/artifact-1-94ab9e8ed1ab.json"
+        }
+      ]
+    },
+    {
+      "caseId": "devstral-small-2-pocket-offline-app",
+      "modelId": "devstral-small-2",
+      "modelName": "Devstral Small 2",
+      "title": "Devstral Small 2 in the Pocket: portable private local AI application",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T07:19:02Z",
+      "priority": "high",
+      "evidenceFingerprint": "cbb1c49e36a5b3b8c45ccc572e07013ef140eb0b2abf2032029991cd9fb939c8",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/devstral-small-2-pocket-offline-app/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/ycFreddy/Devstral-small-2-embeded/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/devstral-small-2-pocket-offline-app/original-evidence-620518302f36.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/ycFreddy/Devstral-small-2-embeded/releases/tag/v1.0.0",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/devstral-small-2-pocket-offline-app/artifact-1-7f7b171fa340.json"
         }
       ]
     },
@@ -25238,6 +25448,181 @@
           "url": "https://github.com/EricSun0218/qq-codememory-bot",
           "host": "github.com",
           "recommendedSnapshotPath": "archive/evidence/m27-qq-codememory-bot/artifact-1-d847cb8c0ef4.json"
+        }
+      ]
+    },
+    {
+      "caseId": "magistral-medium-2509-deepsight-ai-debate",
+      "modelId": "magistral-medium-2509",
+      "modelName": "Magistral Medium 1.2",
+      "title": "DeepSight 的 AI Debate 视频分析功能",
+      "sourcePlatform": "GitHub",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T07:10:50.108Z",
+      "priority": "high",
+      "evidenceFingerprint": "72a8845c049fc5e36fa18afd2965275bb350c3e315ed197ea530fdf2b6deb425",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/magistral-medium-2509-deepsight-ai-debate/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/Fonira/deepsight-architecture/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/magistral-medium-2509-deepsight-ai-debate/original-evidence-95a98c629599.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/Fonira/deepsight-architecture",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/magistral-medium-2509-deepsight-ai-debate/artifact-1-2897b3e41fe1.json"
+        }
+      ]
+    },
+    {
+      "caseId": "magistral-small-2509-akhaliq-multimodal-chat",
+      "modelId": "magistral-small-2509",
+      "modelName": "Magistral Small 1.2",
+      "title": "Akhaliq 的 Magistral Small 2509 多模态聊天 Space",
+      "sourcePlatform": "Hugging Face Spaces",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T07:10:50.108Z",
+      "priority": "normal",
+      "evidenceFingerprint": "8cab88c316d5b494b7470f5ed529ca444c8a970eae3630636dbe613eb4b14899",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/magistral-small-2509-akhaliq-multimodal-chat/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://huggingface.co/spaces/akhaliq/Magistral-Small-2509/raw/main/app.py",
+          "host": "huggingface.co",
+          "recommendedSnapshotPath": "archive/evidence/magistral-small-2509-akhaliq-multimodal-chat/original-evidence-89c6d5918f65.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://huggingface.co/spaces/akhaliq/Magistral-Small-2509",
+          "host": "huggingface.co",
+          "recommendedSnapshotPath": "archive/evidence/magistral-small-2509-akhaliq-multimodal-chat/artifact-1-3eba5a34a9d9.json"
+        }
+      ]
+    },
+    {
+      "caseId": "magistral-small-2509-chix6-telegram-api",
+      "modelId": "magistral-small-2509",
+      "modelName": "Magistral Small 1.2",
+      "title": "Chix6 的 Magistral Small 2509 GGUF 推理 API",
+      "sourcePlatform": "Hugging Face Spaces",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T07:10:50.108Z",
+      "priority": "normal",
+      "evidenceFingerprint": "b03f87aba81bc8addcf32fb55ebd82e4a37055ede24c496bebcb822e1416ea57",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/magistral-small-2509-chix6-telegram-api/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://huggingface.co/spaces/Chix6/magistral-telegram-bot/raw/main/app.py",
+          "host": "huggingface.co",
+          "recommendedSnapshotPath": "archive/evidence/magistral-small-2509-chix6-telegram-api/original-evidence-803eda4ae4e2.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://huggingface.co/spaces/Chix6/magistral-telegram-bot",
+          "host": "huggingface.co",
+          "recommendedSnapshotPath": "archive/evidence/magistral-small-2509-chix6-telegram-api/artifact-1-c44c0c32617c.json"
+        }
+      ]
+    },
+    {
+      "caseId": "magistral-small-2509-jofthomas-geoguessr",
+      "modelId": "magistral-small-2509",
+      "modelName": "Magistral Small 1.2",
+      "title": "Jofthomas 的 Magistral Geoguessr 地理定位游戏",
+      "sourcePlatform": "Hugging Face Spaces",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T07:10:50.108Z",
+      "priority": "normal",
+      "evidenceFingerprint": "f753e025caaad8239478f36319387292020cc5027de8b164149964fd36246bb6",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/magistral-small-2509-jofthomas-geoguessr/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://huggingface.co/spaces/Jofthomas/Magistral_geogussr_challenge/raw/main/app.py",
+          "host": "huggingface.co",
+          "recommendedSnapshotPath": "archive/evidence/magistral-small-2509-jofthomas-geoguessr/original-evidence-c3fe7340d059.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://huggingface.co/spaces/Jofthomas/Magistral_geogussr_challenge",
+          "host": "huggingface.co",
+          "recommendedSnapshotPath": "archive/evidence/magistral-small-2509-jofthomas-geoguessr/artifact-1-5df2bc975660.json"
+        }
+      ]
+    },
+    {
+      "caseId": "magistral-small-2509-vegeta03-cpu-vision-runner",
+      "modelId": "magistral-small-2509",
+      "modelName": "Magistral Small 1.2",
+      "title": "vegeta03 的 Magistral Small 2509 CPU/视觉运行器",
+      "sourcePlatform": "GitHub",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T07:10:50.108Z",
+      "priority": "high",
+      "evidenceFingerprint": "f35ded7f57049599b1f5222bb667a42ce77c28416dc68ca5dda9a179d1124a06",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/magistral-small-2509-vegeta03-cpu-vision-runner/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/vegeta03/magistral-llamafile/blob/master/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/magistral-small-2509-vegeta03-cpu-vision-runner/original-evidence-829b7abe9f4f.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/vegeta03/magistral-llamafile",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/magistral-small-2509-vegeta03-cpu-vision-runner/artifact-1-12e28463ef22.json"
         }
       ]
     },

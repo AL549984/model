@@ -15782,7 +15782,7 @@
     "vendorId": "mistral",
     "vendor": "Mistral",
     "publishability": "Hold",
-    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "caseStatus": "已有 4 条自动 gate 通过的 A 类案例，达到公开达标线",
     "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
     "headline": "Devstral Small 2 独立模型卡",
     "summary": "Mistral 的独立模型 release；AA Intelligence Index：17.717。",
@@ -15818,11 +15818,11 @@
     "avoid": [
       "仅凭榜单分数直接采购或上线"
     ],
-    "aCaseCount": 0,
+    "aCaseCount": 4,
     "sourceCoverage": "supplemented",
     "supplementalSourceCount": 7,
     "riskNotes": [
-      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "已达到 3 条 A 类案例公开达标线；继续补齐到 5 条。",
       "完整补齐为 5 条。"
     ],
     "sources": [
@@ -15844,7 +15844,7 @@
     "vendorId": "mistral",
     "vendor": "Mistral",
     "publishability": "Hold",
-    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "caseStatus": "已有 2 条自动 gate 通过的 A 类案例，低于公开达标线",
     "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
     "headline": "Devstral 2 独立模型卡",
     "summary": "Devstral 2  是 Mistral 的独立模型 release；Artificial Analysis 当前代表档位为  Devstral 2 ，AA Intelligence Index 为  19.24 。本卡按 release 单独建档，不与同家族其他型号合并。",
@@ -15880,11 +15880,11 @@
     "avoid": [
       "仅凭榜单分数直接采购或上线"
     ],
-    "aCaseCount": 0,
+    "aCaseCount": 2,
     "sourceCoverage": "supplemented",
     "supplementalSourceCount": 6,
     "riskNotes": [
-      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "已有 2 条 A 类案例，但低于 3 条公开达标线。",
       "完整补齐为 5 条。"
     ],
     "sources": [
@@ -17658,7 +17658,7 @@
     "vendorId": "mistral",
     "vendor": "Mistral",
     "publishability": "Hold",
-    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "caseStatus": "已有 1 条自动 gate 通过的 A 类案例，低于公开达标线",
     "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
     "headline": "Magistral Medium 1.2 独立模型卡",
     "summary": "Mistral 的独立模型 release；AA Intelligence Index：18.047。",
@@ -17694,11 +17694,11 @@
     "avoid": [
       "仅凭榜单分数直接采购或上线"
     ],
-    "aCaseCount": 0,
+    "aCaseCount": 1,
     "sourceCoverage": "supplemented",
     "supplementalSourceCount": 2,
     "riskNotes": [
-      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "已有 1 条 A 类案例，但低于 3 条公开达标线。",
       "完整补齐为 5 条。"
     ],
     "sources": [
@@ -17715,7 +17715,7 @@
     "vendorId": "mistral",
     "vendor": "Mistral",
     "publishability": "Hold",
-    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "caseStatus": "已有 4 条自动 gate 通过的 A 类案例，达到公开达标线",
     "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
     "headline": "Magistral Small 1.2 独立模型卡",
     "summary": "Mistral 的独立模型 release；AA Intelligence Index：11.461。",
@@ -17751,11 +17751,11 @@
     "avoid": [
       "仅凭榜单分数直接采购或上线"
     ],
-    "aCaseCount": 0,
+    "aCaseCount": 4,
     "sourceCoverage": "supplemented",
     "supplementalSourceCount": 7,
     "riskNotes": [
-      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "已达到 3 条 A 类案例公开达标线；继续补齐到 5 条。",
       "完整补齐为 5 条。"
     ],
     "sources": [
@@ -24777,6 +24777,7 @@
     "supplementalSourceCount": 2,
     "riskNotes": [
       "已有 1 条 A 类案例，但低于 3 条公开达标线。",
+      "但低于 3 条公开达标线。",
       "完整补齐为 5 条。"
     ],
     "sources": [

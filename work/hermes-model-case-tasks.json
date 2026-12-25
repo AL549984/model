@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-25T01:01:48.969Z",
+  "generatedAt": "2026-12-25T07:10:49.961Z",
   "summary": {
     "models": 422,
-    "activeModels": 160,
+    "activeModels": 161,
     "minACases": 3,
     "targetACases": 5,
-    "publicReady": 160,
-    "fullCoverageReady": 160,
+    "publicReady": 161,
+    "fullCoverageReady": 161,
     "minDeficit": 0,
     "targetDeficit": 0,
     "activeMinDeficit": 0,
     "activeTargetDeficit": 0,
-    "allModelMinDeficit": 569,
-    "allModelTargetDeficit": 1074,
-    "queuedModels": 258,
-    "crawlTargetDeficit": 1054
+    "allModelMinDeficit": 565,
+    "allModelTargetDeficit": 1068,
+    "queuedModels": 257,
+    "crawlTargetDeficit": 1048
   },
   "tasks": [
     {
@@ -57453,17 +57453,17 @@
       "priority": "P0",
       "status": "needs_a_case",
       "publishability": "Hold",
-      "aCaseCount": 0,
+      "aCaseCount": 1,
       "minACases": 3,
       "targetACases": 5,
-      "minDeficit": 3,
-      "targetDeficit": 5,
+      "minDeficit": 2,
+      "targetDeficit": 4,
       "publicReady": false,
       "fullCoverageReady": false,
       "crawlBudget": {
         "minCandidatesPerMissingACase": 12,
-        "targetCandidateCount": 60,
-        "maxCandidatesPerRun": 80
+        "targetCandidateCount": 48,
+        "maxCandidatesPerRun": 72
       },
       "officialSources": [
         "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
@@ -59674,20 +59674,20 @@
       "modelName": "Muse Ember",
       "vendorId": "meta",
       "vendor": "Meta",
-      "priority": "P0",
-      "status": "needs_a_case",
-      "publishability": "Hold",
-      "aCaseCount": 0,
+      "priority": "P2",
+      "status": "target_met_snapshot_refresh",
+      "publishability": "Publishable",
+      "aCaseCount": 5,
       "minACases": 3,
       "targetACases": 5,
-      "minDeficit": 3,
-      "targetDeficit": 5,
-      "publicReady": false,
-      "fullCoverageReady": false,
+      "minDeficit": 0,
+      "targetDeficit": 0,
+      "publicReady": true,
+      "fullCoverageReady": true,
       "crawlBudget": {
         "minCandidatesPerMissingACase": 12,
-        "targetCandidateCount": 60,
-        "maxCandidatesPerRun": 80
+        "targetCandidateCount": 12,
+        "maxCandidatesPerRun": 24
       },
       "officialSources": [
         "https://dev.meta.ai/docs/muse-ember",
