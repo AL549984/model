@@ -4,17 +4,17 @@
   "datasetCut": "2026-12-25",
   "policy": "Every public A showcase case must have a stable archive target for original evidence and public artifact URLs. This manifest is the queue and integrity ledger for external evidence snapshots.",
   "summary": {
-    "aCaseCount": 1156,
-    "manifestedCases": 1156,
+    "aCaseCount": 1172,
+    "manifestedCases": 1172,
     "missingOriginalEvidence": 0,
     "missingArtifact": 0,
     "snapshottedCases": 594,
     "partialSnapshotCases": 0,
     "snapshotAttentionCases": 1,
-    "pendingSnapshotCases": 561,
+    "pendingSnapshotCases": 577,
     "snapshotIssueTypes": 2,
-    "uniqueHosts": 163,
-    "targets": 2317
+    "uniqueHosts": 164,
+    "targets": 2349
   },
   "hosts": [
     "3d-sound-journey-builder.vercel.app",
@@ -85,6 +85,7 @@
     "github.com",
     "grafana.com",
     "graphlit.com",
+    "grumpified-oggvct.github.io",
     "haimaker.ai",
     "harvey.ai",
     "hpc-ai.com",
@@ -187,14 +188,14 @@
       "label": "未开始抓取",
       "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
       "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。",
-      "cases": 561,
-      "targets": 1124,
-      "highPriorityCases": 487,
+      "cases": 577,
+      "targets": 1156,
+      "highPriorityCases": 503,
       "hosts": [
         {
           "host": "github.com",
-          "cases": 430,
-          "targets": 762
+          "cases": 446,
+          "targets": 793
         },
         {
           "host": "huggingface.co",
@@ -28108,6 +28109,566 @@
           "url": "https://github.com/YeonHongMin/kakao-chat-summary/blob/main/src/detail_prompt.py",
           "host": "github.com",
           "recommendedSnapshotPath": "archive/evidence/minimax-m3-yeonhongmin-kakao-chat-summary/artifact-1-6a4bfd9327b5.json"
+        }
+      ]
+    },
+    {
+      "caseId": "ministral-3-14b-devquiz-local-web-app",
+      "modelId": "ministral-3-14b",
+      "modelName": "Ministral 3 14B",
+      "title": "DevQuiz JavaScript learning app generated and run locally with Ministral 3 14B",
+      "sourcePlatform": "GitHub",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T13:28:29Z",
+      "priority": "high",
+      "evidenceFingerprint": "1e443b25a4d1abd3f1577ac1c926a905ed28d8ca8e028bebdd1a0379d6084c8d",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/ministral-3-14b-devquiz-local-web-app/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/MiguelHernandez99/devquiz01_test_localAI/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-14b-devquiz-local-web-app/original-evidence-54fa9fa03a24.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/MiguelHernandez99/devquiz01_test_localAI",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-14b-devquiz-local-web-app/artifact-1-c8be109d78bc.json"
+        }
+      ]
+    },
+    {
+      "caseId": "ministral-3-14b-intimate-triage-edge-voice",
+      "modelId": "ministral-3-14b",
+      "modelName": "Ministral 3 14B",
+      "title": "Intimate Triage full-duplex voice agent on one edge GPU",
+      "sourcePlatform": "GitHub",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T13:28:29Z",
+      "priority": "high",
+      "evidenceFingerprint": "fffc5eaf646ec7195fef0fbcf7ca61c91d5d91ff46efb984032307fe36d076b0",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/ministral-3-14b-intimate-triage-edge-voice/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/emanuelgollob/mistral-edge-voice/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-14b-intimate-triage-edge-voice/original-evidence-73f1c7b318ee.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/emanuelgollob/mistral-edge-voice",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-14b-intimate-triage-edge-voice/artifact-1-affc46371d4e.json"
+        }
+      ]
+    },
+    {
+      "caseId": "ministral-3-3b-e2llm-browser-relay",
+      "modelId": "ministral-3-3b",
+      "modelName": "Ministral 3 3B",
+      "title": "Local Ministral 3 3B on Galaxy S21 operating two live browser chats",
+      "sourcePlatform": "GitHub",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T13:28:29Z",
+      "priority": "high",
+      "evidenceFingerprint": "0556446ce39fa3c3ff6df9bad5c6b63f00cedd8302431faf3840de3b66416a4c",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/ministral-3-3b-e2llm-browser-relay/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/e2llm/edge-browser-agent/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-3b-e2llm-browser-relay/original-evidence-00868e23fc44.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/e2llm/edge-browser-agent",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-3b-e2llm-browser-relay/artifact-1-3ad0404b1f7d.json"
+        }
+      ]
+    },
+    {
+      "caseId": "ministral-3-3b-safetime-agenda-agent",
+      "modelId": "ministral-3-3b",
+      "modelName": "Ministral 3 3B",
+      "title": "SafeTime private local executive assistant for calendar management",
+      "sourcePlatform": "GitHub",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T13:28:29Z",
+      "priority": "high",
+      "evidenceFingerprint": "d62cae38d5ab01f1121ff889f98df0f92a1a5ec0c37ecc376fc99f6696182b13",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/ministral-3-3b-safetime-agenda-agent/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/super-magistro/Safetime-agent-DEV6/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-3b-safetime-agenda-agent/original-evidence-443098729663.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/super-magistro/Safetime-agent-DEV6",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-3b-safetime-agenda-agent/artifact-1-bc74132fbc94.json"
+        }
+      ]
+    },
+    {
+      "caseId": "ministral-3-3b-webgpu-batch-image-analysis",
+      "modelId": "ministral-3-3b",
+      "modelName": "Ministral 3 3B",
+      "title": "Browser-only batch image analysis with Ministral 3 3B ONNX",
+      "sourcePlatform": "GitHub",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T13:28:29Z",
+      "priority": "high",
+      "evidenceFingerprint": "3f632ee0169b1ab1c83e348a308269be8a67a8c1269085a1b56643f2fe3662ae",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/ministral-3-3b-webgpu-batch-image-analysis/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/mikeesto/ministral-3b-web/blob/master/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-3b-webgpu-batch-image-analysis/original-evidence-ed8d10eb0929.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/mikeesto/ministral-3b-web",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-3b-webgpu-batch-image-analysis/artifact-1-507726cc47ad.json"
+        }
+      ]
+    },
+    {
+      "caseId": "ministral-3-3b-webgpu-vision-demo",
+      "modelId": "ministral-3-3b",
+      "modelName": "Ministral 3 3B",
+      "title": "Ministral 3B WebGPU vision demo with live camera interaction",
+      "sourcePlatform": "GitHub",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T13:28:29Z",
+      "priority": "high",
+      "evidenceFingerprint": "c52d01c912eceee8f863047c7f57d58fb41cafc91d1cb626576967f07fc257f7",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/ministral-3-3b-webgpu-vision-demo/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/Nitzan94/ministral-3b-webgpu-demo/blob/master/index.html",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-3b-webgpu-vision-demo/original-evidence-aa413a4beb02.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/Nitzan94/ministral-3b-webgpu-demo",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-3b-webgpu-vision-demo/artifact-1-4e8d03c180e2.json"
+        }
+      ]
+    },
+    {
+      "caseId": "ministral-3-8b-aldertzomer-metalyzer",
+      "modelId": "ministral-3-8b",
+      "modelName": "Ministral 3 8B",
+      "title": "Metalyzer 用 Ministral 3 8B 分类生物测序样本元数据",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T13:28:07Z",
+      "priority": "high",
+      "evidenceFingerprint": "df29013467418b819eca73cc0f529f97ca2bb9c613e918866d7c45c7735f565c",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/ministral-3-8b-aldertzomer-metalyzer/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/aldertzomer/metalyzer/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-8b-aldertzomer-metalyzer/original-evidence-83c9998572ed.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/aldertzomer/metalyzer",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-8b-aldertzomer-metalyzer/artifact-1-b5793a98c5e6.json"
+        }
+      ]
+    },
+    {
+      "caseId": "ministral-3-8b-cisco-ministral-vision-local",
+      "modelId": "ministral-3-8b",
+      "modelName": "Ministral 3 8B",
+      "title": "CiscoPonce 的本地视觉分析 Gradio 应用",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T13:28:07Z",
+      "priority": "high",
+      "evidenceFingerprint": "553200da191b99a7e9d893cd887058e0e28f9544f97de65ecfea51898c40ff9c",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/ministral-3-8b-cisco-ministral-vision-local/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/CiscoPonce/ministral-vision-local/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-8b-cisco-ministral-vision-local/original-evidence-368f54a87f06.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/CiscoPonce/ministral-vision-local",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-8b-cisco-ministral-vision-local/artifact-1-cbd3ca8f835c.json"
+        }
+      ]
+    },
+    {
+      "caseId": "ministral-3-8b-nicolasbgt-agent-smith-recruiter",
+      "modelId": "ministral-3-8b",
+      "modelName": "Ministral 3 8B",
+      "title": "Agent Smith Recruiter 用 Ministral 3 8B 本地辅助简历审阅",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T13:28:07Z",
+      "priority": "high",
+      "evidenceFingerprint": "87a8ef9f592fba440bd086faa831c0576394269fbe7f7de1adb73428e02feeb8",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/ministral-3-8b-nicolasbgt-agent-smith-recruiter/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/nicolasbgt-cell/agent-smith-recruiter/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-8b-nicolasbgt-agent-smith-recruiter/original-evidence-9aa16dc2e47f.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/nicolasbgt-cell/agent-smith-recruiter",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-8b-nicolasbgt-agent-smith-recruiter/artifact-1-b3f92e043982.json"
+        }
+      ]
+    },
+    {
+      "caseId": "ministral-3-8b-saifullah-quietops",
+      "modelId": "ministral-3-8b",
+      "modelName": "Ministral 3 8B",
+      "title": "QuietOps 用 Ministral 3 8B 生成门店运营复核队列",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T13:28:07Z",
+      "priority": "high",
+      "evidenceFingerprint": "12ac23d4693d5c8555213fcb544c082da6f4b81a257bbdda7b7c3f7c7f1db4e1",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/ministral-3-8b-saifullah-quietops/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/Saifullahakjsnd/QuietOps/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-8b-saifullah-quietops/original-evidence-52fd50989f31.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/Saifullahakjsnd/QuietOps",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-8b-saifullah-quietops/artifact-1-603d6638ea2f.json"
+        }
+      ]
+    },
+    {
+      "caseId": "ministral-3-8b-whereareyouraj-eks",
+      "modelId": "ministral-3-8b",
+      "modelName": "Ministral 3 8B",
+      "title": "WhereareyouRAJ 在 Amazon EKS 上部署 Ministral 3 8B",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T13:28:07Z",
+      "priority": "high",
+      "evidenceFingerprint": "7685a498f95b080db665951ccfa4f3dd78500b2616b2f45e2ceaf485accebddf",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/ministral-3-8b-whereareyouraj-eks/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/WhereareyouRAJ/GenerativeAI-on-EKS/blob/g5-bf16/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-8b-whereareyouraj-eks/original-evidence-db180033bba8.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/WhereareyouRAJ/GenerativeAI-on-EKS",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/ministral-3-8b-whereareyouraj-eks/artifact-1-20b95a4ea13d.json"
+        }
+      ]
+    },
+    {
+      "caseId": "mistral-large-3-grumpified-project-janus",
+      "modelId": "mistral-large-3",
+      "modelName": "Mistral Large 3",
+      "title": "Project Janus 用 Mistral Large 3 驱动本地网页归档与检索代理",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T13:28:07Z",
+      "priority": "high",
+      "evidenceFingerprint": "9a70466643ade1c3407807eafca78a279f1c1fff528ddeb13e1aa1011ea0920f",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/mistral-large-3-grumpified-project-janus/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/Grumpified-OGGVCT/Project_Janus/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-large-3-grumpified-project-janus/original-evidence-bd27d646fe88.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://grumpified-oggvct.github.io/Project_Janus/",
+          "host": "grumpified-oggvct.github.io",
+          "recommendedSnapshotPath": "archive/evidence/mistral-large-3-grumpified-project-janus/artifact-1-8926234d5807.json"
+        }
+      ]
+    },
+    {
+      "caseId": "mistral-large-3-jpoindexter-interrogation",
+      "modelId": "mistral-large-3",
+      "modelName": "Mistral Large 3",
+      "title": "Interrogation 语音侦探游戏使用 Mistral Large 3 驱动嫌疑人",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T13:28:07Z",
+      "priority": "high",
+      "evidenceFingerprint": "8f59c18b9bdc9e11034cb0bbe784f068d2c91c3d46e1f2533900af801e52a02c",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/mistral-large-3-jpoindexter-interrogation/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/jpoindexter/interrogation-game/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-large-3-jpoindexter-interrogation/original-evidence-6ba8058e743d.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/jpoindexter/interrogation-game",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-large-3-jpoindexter-interrogation/artifact-1-46d80dc4e796.json"
+        }
+      ]
+    },
+    {
+      "caseId": "mistral-large-3-mdvr-autonomous-research-agent",
+      "modelId": "mistral-large-3",
+      "modelName": "Mistral Large 3",
+      "title": "Telegram Autonomous Research Agent 用 Mistral Large 3 生成研究报告",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T13:28:07Z",
+      "priority": "high",
+      "evidenceFingerprint": "679a72f8f4d8721a7af0422ffe2eea64983671b69c7cd7cf250548b211f1bdba",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/mistral-large-3-mdvr-autonomous-research-agent/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/MDVR9980/autonomous-research-agent-telegram/blob/main/agent.py",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-large-3-mdvr-autonomous-research-agent/original-evidence-2d4fbe86f9f0.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/MDVR9980/autonomous-research-agent-telegram",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-large-3-mdvr-autonomous-research-agent/artifact-1-f7fd57527fbe.json"
+        }
+      ]
+    },
+    {
+      "caseId": "mistral-large-3-mdvr-instagram-content-agent",
+      "modelId": "mistral-large-3",
+      "modelName": "Mistral Large 3",
+      "title": "Instagram AI Content Agent 用 Mistral Large 3 生成社媒内容",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T13:28:07Z",
+      "priority": "high",
+      "evidenceFingerprint": "bf702ed69daa3c3dcada97b6671a38866f5a81c9c63b281c8867c95e7d69a6ae",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/mistral-large-3-mdvr-instagram-content-agent/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/MDVR9980/instagram-ai-content-agent/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-large-3-mdvr-instagram-content-agent/original-evidence-bf1c07773f40.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/MDVR9980/instagram-ai-content-agent",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-large-3-mdvr-instagram-content-agent/artifact-1-0d3c014fbfa7.json"
+        }
+      ]
+    },
+    {
+      "caseId": "mistral-large-3-micha1a-a2ui-borg",
+      "modelId": "mistral-large-3",
+      "modelName": "Mistral Large 3",
+      "title": "A2UI-Borg 用 Mistral Large 3 将自然语言转为 UI 组件",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T13:28:07Z",
+      "priority": "high",
+      "evidenceFingerprint": "23606aeaf9a61f76674853f1ae42537d008b691ce7907bd4d7cd11f7f368d38e",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/mistral-large-3-micha1a-a2ui-borg/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/Micha1A/A2UI-Borg-1-2026-/blob/main/README.md",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-large-3-micha1a-a2ui-borg/original-evidence-f499459481ba.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/Micha1A/A2UI-Borg-1-2026-",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-large-3-micha1a-a2ui-borg/artifact-1-260c8d0917ac.json"
         }
       ]
     },
