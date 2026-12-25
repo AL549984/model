@@ -4,17 +4,17 @@
   "datasetCut": "2026-12-25",
   "policy": "Every public A showcase case must have a stable archive target for original evidence and public artifact URLs. This manifest is the queue and integrity ledger for external evidence snapshots.",
   "summary": {
-    "aCaseCount": 1172,
-    "manifestedCases": 1172,
+    "aCaseCount": 1184,
+    "manifestedCases": 1184,
     "missingOriginalEvidence": 0,
     "missingArtifact": 0,
     "snapshottedCases": 594,
     "partialSnapshotCases": 0,
     "snapshotAttentionCases": 1,
-    "pendingSnapshotCases": 577,
+    "pendingSnapshotCases": 589,
     "snapshotIssueTypes": 2,
     "uniqueHosts": 164,
-    "targets": 2349
+    "targets": 2373
   },
   "hosts": [
     "3d-sound-journey-builder.vercel.app",
@@ -188,14 +188,14 @@
       "label": "未开始抓取",
       "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
       "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。",
-      "cases": 577,
-      "targets": 1156,
-      "highPriorityCases": 503,
+      "cases": 589,
+      "targets": 1180,
+      "highPriorityCases": 515,
       "hosts": [
         {
           "host": "github.com",
-          "cases": 446,
-          "targets": 793
+          "cases": 458,
+          "targets": 817
         },
         {
           "host": "huggingface.co",
@@ -28673,6 +28673,321 @@
       ]
     },
     {
+      "caseId": "mistral-large-4-carbon-copy-nyc",
+      "modelId": "mistral-large-4",
+      "modelName": "Mistral Large 4",
+      "title": "Carbon Copy NYC evidence-backed climate policy copilot",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T19:36:32Z",
+      "priority": "high",
+      "evidenceFingerprint": "dd38d068c92de38b33f4f419d7f4e57ec16b0a8ecba57b927b98a658e7a02e3f",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/mistral-large-4-carbon-copy-nyc/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/sahilpardasani/carbon-copy-nyc#readme",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-large-4-carbon-copy-nyc/original-evidence-fba246ae7876.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/sahilpardasani/carbon-copy-nyc",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-large-4-carbon-copy-nyc/artifact-1-1f4b955afdcb.json"
+        }
+      ]
+    },
+    {
+      "caseId": "mistral-large-4-farmanach",
+      "modelId": "mistral-large-4",
+      "modelName": "Mistral Large 4",
+      "title": "Farmanach proactive maize irrigation advisory desk",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T19:36:32Z",
+      "priority": "high",
+      "evidenceFingerprint": "f842ab2a90e787d048c59626cd886b526bf78d126af2fb374026cf6302ce817a",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/mistral-large-4-farmanach/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/ihibti/almanach#readme",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-large-4-farmanach/original-evidence-27d2a39784f9.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/ihibti/almanach",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-large-4-farmanach/artifact-1-ad26e12d95f1.json"
+        }
+      ]
+    },
+    {
+      "caseId": "mistral-large-4-voicefit",
+      "modelId": "mistral-large-4",
+      "modelName": "Mistral Large 4",
+      "title": "VoiceFit voice-first workout logging agent",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T19:36:32Z",
+      "priority": "high",
+      "evidenceFingerprint": "495b683156018781bef22ee644d7889fddd2a84284597f19da43cafd7a026a78",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/mistral-large-4-voicefit/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/UmeshOnAI/voicefit#readme",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-large-4-voicefit/original-evidence-d5f76e06bb89.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/UmeshOnAI/voicefit",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-large-4-voicefit/artifact-1-7b464534c141.json"
+        }
+      ]
+    },
+    {
+      "caseId": "mistral-medium-3-5-daksh-researchmind",
+      "modelId": "mistral-medium-3-5",
+      "modelName": "Mistral Medium 3.5",
+      "title": "ResearchMind 多智能体研究系统",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T19:37:06Z",
+      "priority": "high",
+      "evidenceFingerprint": "81024321876f37a9be1ddb1b5f9a1b0ad2b6cae553932742c1faff9576e86db9",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/mistral-medium-3-5-daksh-researchmind/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/Daksh3077/Multi-Agent-AI-Research-System",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-medium-3-5-daksh-researchmind/original-evidence-36d700f0e437.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/Daksh3077/Multi-Agent-AI-Research-System",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-medium-3-5-daksh-researchmind/artifact-1-36d700f0e437.json"
+        }
+      ]
+    },
+    {
+      "caseId": "mistral-medium-3-5-hahazerty-game-with-vibe",
+      "modelId": "mistral-medium-3-5",
+      "modelName": "Mistral Medium 3.5",
+      "title": "以 Mistral Medium 3.5 / Mistral Vibe 独立开发 Godot 游戏",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T19:37:06Z",
+      "priority": "high",
+      "evidenceFingerprint": "4c5700178576523222b5b3d4b824ccc8fb41bd91586adc83e3556c855261619b",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/mistral-medium-3-5-hahazerty-game-with-vibe/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/hahazerty/game_with_vibe",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-medium-3-5-hahazerty-game-with-vibe/original-evidence-db04b041bbce.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/hahazerty/game_with_vibe",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-medium-3-5-hahazerty-game-with-vibe/artifact-1-db04b041bbce.json"
+        }
+      ]
+    },
+    {
+      "caseId": "mistral-medium-3-5-symdroid-dgx-spark-serving",
+      "modelId": "mistral-medium-3-5",
+      "modelName": "Mistral Medium 3.5",
+      "title": "在两台 NVIDIA DGX Spark 上本地运行 Mistral Medium 3.5",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T19:37:06Z",
+      "priority": "high",
+      "evidenceFingerprint": "6396d7d81718984ca6c4023438a6d9a26c627fdef753d8fef74ee150b369fc7c",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/mistral-medium-3-5-symdroid-dgx-spark-serving/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/SymDroid/Mistral-Medium-3.5-NVFP4-2x-DGX-Spark",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-medium-3-5-symdroid-dgx-spark-serving/original-evidence-6b2cfd6e4e99.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/SymDroid/Mistral-Medium-3.5-NVFP4-2x-DGX-Spark",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-medium-3-5-symdroid-dgx-spark-serving/artifact-1-6b2cfd6e4e99.json"
+        }
+      ]
+    },
+    {
+      "caseId": "mistral-small-4-alexanderkyng-reasoning-proxy",
+      "modelId": "mistral-small-4",
+      "modelName": "Mistral Small 4",
+      "title": "Mistral Small 4 思考模式动态切换代理",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T19:37:06Z",
+      "priority": "high",
+      "evidenceFingerprint": "4aeebb766de3b83afa266878fc70892c29547dcd92c68ba104610810a3acc65f",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/mistral-small-4-alexanderkyng-reasoning-proxy/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/AlexanderKyng/Mistral-Small-4-reasoning-toggle-proxy",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-small-4-alexanderkyng-reasoning-proxy/original-evidence-e4b08295404e.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/AlexanderKyng/Mistral-Small-4-reasoning-toggle-proxy",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-small-4-alexanderkyng-reasoning-proxy/artifact-1-e4b08295404e.json"
+        }
+      ]
+    },
+    {
+      "caseId": "mistral-small-4-quinnjr-pluma-parkinsons",
+      "modelId": "mistral-small-4",
+      "modelName": "Mistral Small 4",
+      "title": "PluMA Parkinson's AI 多组学生物标志物发现和临床预测流水线",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T19:37:06Z",
+      "priority": "high",
+      "evidenceFingerprint": "a6db29cee1ab8a799b45c1faf5e9672e9623f010a4c39123c1afd28157933de7",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/mistral-small-4-quinnjr-pluma-parkinsons/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/quinnjr/pluma-parkinsons-ai",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-small-4-quinnjr-pluma-parkinsons/original-evidence-f65d6164b02f.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/quinnjr/pluma-parkinsons-ai",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-small-4-quinnjr-pluma-parkinsons/artifact-1-f65d6164b02f.json"
+        }
+      ]
+    },
+    {
+      "caseId": "mistral-small-4-sagerish-personal-meeting-notes",
+      "modelId": "mistral-small-4",
+      "modelName": "Mistral Small 4",
+      "title": "Personal Meeting Notes 隐私优先的会议记录桌面应用",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T19:37:06Z",
+      "priority": "high",
+      "evidenceFingerprint": "f47a14271c6ec7c7262fb549cdbcde5a6359b35b1b40d573c85c59dc856b8917",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/mistral-small-4-sagerish-personal-meeting-notes/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/SageRish/Personal-Meeting-Notes",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-small-4-sagerish-personal-meeting-notes/original-evidence-17fa9267579c.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/SageRish/Personal-Meeting-Notes",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/mistral-small-4-sagerish-personal-meeting-notes/artifact-1-17fa9267579c.json"
+        }
+      ]
+    },
+    {
       "caseId": "molmo-7b-d-brunocota-image-chatbot",
       "modelId": "molmo-7b-d",
       "modelName": "Molmo 7B-D",
@@ -28949,6 +29264,111 @@
           "url": "https://huggingface.co/spaces/tiedong/Molmo2-SGCoT-Demo",
           "host": "huggingface.co",
           "recommendedSnapshotPath": "archive/evidence/molmo2-8b-tiedong-shellgame-visual-tracking/artifact-1-80dbd19f6d1f.json"
+        }
+      ]
+    },
+    {
+      "caseId": "motif-3-motifcode",
+      "modelId": "motif-3",
+      "modelName": "Motif 3",
+      "title": "Motifcode terminal coding agent built specifically for Motif-3",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T19:36:32Z",
+      "priority": "high",
+      "evidenceFingerprint": "317fa6980a869ca68ffbc22b1dee58f4ce051d48e3040889ebdd054bd834fedf",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/motif-3-motifcode/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/TaewoooPark/Motifcode#readme",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/motif-3-motifcode/original-evidence-7e2e3fffe756.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/TaewoooPark/Motifcode",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/motif-3-motifcode/artifact-1-d2201d152f01.json"
+        }
+      ]
+    },
+    {
+      "caseId": "motif-3-one-spark",
+      "modelId": "motif-3",
+      "modelName": "Motif 3",
+      "title": "Motif-3 served on one NVIDIA DGX Spark",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T19:36:32Z",
+      "priority": "high",
+      "evidenceFingerprint": "42fdb30e2bdf875b9d7fe850e3f7596c6b592d700ce7a0be852061f28ca292d5",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/motif-3-one-spark/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/hebo1221/motif3-dgx-spark#readme",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/motif-3-one-spark/original-evidence-e27c5e015355.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/hebo1221/motif3-dgx-spark",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/motif-3-one-spark/artifact-1-1769d0c56cb0.json"
+        }
+      ]
+    },
+    {
+      "caseId": "motif-3-two-dgx-sparks",
+      "modelId": "motif-3",
+      "modelName": "Motif 3",
+      "title": "Motif-3 NVFP4 serving recipe across two DGX Sparks",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-25T19:36:32Z",
+      "priority": "high",
+      "evidenceFingerprint": "a5c543e8a550008350eb00692f247620252f041e0892f9bd0783c487f41f4c59",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/motif-3-two-dgx-sparks/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/sigjhl/motif3-dgx-spark#readme",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/motif-3-two-dgx-sparks/original-evidence-a8e0405bfc68.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/sigjhl/motif3-dgx-spark",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/motif-3-two-dgx-sparks/artifact-1-d0096ce7b549.json"
         }
       ]
     },
