@@ -9356,7 +9356,7 @@
     "vendorId": "motif-technologies",
     "vendor": "Motif Technologies",
     "publishability": "Hold",
-    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "caseStatus": "已有 2 条自动 gate 通过的 A 类案例，低于公开达标线",
     "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
     "headline": "Motif Technologies 的 314B MoE 中间检查点，当前仍为 Beta。",
     "summary": "Motif-3 Beta 是 Motif Technologies 公开的预览版中间检查点，采用约 314B 总参数、13.2B 激活参数的 MoE 架构并支持 256K 上下文。官方明确它不是最终版，且默认许可限制商业使用；尚无满足 Model Atlas A 类标准的真实公开案例，因此保持 Hold。",
@@ -9397,11 +9397,11 @@
       "把 Beta 中间检查点描述为最终版",
       "在没有公开 A 类案例前作为成熟业务方案推荐"
     ],
-    "aCaseCount": 0,
+    "aCaseCount": 2,
     "sourceCoverage": "supplemented",
     "supplementalSourceCount": 5,
     "riskNotes": [
-      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "已有 2 条 A 类案例，但低于 3 条公开达标线。",
       "完整补齐为 5 条。"
     ],
     "sources": [
@@ -15906,7 +15906,7 @@
     "vendorId": "motif-technologies",
     "vendor": "Motif Technologies",
     "publishability": "Hold",
-    "caseStatus": "暂无自动 gate 通过的 A 类案例",
+    "caseStatus": "已有 1 条自动 gate 通过的 A 类案例，低于公开达标线",
     "sourceStatus": "来自飞书同步；字段缺失时保持待补证。",
     "headline": "Motif-2-12.7B-Reasoning 独立模型卡",
     "summary": "Motif Technologies 的独立模型 release；AA Intelligence Index：12.780。",
@@ -15942,11 +15942,11 @@
     "avoid": [
       "仅凭榜单分数直接采购或上线"
     ],
-    "aCaseCount": 0,
+    "aCaseCount": 1,
     "sourceCoverage": "supplemented",
     "supplementalSourceCount": 2,
     "riskNotes": [
-      "暂无自动 gate 通过的 A 类案例；目标是至少 3 条，完整补齐为 5 条。",
+      "已有 1 条 A 类案例，但低于 3 条公开达标线。",
       "完整补齐为 5 条。"
     ],
     "sources": [

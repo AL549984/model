@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "name": "Model Atlas Evidence Archive Manifest",
-  "datasetCut": "2026-12-25",
+  "datasetCut": "2026-12-26",
   "policy": "Every public A showcase case must have a stable archive target for original evidence and public artifact URLs. This manifest is the queue and integrity ledger for external evidence snapshots.",
   "summary": {
-    "aCaseCount": 1184,
-    "manifestedCases": 1184,
+    "aCaseCount": 1187,
+    "manifestedCases": 1187,
     "missingOriginalEvidence": 0,
     "missingArtifact": 0,
     "snapshottedCases": 594,
     "partialSnapshotCases": 0,
     "snapshotAttentionCases": 1,
-    "pendingSnapshotCases": 589,
+    "pendingSnapshotCases": 592,
     "snapshotIssueTypes": 2,
     "uniqueHosts": 164,
-    "targets": 2373
+    "targets": 2379
   },
   "hosts": [
     "3d-sound-journey-builder.vercel.app",
@@ -188,14 +188,14 @@
       "label": "未开始抓取",
       "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
       "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。",
-      "cases": 589,
-      "targets": 1180,
-      "highPriorityCases": 515,
+      "cases": 592,
+      "targets": 1186,
+      "highPriorityCases": 518,
       "hosts": [
         {
           "host": "github.com",
-          "cases": 458,
-          "targets": 817
+          "cases": 461,
+          "targets": 823
         },
         {
           "host": "huggingface.co",
@@ -29264,6 +29264,111 @@
           "url": "https://huggingface.co/spaces/tiedong/Molmo2-SGCoT-Demo",
           "host": "huggingface.co",
           "recommendedSnapshotPath": "archive/evidence/molmo2-8b-tiedong-shellgame-visual-tracking/artifact-1-80dbd19f6d1f.json"
+        }
+      ]
+    },
+    {
+      "caseId": "motif-2-127b-reasoning-mlx-openai-server-pr-4",
+      "modelId": "motif-2-12-7b-reasoning",
+      "modelName": "Motif-2-12.7B-Reasoning",
+      "title": "junhoyeo fixed end-to-end OpenAI-compatible serving for Motif-2-12.7B-Reasoning",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-26T01:45:09Z",
+      "priority": "high",
+      "evidenceFingerprint": "54321d028e327e350218695e16d792537be7af486b85590394ba392323028687",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/motif-2-127b-reasoning-mlx-openai-server-pr-4/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/junhoyeo/mlx-motif/pull/4",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/motif-2-127b-reasoning-mlx-openai-server-pr-4/original-evidence-ffc563259e66.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/junhoyeo/mlx-motif/pull/4",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/motif-2-127b-reasoning-mlx-openai-server-pr-4/artifact-1-ffc563259e66.json"
+        }
+      ]
+    },
+    {
+      "caseId": "motif-3-beta-ggml-llama-cpp-support-pr-26298",
+      "modelId": "motif-3-beta",
+      "modelName": "Motif-3 Beta",
+      "title": "ggml-org implemented Motif 3 Beta support in llama.cpp",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-26T01:45:09Z",
+      "priority": "high",
+      "evidenceFingerprint": "9115677a3155f50dfa9295883516921804ec57e0df388df472caebc6966bebe2",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/motif-3-beta-ggml-llama-cpp-support-pr-26298/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/26298",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/motif-3-beta-ggml-llama-cpp-support-pr-26298/original-evidence-f8143e47dc1f.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/26298",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/motif-3-beta-ggml-llama-cpp-support-pr-26298/artifact-1-f8143e47dc1f.json"
+        }
+      ]
+    },
+    {
+      "caseId": "motif-3-beta-kiln-openrouter-integration-pr-2029",
+      "modelId": "motif-3-beta",
+      "modelName": "Motif-3 Beta",
+      "title": "Kiln added Motif 3 to its OpenRouter model integration and ran paid integration tests",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-26T01:45:09Z",
+      "priority": "high",
+      "evidenceFingerprint": "81f443dd3c4a3da48d0e6f67f1264873c0b9fb8f7f4ed0978fb757c9fa749bcc",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/motif-3-beta-kiln-openrouter-integration-pr-2029/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/Kiln-AI/Kiln/pull/2029",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/motif-3-beta-kiln-openrouter-integration-pr-2029/original-evidence-2d012fd6d46d.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/Kiln-AI/Kiln/pull/2029",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/motif-3-beta-kiln-openrouter-integration-pr-2029/artifact-1-2d012fd6d46d.json"
         }
       ]
     },
