@@ -4,17 +4,17 @@
   "datasetCut": "2026-12-26",
   "policy": "Every public A showcase case must have a stable archive target for original evidence and public artifact URLs. This manifest is the queue and integrity ledger for external evidence snapshots.",
   "summary": {
-    "aCaseCount": 1187,
-    "manifestedCases": 1187,
+    "aCaseCount": 1192,
+    "manifestedCases": 1192,
     "missingOriginalEvidence": 0,
     "missingArtifact": 0,
     "snapshottedCases": 594,
     "partialSnapshotCases": 0,
     "snapshotAttentionCases": 1,
-    "pendingSnapshotCases": 592,
+    "pendingSnapshotCases": 597,
     "snapshotIssueTypes": 2,
     "uniqueHosts": 164,
-    "targets": 2379
+    "targets": 2389
   },
   "hosts": [
     "3d-sound-journey-builder.vercel.app",
@@ -188,19 +188,19 @@
       "label": "未开始抓取",
       "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
       "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。",
-      "cases": 592,
-      "targets": 1186,
-      "highPriorityCases": 518,
+      "cases": 597,
+      "targets": 1196,
+      "highPriorityCases": 523,
       "hosts": [
         {
           "host": "github.com",
-          "cases": 461,
-          "targets": 823
+          "cases": 466,
+          "targets": 832
         },
         {
           "host": "huggingface.co",
-          "cases": 61,
-          "targets": 99
+          "cases": 62,
+          "targets": 100
         },
         {
           "host": "raw.githubusercontent.com",
@@ -30668,6 +30668,111 @@
       ]
     },
     {
+      "caseId": "nanbeige41-coreai-iphone-export-20261226",
+      "modelId": "nanbeige4-1-3b",
+      "modelName": "Nanbeige4.1-3B",
+      "title": "Core AI 将 Nanbeige4.1-3B 转为 iPhone 可运行的 int8 bundle",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-26T07:54:45Z",
+      "priority": "high",
+      "evidenceFingerprint": "40976749cbb05968d30b12b2aa388d238e91e121c50c5f3e29827729c395aa7d",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/nanbeige41-coreai-iphone-export-20261226/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/yanweiquanlwl-cloud/core-ai-demo/commit/5c76dc30550e9430400f569b12dbb0bb36b50a0c",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/nanbeige41-coreai-iphone-export-20261226/original-evidence-2c5610679484.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://huggingface.co/mlboydaisuke/Nanbeige4.1-3B-CoreAI",
+          "host": "huggingface.co",
+          "recommendedSnapshotPath": "archive/evidence/nanbeige41-coreai-iphone-export-20261226/artifact-1-138d8d4ea606.json"
+        }
+      ]
+    },
+    {
+      "caseId": "nanbeige41-dyberpet-local-desktop-pet-20261226",
+      "modelId": "nanbeige4-1-3b",
+      "modelName": "Nanbeige4.1-3B",
+      "title": "DyberPet 将 Nanbeige4.1-3B 接入端侧 AI 桌宠聊天与游戏解说",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-26T07:54:45Z",
+      "priority": "high",
+      "evidenceFingerprint": "83dacb9ea17153de944c59df60a8761c8e0cae3081dfdf0509ebe59684216d9b",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/nanbeige41-dyberpet-local-desktop-pet-20261226/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/lkj314/DyberPet/commit/81673bdbde38f2d9f529758144cb8030204f411a",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/nanbeige41-dyberpet-local-desktop-pet-20261226/original-evidence-0d672e3cfcb0.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/lkj314/DyberPet",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/nanbeige41-dyberpet-local-desktop-pet-20261226/artifact-1-ce84fda86fe9.json"
+        }
+      ]
+    },
+    {
+      "caseId": "nanbeige41-litertlm-mobile-conversion-20261226",
+      "modelId": "nanbeige4-1-3b",
+      "modelName": "Nanbeige4.1-3B",
+      "title": "hf-to-litertlm 为 Nanbeige4.1-3B 生成移动端 LiteRT-LM 产物",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-26T07:54:45Z",
+      "priority": "high",
+      "evidenceFingerprint": "f046f0a74d48459f95ebeffca3afca3cae5aad914ac79a3e1ac177a5cf86003b",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/nanbeige41-litertlm-mobile-conversion-20261226/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/john-rocky/hf-to-litertlm/commit/b39e4c0c1eabf597ea34a5cbf6d4f3554b186934",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/nanbeige41-litertlm-mobile-conversion-20261226/original-evidence-824b83dddea8.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/john-rocky/hf-to-litertlm",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/nanbeige41-litertlm-mobile-conversion-20261226/artifact-1-13f3711d3ba6.json"
+        }
+      ]
+    },
+    {
       "caseId": "nemotron-3-5-bolt-e4b-4gb-nvidia-reachy-bolt-demo",
       "modelId": "nemotron-3-5-bolt-e4b-4gb",
       "modelName": "Nemotron 3.5 Bolt E4B 4GB",
@@ -32589,6 +32694,76 @@
           "url": "https://github.com/saadsohail05/Math-Meme-Repair-with-Microsoft-Phi-4",
           "host": "github.com",
           "recommendedSnapshotPath": "archive/evidence/phi-4-saadsohail-math-meme-repair/artifact-1-7a47e6176e71.json"
+        }
+      ]
+    },
+    {
+      "caseId": "quasar438b-pace-compactifai-coding-agent-20261226",
+      "modelId": "quasar-438b",
+      "modelName": "Quasar 438B",
+      "title": "Pace coding agent 接入 Quasar 438B 的 CompactifAI 推理 API",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-26T07:54:45Z",
+      "priority": "high",
+      "evidenceFingerprint": "c34fb4165c107890ab64c23e11fba0ab4bbbd6b4b43062df11deaedb76b5cdfe",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/quasar438b-pace-compactifai-coding-agent-20261226/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/jonas-johansson/pace/commit/48813db194e2fc3dba35dc0f845f3f8a2862ad91",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/quasar438b-pace-compactifai-coding-agent-20261226/original-evidence-201acaade181.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/jonas-johansson/pace",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/quasar438b-pace-compactifai-coding-agent-20261226/artifact-1-f7f5f35f914d.json"
+        }
+      ]
+    },
+    {
+      "caseId": "quasar438b-plainconcepts-agentic-workflows-20261226",
+      "modelId": "quasar-438b",
+      "modelName": "Quasar 438B",
+      "title": "Plain Concepts 平台 Agentic Workflows 将 Quasar 438B 用作交互式 CI agent",
+      "sourcePlatform": "github",
+      "sourceType": "real_case",
+      "collectedAt": "2026-12-26T07:54:45Z",
+      "priority": "high",
+      "evidenceFingerprint": "b6b3603c7c8a7a53fe2b79de32fd0ed235f1c24dd9fd3c12f5601c8b7c346652",
+      "snapshotStatus": "pending_snapshot",
+      "snapshotIssue": {
+        "code": "pending_queued",
+        "label": "未开始抓取",
+        "description": "当前案例尚未生成本地 manifest，仍在按 host 分批抓取的队列中。",
+        "action": "按 /updates 的 host 队列运行 npm run evidence:snapshot。"
+      },
+      "snapshotTargetCount": 0,
+      "snapshotOkTargetCount": 0,
+      "localSnapshotManifest": "archive/evidence/quasar438b-plainconcepts-agentic-workflows-20261226/manifest.json",
+      "targets": [
+        {
+          "kind": "original-evidence",
+          "url": "https://github.com/PlainConceptsPlatform/agentic-workflows/commit/dfc064db22cfad49500c7e7a5175e4596224c09c",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/quasar438b-plainconcepts-agentic-workflows-20261226/original-evidence-829154529b90.json"
+        },
+        {
+          "kind": "artifact-1",
+          "url": "https://github.com/PlainConceptsPlatform/agentic-workflows",
+          "host": "github.com",
+          "recommendedSnapshotPath": "archive/evidence/quasar438b-plainconcepts-agentic-workflows-20261226/artifact-1-47f35ef5a70a.json"
         }
       ]
     },

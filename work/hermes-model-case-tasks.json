@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:41:48.920Z",
+  "generatedAt": "2026-12-26T07:48:48.261Z",
   "summary": {
     "models": 422,
     "activeModels": 163,
@@ -11,10 +11,10 @@
     "targetDeficit": 0,
     "activeMinDeficit": 0,
     "activeTargetDeficit": 0,
-    "allModelMinDeficit": 533,
-    "allModelTargetDeficit": 1029,
+    "allModelMinDeficit": 530,
+    "allModelTargetDeficit": 1026,
     "queuedModels": 255,
-    "crawlTargetDeficit": 1009
+    "crawlTargetDeficit": 1006
   },
   "tasks": [
     {
@@ -20824,17 +20824,17 @@
       "priority": "P0",
       "status": "needs_a_case",
       "publishability": "Hold",
-      "aCaseCount": 0,
+      "aCaseCount": 2,
       "minACases": 3,
       "targetACases": 5,
-      "minDeficit": 3,
-      "targetDeficit": 5,
+      "minDeficit": 1,
+      "targetDeficit": 3,
       "publicReady": false,
       "fullCoverageReady": false,
       "crawlBudget": {
         "minCandidatesPerMissingACase": 12,
-        "targetCandidateCount": 60,
-        "maxCandidatesPerRun": 80
+        "targetCandidateCount": 36,
+        "maxCandidatesPerRun": 54
       },
       "officialSources": [
         "https://huggingface.co/Motif-Technologies/Motif-3-Beta",
@@ -36257,17 +36257,17 @@
       "priority": "P0",
       "status": "needs_a_case",
       "publishability": "Hold",
-      "aCaseCount": 0,
+      "aCaseCount": 1,
       "minACases": 3,
       "targetACases": 5,
-      "minDeficit": 3,
-      "targetDeficit": 5,
+      "minDeficit": 2,
+      "targetDeficit": 4,
       "publicReady": false,
       "fullCoverageReady": false,
       "crawlBudget": {
         "minCandidatesPerMissingACase": 12,
-        "targetCandidateCount": 60,
-        "maxCandidatesPerRun": 80
+        "targetCandidateCount": 48,
+        "maxCandidatesPerRun": 72
       },
       "officialSources": [
         "https://ycn3zdw6f1p7.feishu.cn/wiki/VnNxwApIMiswSVkyfRccxN0inPf",

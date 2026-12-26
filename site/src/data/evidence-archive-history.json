@@ -1555,10 +1555,10 @@
       "id": "current-2026-12-26",
       "date": "2026-12-26",
       "label": "当前数据截点",
-      "aCaseCount": 1187,
-      "targets": 2379,
+      "aCaseCount": 1192,
+      "targets": 2389,
       "snapshottedCases": 594,
-      "pendingSnapshotCases": 592,
+      "pendingSnapshotCases": 597,
       "partialSnapshotCases": 0,
       "snapshotAttentionCases": 1,
       "source": "site/src/data/evidence-archive.json"
